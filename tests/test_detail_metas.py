@@ -17,22 +17,19 @@ def head(it):
     return gd.html.unescape(title), gd.html.unescape(desc)
 
 
-class DetailTitles(unittest.TestCase):
-    def test_langchain_names_the_query(self):
+class DetailMetas(unittest.TestCase):
+    def test_langchain_meta_is_data_led(self):
         it = next(i for i in DATA['items'] if i['slug'] == 'langchain-ai-langchain')
         title, desc = head(it)
-        # GSC: 2,697 impressions for "langchain agents" at pos 6.8, 0 clicks.
-        self.assertTrue(title.lower().startswith('langchain agent framework'), title)
         self.assertIn('stars', desc)
         self.assertIn('langchain-ai/langchain', desc)
 
-    def test_every_detail_title_and_meta_fit(self):
+    def test_every_detail_meta_fits(self):
         for it in DATA['items']:
             title, desc = head(it)
-            self.assertLessEqual(len(title), 60, title)
             self.assertLessEqual(len(desc), 160, desc)
             self.assertGreaterEqual(len(desc), 70, desc)
-            self.assertIn(it['name'].lower(), title.lower())
+            self.assertIn('GitHub stars', desc)
 
 
 if __name__ == '__main__':

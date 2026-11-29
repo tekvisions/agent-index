@@ -52,23 +52,6 @@ def rel_card(r: dict) -> str:
         f'<span class="cat">{esc(r["category"])}</span>'
         f'<div class="desc">{esc((r["description"] or "")[:90])}</div></a>')
 
-# Search-facing noun per category, so titles read like the query ("langchain agent framework").
-CAT_NOUN = {"Agent Frameworks": "agent framework", "Multi-Agent": "multi-agent framework",
-            "Memory & State": "agent memory", "Orchestration": "agent orchestration",
-            "Autonomous Agents": "autonomous agent", "Tools & Browser": "agent tool",
-            "Agent SDKs": "agent SDK", "Collections": "agent list"}
-
-
-def seo_title(it: dict) -> str:
-    """First candidate that fits 60 characters."""
-    noun = CAT_NOUN.get(it["category"], "AI agent tool")
-    head = f"{it['name']} {noun}"
-    for t in (f"{head}: stars, momentum & alternatives", f"{head}: stats & alternatives", head, it["name"]):
-        if len(t) <= 60:
-            return t
-    return it["name"][:60]
-
-
 def seo_description(it: dict, related: list[dict]) -> str:
     """Data-led meta: what it is, stars and rank, then alternatives if room. 160 characters max."""
     stats = f"{it['stars']:,} GitHub stars, ranked #{it['rank']} by momentum in {it['category']}."
@@ -86,7 +69,7 @@ def seo_description(it: dict, related: list[dict]) -> str:
 
 
 def page(it: dict, related: list[dict]) -> str:
-    title = seo_title(it)
+    title = f"{it['full_name']} — {it['category']} | {SITE_NAME}"
     meta_desc = seo_description(it, related)
     desc = (it["description"] or f"{it['full_name']}, a {it['category']} tool on {SITE_NAME}.")[:300]
     url = f"{SITE_URL}/p/{it['slug']}/"
