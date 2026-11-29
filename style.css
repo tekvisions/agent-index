@@ -142,6 +142,7 @@ footer .links .grouphead { color: var(--faint); font-size: 9.5px; letter-spacing
 .detail h1 { font-family: "Sora", sans-serif; font-weight: 800; font-size: clamp(28px, 5vw, 50px); line-height: 1.02; letter-spacing: -.03em; }
 .detail .sub { color: var(--faint); margin-top: 10px; font-size: 12px; }
 .detail .desc-big { font-size: clamp(15px, 1.9vw, 20px); color: var(--muted); margin-top: 26px; max-width: 64ch; line-height: 1.6; }
+.detail .as-of { font-size: 13.5px; color: var(--faint); margin-top: 10px; max-width: 64ch; line-height: 1.6; }
 .detail-stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(124px,1fr)); gap: 12px; margin: 32px 0; }
 .detail-stats .box { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 17px 19px; position: relative; overflow: hidden; }
 .detail-stats .box::before { content: ""; position: absolute; left: 0; top: 0; bottom: 0; width: 3px; background: var(--accent); }
