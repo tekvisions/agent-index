@@ -52,9 +52,42 @@ def rel_card(r: dict) -> str:
         f'<span class="cat">{esc(r["category"])}</span>'
         f'<div class="desc">{esc((r["description"] or "")[:90])}</div></a>')
 
+# Search-facing noun per category, so titles read like the query ("langchain agent framework").
+CAT_NOUN = {"Agent Frameworks": "agent framework", "Multi-Agent": "multi-agent framework",
+            "Memory & State": "agent memory", "Orchestration": "agent orchestration",
+            "Autonomous Agents": "autonomous agent", "Tools & Browser": "agent tool",
+            "Agent SDKs": "agent SDK", "Collections": "agent list"}
+
+
+def seo_title(it: dict) -> str:
+    """First candidate that fits 60 characters."""
+    noun = CAT_NOUN.get(it["category"], "AI agent tool")
+    head = f"{it['name']} {noun}"
+    for t in (f"{head}: stars, momentum & alternatives", f"{head}: stats & alternatives", head, it["name"]):
+        if len(t) <= 60:
+            return t
+    return it["name"][:60]
+
+
+def seo_description(it: dict, related: list[dict]) -> str:
+    """Data-led meta: what it is, stars and rank, then alternatives if room. 160 characters max."""
+    stats = f"{it['stars']:,} GitHub stars, ranked #{it['rank']} by momentum in {it['category']}."
+    about = (it["description"] or "").strip().rstrip(".")
+    room = 160 - len(it["full_name"]) - len(stats) - 4
+    if len(about) > room:
+        about = about[:max(room - 3, 0)].rsplit(" ", 1)[0].rstrip(" ,;:-") + "..." if room > 20 else ""
+    out = f"{it['full_name']}: {about}. {stats}" if about else f"{it['full_name']}. {stats}"
+    out = out.replace("....", "...")
+    names = [r["name"] for r in related[:2]]
+    extra = f" Compare it with {' and '.join(names)}." if names else ""
+    if len(out + extra) <= 160:
+        out += extra
+    return out
+
 
 def page(it: dict, related: list[dict]) -> str:
-    title = f"{it['full_name']} — {it['category']} | {SITE_NAME}"
+    title = seo_title(it)
+    meta_desc = seo_description(it, related)
     desc = (it["description"] or f"{it['full_name']}, a {it['category']} tool on {SITE_NAME}.")[:300]
     url = f"{SITE_URL}/p/{it['slug']}/"
     av = (f'<img class="av" src="{esc(it["owner_avatar"])}&s=160" alt="{esc(it["owner"])}" '
@@ -78,13 +111,13 @@ def page(it: dict, related: list[dict]) -> str:
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>{esc(title)}</title>
-<meta name="description" content="{esc(desc)}">
+<meta name="description" content="{esc(meta_desc)}">
 <link rel="canonical" href="{url}">
 <meta name="robots" content="index,follow">
 <meta property="og:type" content="article">
 <meta property="og:url" content="{url}">
 <meta property="og:title" content="{esc(it['full_name'])} — {SITE_NAME}">
-<meta property="og:description" content="{esc(desc)}">
+<meta property="og:description" content="{esc(meta_desc)}">
 <meta property="og:image" content="{SITE_URL}/og.png">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
