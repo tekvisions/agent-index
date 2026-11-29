@@ -68,7 +68,15 @@ def seo_description(it: dict, related: list[dict]) -> str:
     return out
 
 
-def page(it: dict, related: list[dict]) -> str:
+def as_of_text(iso: str | None) -> str:
+    from datetime import datetime
+    if not iso:
+        return ""
+    d = datetime.fromisoformat(iso.replace("Z", "+00:00"))
+    return f"{d:%B} {d.day}, {d.year}"
+
+
+def page(it: dict, related: list[dict], as_of: str | None = None) -> str:
     title = f"{it['full_name']} — {it['category']} | {SITE_NAME}"
     meta_desc = seo_description(it, related)
     desc = (it["description"] or f"{it['full_name']}, a {it['category']} tool on {SITE_NAME}.")[:300]
@@ -81,6 +89,8 @@ def page(it: dict, related: list[dict]) -> str:
           "description": desc, "url": url, "codeRepository": it["url"],
           "programmingLanguage": it.get("language"),
            "license": it.get("license") or ""}
+    if as_of:
+        ld["dateModified"] = as_of[:10]
     if not ld.get("programmingLanguage"):
         ld.pop("programmingLanguage", None)
     if ld.get("license") in (None, "", "NOASSERTION", "OTHER"):
@@ -88,6 +98,8 @@ def page(it: dict, related: list[dict]) -> str:
     crumb = {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
         {"@type": "ListItem", "position": 1, "name": SITE_NAME, "item": SITE_URL + "/"},
         {"@type": "ListItem", "position": 2, "name": it["full_name"], "item": url}]}
+    as_of_p = (f'  <p class="as-of">As of {as_of_text(as_of)}, {esc(it["full_name"])} has {it["stars"]:,} GitHub stars '
+               f'and ranks #{it["rank"]} by momentum in {esc(it["category"])} on {SITE_NAME}.</p>\n') if as_of else ""
     return f"""<!DOCTYPE html>
 <html lang="en" data-theme="dark">
 <head>
@@ -123,7 +135,7 @@ def page(it: dict, related: list[dict]) -> str:
   <div class="detail-head">{av}<div><h1 class="disp">{esc(it['full_name'])}</h1>
     <div class="sub">by {esc(it['owner'])} · {esc(it['category'])} · updated {ago(it.get('pushed_at'))}</div></div></div>
   <p class="desc-big">{esc(it['description'] or 'No description provided.')}</p>
-  <div class="detail-stats">
+{as_of_p}  <div class="detail-stats">
     <div class="box"><div class="num disp">{it['momentum']}</div><div class="lbl">momentum</div></div>
     <div class="box"><div class="num disp">{it['stars']:,}</div><div class="lbl">stars</div></div>
     <div class="box"><div class="num disp">{it['forks']:,}</div><div class="lbl">forks</div></div>
@@ -157,7 +169,7 @@ def main() -> int:
         d = os.path.join(P_DIR, it["slug"])
         os.makedirs(d, exist_ok=True)
         with open(os.path.join(d, "index.html"), "w", encoding="utf-8") as f:
-            f.write(page(it, related))
+            f.write(page(it, related, data.get("generated_at")))
     print(f"generated {len(items)} detail pages in p/")
     return 0
 
