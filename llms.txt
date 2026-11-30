@@ -2,7 +2,7 @@
 
 > The Agent Index: a source-backed catalog published by Kymata Labs.
 
-Snapshot collected: 2026-11-29T18:44:43.807426+00:00
+Snapshot collected: 2026-11-30T23:28:12.275379+00:00
 Current catalog records: 277
 
 ## Sources and interpretation
@@ -32,8 +32,8 @@ Momentum blends log-scaled GitHub stars (55%), push recency decaying over 180 da
 - [Leonxlnx/taste-skill](https://agents.kymatalabs.com/p/leonxlnx-taste-skill/) — Agent Frameworks
 - [browser-use/browser-use](https://agents.kymatalabs.com/p/browser-use-browser-use/) — Tools & Browser
 - [paperclipai/paperclip](https://agents.kymatalabs.com/p/paperclipai-paperclip/) — Agent Frameworks
-- [bytedance/deer-flow](https://agents.kymatalabs.com/p/bytedance-deer-flow/) — Agent Frameworks
 - [unclecode/crawl4ai](https://agents.kymatalabs.com/p/unclecode-crawl4ai/) — Agent Frameworks
+- [bytedance/deer-flow](https://agents.kymatalabs.com/p/bytedance-deer-flow/) — Agent Frameworks
 - [deepseek-ai/dsh-superagent-prototype](https://agents.kymatalabs.com/p/deepseek-ai-dsh-superagent-prototype/) — Autonomous Agents
 - [google/elephant-goldfish-model](https://agents.kymatalabs.com/p/google-elephant-goldfish-model/) — Agent Frameworks
 - [mdiri-ai/SoduWork](https://agents.kymatalabs.com/p/mdiri-ai-soduwork/) — Multi-Agent
@@ -52,7 +52,6 @@ Momentum blends log-scaled GitHub stars (55%), push recency decaying over 180 da
 - [gitroomhq/postiz-app](https://agents.kymatalabs.com/p/gitroomhq-postiz-app/) — Agent Frameworks
 - [Fei-Craft/DS-Bot](https://agents.kymatalabs.com/p/fei-craft-ds-bot/) — Multi-Agent
 - [herdrdev/herdr](https://agents.kymatalabs.com/p/herdrdev-herdr/) — Agent Frameworks
-- [mindsdb/mindshub](https://agents.kymatalabs.com/p/mindsdb-mindshub/) — Agent Frameworks
 - [CopilotKit/CopilotKit](https://agents.kymatalabs.com/p/copilotkit-copilotkit/) — Agent Frameworks
 - [Dokploy/dokploy](https://agents.kymatalabs.com/p/dokploy-dokploy/) — Agent Frameworks
 - [Tencent/WeKnora](https://agents.kymatalabs.com/p/tencent-weknora/) — Autonomous Agents
@@ -61,6 +60,7 @@ Momentum blends log-scaled GitHub stars (55%), push recency decaying over 180 da
 - [Twigpine/openclaude](https://agents.kymatalabs.com/p/twigpine-openclaude/) — Agent Frameworks
 - [topoteretes/cognee](https://agents.kymatalabs.com/p/topoteretes-cognee/) — Memory & State
 - [trycua/cua](https://agents.kymatalabs.com/p/trycua-cua/) — Tools & Browser
+- [getzep/graphiti](https://agents.kymatalabs.com/p/getzep-graphiti/) — Memory & State
 - [microsoft/autogen](https://agents.kymatalabs.com/p/microsoft-autogen/) — Multi-Agent
 
 <!-- Kymata discovery capabilities -->
