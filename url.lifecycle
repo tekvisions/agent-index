@@ -892,6 +892,53 @@
         }
       ],
       "evidence_sha256": "8181f86ac9faf99180152462dcbc55f1178de67fdb15031031741b6a9fbbcf55"
+    },
+    {
+      "slug": "kunagent-kun",
+      "entity": "KunAgent/Kun",
+      "canonical_url": "https://agents.kymatalabs.com/p/kunagent-kun/",
+      "repository": "https://github.com/KunAgent/Kun",
+      "summary": "Publisher description of KunAgent/Kun: Local-first AI agent workspace for coding, writing, design, research, and automation, one runtime for desktop GUI and TUI. The saved 2026-11-30 catalog classified it under Agent Frameworks.",
+      "selection_context": "Use this dated reference to locate the publisher documentation for Agent Frameworks work, then compare it with the current ranked catalog before choosing a tool.",
+      "limitations": "Automated dated publisher-documentation check, not an independent runtime, security or performance test. No current rank or momentum score is assigned. Verify current availability, license and requirements.",
+      "last_catalog_snapshot": "2026-11-30T23:28:12.275379+00:00",
+      "reviewed_on": "2026-12-02",
+      "last_successful_source_commit": "697e0eb833b78305372d73eb451b6cc08bf87e71",
+      "decision": "Retain the published route as a dated unranked reference when absent from the current discovery snapshot.",
+      "upstream_status": "publisher source reachable (HTTP 200) on the 2026-12-02 automated check",
+      "primary_sources": [
+        {
+          "url": "https://github.com/KunAgent/Kun/blob/master/README.md",
+          "title": "Publisher README",
+          "evidence_sha256": "2aa0a08f2f32c48fa54ad7391dd9556692f8b4070f51c7ba99a521b02e7c6847",
+          "blob_sha": "4e191eb440c32e3d55b86fb1c209515fd7800196"
+        }
+      ],
+      "evidence_sha256": "2aa0a08f2f32c48fa54ad7391dd9556692f8b4070f51c7ba99a521b02e7c6847"
+    },
+    {
+      "slug": "vectorize-io-hindsight",
+      "entity": "vectorize-io/hindsight",
+      "canonical_url": "https://agents.kymatalabs.com/p/vectorize-io-hindsight/",
+      "previous_repository": "https://github.com/vectorize-io/hindsight",
+      "repository": "https://github.com/hindsightai/hindsight",
+      "summary": "Publisher description of vectorize-io/hindsight: Hindsight: Agent Memory That Learns. The saved 2026-11-30 catalog classified it under Memory & State.",
+      "selection_context": "Use this dated reference to locate the publisher documentation for Memory & State work, then compare it with the current ranked catalog before choosing a tool.",
+      "limitations": "Automated dated publisher-documentation check, not an independent runtime, security or performance test. No current rank or momentum score is assigned. Verify current availability, license and requirements. GitHub now resolves vectorize-io/hindsight to hindsightai/hindsight. Confirm the current scope under that name.",
+      "last_catalog_snapshot": "2026-11-30T23:28:12.275379+00:00",
+      "reviewed_on": "2026-12-02",
+      "last_successful_source_commit": "697e0eb833b78305372d73eb451b6cc08bf87e71",
+      "decision": "Retain the published route as a dated unranked reference when absent from the current discovery snapshot.",
+      "upstream_status": "publisher source reachable (HTTP 200) on the 2026-12-02 automated check",
+      "primary_sources": [
+        {
+          "url": "https://github.com/hindsightai/hindsight/blob/main/README.md",
+          "title": "Publisher README",
+          "evidence_sha256": "7b355a61a33c0d27fe47a3553dc47f13b95d95c922a056f35c585b66e3f6c132",
+          "blob_sha": "6404d009f60ea7de0f6eb34dc8bee5f3937b00f2"
+        }
+      ],
+      "evidence_sha256": "7b355a61a33c0d27fe47a3553dc47f13b95d95c922a056f35c585b66e3f6c132"
     }
   ],
   "retirements": [],
