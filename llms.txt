@@ -2,7 +2,7 @@
 
 > The Agent Index: a source-backed catalog published by Kymata Labs.
 
-Snapshot collected: 2026-12-03T12:41:15.530723+00:00
+Snapshot collected: 2026-12-04T19:13:20.094075+00:00
 Current catalog records: 277
 
 ## Sources and interpretation
@@ -29,19 +29,20 @@ Momentum blends log-scaled GitHub stars (55%), push recency decaying over 180 da
 - [langchain-ai/langchain](https://agents.kymatalabs.com/p/langchain-ai-langchain/) — Agent Frameworks
 - [BaaRai/ARTEX](https://agents.kymatalabs.com/p/baarai-artex/) — Autonomous Agents
 - [DietrichGebert/ponytail](https://agents.kymatalabs.com/p/dietrichgebert-ponytail/) — Agent Frameworks
+- [Leonxlnx/taste-skill](https://agents.kymatalabs.com/p/leonxlnx-taste-skill/) — Agent Frameworks
 - [browser-use/browser-use](https://agents.kymatalabs.com/p/browser-use-browser-use/) — Tools & Browser
 - [paperclipai/paperclip](https://agents.kymatalabs.com/p/paperclipai-paperclip/) — Agent Frameworks
-- [Leonxlnx/taste-skill](https://agents.kymatalabs.com/p/leonxlnx-taste-skill/) — Agent Frameworks
 - [bytedance/deer-flow](https://agents.kymatalabs.com/p/bytedance-deer-flow/) — Agent Frameworks
 - [unclecode/crawl4ai](https://agents.kymatalabs.com/p/unclecode-crawl4ai/) — Agent Frameworks
-- [mdiri-ai/SoduWork](https://agents.kymatalabs.com/p/mdiri-ai-soduwork/) — Multi-Agent
 - [mem0ai/mem0](https://agents.kymatalabs.com/p/mem0ai-mem0/) — Memory & State
+- [mdiri-ai/SoduWork](https://agents.kymatalabs.com/p/mdiri-ai-soduwork/) — Multi-Agent
 - [HKUDS/DeepTutor](https://agents.kymatalabs.com/p/hkuds-deeptutor/) — Agent Frameworks
 - [hindsightai/hindsight](https://agents.kymatalabs.com/p/hindsightai-hindsight/) — Memory & State
 - [crewAIInc/crewAI](https://agents.kymatalabs.com/p/crewaiinc-crewai/) — Multi-Agent
 - [alibaba/open-code-review](https://agents.kymatalabs.com/p/alibaba-open-code-review/) — Agent Frameworks
 - [deepseek-ai/dsh-superagent-prototype](https://agents.kymatalabs.com/p/deepseek-ai-dsh-superagent-prototype/) — Autonomous Agents
 - [google/elephant-goldfish-model](https://agents.kymatalabs.com/p/google-elephant-goldfish-model/) — Agent Frameworks
+- [herdrdev/herdr](https://agents.kymatalabs.com/p/herdrdev-herdr/) — Agent Frameworks
 - [run-llama/llama_index](https://agents.kymatalabs.com/p/run-llama-llama-index/) — Agent Frameworks
 - [HKUDS/nanobot](https://agents.kymatalabs.com/p/hkuds-nanobot/) — Agent SDKs
 - [AstrBotDevs/AstrBot](https://agents.kymatalabs.com/p/astrbotdevs-astrbot/) — Agent Frameworks
@@ -57,10 +58,9 @@ Momentum blends log-scaled GitHub stars (55%), push recency decaying over 180 da
 - [Tencent/WeKnora](https://agents.kymatalabs.com/p/tencent-weknora/) — Autonomous Agents
 - [agentscope-ai/QwenPaw](https://agents.kymatalabs.com/p/agentscope-ai-qwenpaw/) — Agent Frameworks
 - [agentscope-ai/agentscope](https://agents.kymatalabs.com/p/agentscope-ai-agentscope/) — Agent Frameworks
+- [Twigpine/openclaude](https://agents.kymatalabs.com/p/twigpine-openclaude/) — Agent Frameworks
 - [trycua/cua](https://agents.kymatalabs.com/p/trycua-cua/) — Tools & Browser
 - [topoteretes/cognee](https://agents.kymatalabs.com/p/topoteretes-cognee/) — Memory & State
-- [mindsdb/mindshub](https://agents.kymatalabs.com/p/mindsdb-mindshub/) — Agent Frameworks
-- [Twigpine/openclaude](https://agents.kymatalabs.com/p/twigpine-openclaude/) — Agent Frameworks
 - [getzep/graphiti](https://agents.kymatalabs.com/p/getzep-graphiti/) — Memory & State
 
 <!-- Kymata discovery capabilities -->
