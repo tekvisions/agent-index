@@ -985,6 +985,29 @@
         }
       ],
       "evidence_sha256": "fc9cf638c949887a31d67c1716c341d0ebca7d54b8aac763b37086ed73adcf3b"
+    },
+    {
+      "slug": "tiger-ai-lab-theoremexplainagent",
+      "entity": "TIGER-AI-Lab/TheoremExplainAgent",
+      "canonical_url": "https://agents.kymatalabs.com/p/tiger-ai-lab-theoremexplainagent/",
+      "repository": "https://github.com/TIGER-AI-Lab/TheoremExplainAgent",
+      "summary": "Publisher description of TIGER-AI-Lab/TheoremExplainAgent: Official Repo for \"TheoremExplainAgent: Towards Video-based Multimodal Explanations for LLM Theorem Understanding\" [ACL 2025 oral]. The saved 2026-12-04 catalog classified it under Agent Frameworks.",
+      "selection_context": "Use this dated reference to locate the publisher documentation for Agent Frameworks work, then compare it with the current ranked catalog before choosing a tool.",
+      "limitations": "Automated dated publisher-documentation check, not an independent runtime, security or performance test. No current rank or momentum score is assigned. Verify current availability, license and requirements.",
+      "last_catalog_snapshot": "2026-12-04T19:13:20.094075+00:00",
+      "reviewed_on": "2026-12-05",
+      "last_successful_source_commit": "694789a472560872e220513652a7fb4d6a2eb8b9",
+      "decision": "Retain the published route as a dated unranked reference when absent from the current discovery snapshot.",
+      "upstream_status": "publisher source reachable (HTTP 200) on the 2026-12-05 automated check",
+      "primary_sources": [
+        {
+          "url": "https://github.com/TIGER-AI-Lab/TheoremExplainAgent/blob/main/README.md",
+          "title": "Publisher README",
+          "evidence_sha256": "1d9de48f369fe10df6de391748779c4577d36dd12de0339ae6f8b6d8341a0db5",
+          "blob_sha": "b32e8ec35d62fedcdf67e5f16502a56d56cac33b"
+        }
+      ],
+      "evidence_sha256": "1d9de48f369fe10df6de391748779c4577d36dd12de0339ae6f8b6d8341a0db5"
     }
   ],
   "retirements": [],
