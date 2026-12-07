@@ -1008,6 +1008,29 @@
         }
       ],
       "evidence_sha256": "1d9de48f369fe10df6de391748779c4577d36dd12de0339ae6f8b6d8341a0db5"
+    },
+    {
+      "slug": "vstorm-co-full-stack-ai-agent-template",
+      "entity": "vstorm-co/full-stack-ai-agent-template",
+      "canonical_url": "https://agents.kymatalabs.com/p/vstorm-co-full-stack-ai-agent-template/",
+      "repository": "https://github.com/vstorm-co/full-stack-ai-agent-template",
+      "summary": "Publisher description of vstorm-co/full-stack-ai-agent-template: Full-stack AI app generator, FastAPI + Next.js with AI Agents, RAG, streaming, auth, and 20+ integrations out of the box. The saved 2026-12-06 catalog classified it under Agent Frameworks.",
+      "selection_context": "Use this dated reference to locate the publisher documentation for Agent Frameworks work, then compare it with the current ranked catalog before choosing a tool.",
+      "limitations": "Automated dated publisher-documentation check, not an independent runtime, security or performance test. No current rank or momentum score is assigned. Verify current availability, license and requirements.",
+      "last_catalog_snapshot": "2026-12-06T18:46:19.473912+00:00",
+      "reviewed_on": "2026-12-07",
+      "last_successful_source_commit": "bc8608313b2801dc83fc81cc13f4a0a6f4321b95",
+      "decision": "Retain the published route as a dated unranked reference when absent from the current discovery snapshot.",
+      "upstream_status": "publisher source reachable (HTTP 200) on the 2026-12-07 automated check",
+      "primary_sources": [
+        {
+          "url": "https://github.com/vstorm-co/full-stack-ai-agent-template/blob/main/README.md",
+          "title": "Publisher README",
+          "evidence_sha256": "90aefdbf4f88db2dd75104ef77d719816af2a485af745c8cb4c958e515f33f75",
+          "blob_sha": "9c73523e242ac407ca5077929e950e5d377727d5"
+        }
+      ],
+      "evidence_sha256": "90aefdbf4f88db2dd75104ef77d719816af2a485af745c8cb4c958e515f33f75"
     }
   ],
   "retirements": [],
