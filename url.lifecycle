@@ -1031,6 +1031,52 @@
         }
       ],
       "evidence_sha256": "90aefdbf4f88db2dd75104ef77d719816af2a485af745c8cb4c958e515f33f75"
+    },
+    {
+      "slug": "humansignal-adala",
+      "entity": "HumanSignal/Adala",
+      "canonical_url": "https://agents.kymatalabs.com/p/humansignal-adala/",
+      "repository": "https://github.com/HumanSignal/Adala",
+      "summary": "Publisher description of HumanSignal/Adala: Adala: Autonomous DAta (Labeling) Agent framework. The saved 2026-12-07 catalog classified it under Autonomous Agents.",
+      "selection_context": "Use this dated reference to locate the publisher documentation for Autonomous Agents work, then compare it with the current ranked catalog before choosing a tool.",
+      "limitations": "Automated dated publisher-documentation check, not an independent runtime, security or performance test. No current rank or momentum score is assigned. Verify current availability, license and requirements.",
+      "last_catalog_snapshot": "2026-12-07T23:53:03.584945+00:00",
+      "reviewed_on": "2026-12-08",
+      "last_successful_source_commit": "883d6963828f363a66d1bf7fb2366e7c8279f76f",
+      "decision": "Retain the published route as a dated unranked reference when absent from the current discovery snapshot.",
+      "upstream_status": "publisher source reachable (HTTP 200) on the 2026-12-08 automated check",
+      "primary_sources": [
+        {
+          "url": "https://github.com/HumanSignal/Adala/blob/master/README.md",
+          "title": "Publisher README",
+          "evidence_sha256": "f6eb29eaab01f332449a7f69d1b8bd83f586d812c038ea79aaf050607c968aa8",
+          "blob_sha": "35a626f886d7fe3e0d7b3700ea5b9141401bbc4c"
+        }
+      ],
+      "evidence_sha256": "f6eb29eaab01f332449a7f69d1b8bd83f586d812c038ea79aaf050607c968aa8"
+    },
+    {
+      "slug": "magnitudedev-browser-agent",
+      "entity": "magnitudedev/browser-agent",
+      "canonical_url": "https://agents.kymatalabs.com/p/magnitudedev-browser-agent/",
+      "repository": "https://github.com/magnitudedev/browser-agent",
+      "summary": "Publisher description of magnitudedev/browser-agent: Open-source, vision-first browser agent. The saved 2026-12-07 catalog classified it under Tools & Browser.",
+      "selection_context": "Use this dated reference to locate the publisher documentation for Tools & Browser work, then compare it with the current ranked catalog before choosing a tool.",
+      "limitations": "Automated dated publisher-documentation check, not an independent runtime, security or performance test. No current rank or momentum score is assigned. Verify current availability, license and requirements.",
+      "last_catalog_snapshot": "2026-12-07T23:53:03.584945+00:00",
+      "reviewed_on": "2026-12-08",
+      "last_successful_source_commit": "883d6963828f363a66d1bf7fb2366e7c8279f76f",
+      "decision": "Retain the published route as a dated unranked reference when absent from the current discovery snapshot.",
+      "upstream_status": "publisher source reachable (HTTP 200) on the 2026-12-08 automated check",
+      "primary_sources": [
+        {
+          "url": "https://github.com/magnitudedev/browser-agent/blob/main/README.md",
+          "title": "Publisher README",
+          "evidence_sha256": "86af0f6a35bce3482163827386f9cbd75650f3ba5ed95e39181e164fc1e205c7",
+          "blob_sha": "140e0cb2b5d8d2c4cfbdc6065280aab3a3d1cead"
+        }
+      ],
+      "evidence_sha256": "86af0f6a35bce3482163827386f9cbd75650f3ba5ed95e39181e164fc1e205c7"
     }
   ],
   "retirements": [],
