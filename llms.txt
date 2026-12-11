@@ -20,6 +20,34 @@ Momentum blends log-scaled GitHub stars (55%), push recency decaying over 180 da
 - [Current source snapshot (JSON)](https://agents.kymatalabs.com/data.json)
 - [Sitemap of published pages](https://agents.kymatalabs.com/sitemap.xml)
 
+## Editor-reviewed projects
+
+- [LangChain](https://agents.kymatalabs.com/p/langchain-ai-langchain/) — The broadest integration layer for LLM apps and agents in Python.
+- [LangGraph](https://agents.kymatalabs.com/p/langchain-ai-langgraph/) — Low-level graph orchestration for long-running, stateful agents.
+- [DeepSeek Harness](https://agents.kymatalabs.com/p/deepseek-ai-deepseek-harness/) — DeepSeek's plugin-first agent harness, still in developer preview.
+- [Mem0](https://agents.kymatalabs.com/p/mem0ai-mem0/) — Drop-in long-term memory for assistants, with an open-source core and a managed platform.
+- [CrewAI](https://agents.kymatalabs.com/p/crewaiinc-crewai/) — Role-based multi-agent crews plus event-driven Flows, in Python.
+- [Paperclip](https://agents.kymatalabs.com/p/paperclipai-paperclip/) — An open-source control plane for running teams of AI agents against business goals.
+- [Graphiti](https://agents.kymatalabs.com/p/getzep-graphiti/) — Temporal knowledge graphs that track how facts change, from the Zep team.
+- [Pydantic AI](https://agents.kymatalabs.com/p/pydantic-pydantic-ai/) — A typed Python agent SDK from the Pydantic team, with model fallback and validation built in.
+- [AutoGen](https://agents.kymatalabs.com/p/microsoft-autogen/) — Microsoft's pioneering multi-agent framework, now archived in favour of Agent Framework.
+- [LlamaIndex](https://agents.kymatalabs.com/p/run-llama-llama-index/) — A data framework for retrieval and agents, now centred on document parsing and extraction.
+- [AutoGPT](https://agents.kymatalabs.com/p/significant-gravitas-autogpt/) — The original autonomous-agent project, now a platform of task-specific AI experts.
+- [Browser Use](https://agents.kymatalabs.com/p/browser-use-browser-use/) — An open-source agent that drives a real browser by writing Python against Chrome DevTools.
+- [MetaGPT](https://agents.kymatalabs.com/p/foundationagents-metagpt/) — A multi-agent framework that simulates a software company with defined roles.
+- [Agno](https://agents.kymatalabs.com/p/agno-agi-agno/) — An agent platform that pairs an SDK with AgentOS for running agents as durable services.
+- [OpenAI Agents SDK](https://agents.kymatalabs.com/p/openai-openai-agents-python/) — A small, provider-agnostic SDK for agents with handoffs, guardrails and tracing.
+- [Letta](https://agents.kymatalabs.com/p/letta-ai-letta/) — Stateful agents with self-editing memory, from the creators of MemGPT.
+- [Cognee](https://agents.kymatalabs.com/p/topoteretes-cognee/) — Open-source agent memory that turns documents and conversations into a queryable knowledge graph.
+- [CAMEL](https://agents.kymatalabs.com/p/camel-ai-camel/) — A research-driven multi-agent framework built around role-playing and agent societies.
+- [Google ADK](https://agents.kymatalabs.com/p/google-adk-python/) — Google's code-first Agent Development Kit, optimised for Gemini but model-agnostic.
+- [Mastra](https://agents.kymatalabs.com/p/mastra-ai-mastra/) — A TypeScript framework for agents, workflows, memory and evals.
+- [MemOS](https://agents.kymatalabs.com/p/memtensor-memos/) — A memory operating system for agents with editable graph memory and memory cubes.
+- [QwenPaw](https://agents.kymatalabs.com/p/agentscope-ai-qwenpaw/) — A self-hosted personal AI assistant from the AgentScope team, with layered memory and local models.
+- [Ekko Studio](https://agents.kymatalabs.com/p/ekkolearnai-ekko-studio/) — A local-first workspace for running several coding and chat agents side by side.
+- [CopilotKit](https://agents.kymatalabs.com/p/copilotkit-copilotkit/) — The open-source frontend stack for putting agents in front of users, from the makers of AG-UI.
+- [Composio](https://agents.kymatalabs.com/p/composiohq-composio/) — Pre-authenticated toolkits, triggers and a sandbox that give agents access to real apps.
+
 ## Current catalog sample
 
 - [Ebony-Vinyl/dsh-our-free-model](https://agents.kymatalabs.com/p/ebony-vinyl-dsh-our-free-model/) — Agent Frameworks

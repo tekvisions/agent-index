@@ -173,6 +173,8 @@ def render(root=ROOT):
     if not isinstance(stamp, str):
         raise ValueError('Missing source snapshot date')
     datetime.fromisoformat(stamp.replace('Z', '+00:00'))
+    import curation
+    curation.apply(root)
     key, records = normalize(data, site)
     # Validate destinations before changing any output. Preserve canonical style
     # from each existing detail page rather than inventing redirects/mappings.
@@ -200,6 +202,7 @@ def render(root=ROOT):
     document = region(document, 'entries', ('<p class="catalog-guide-jump"><a href="#catalog-guidance">How to choose: scope, evidence and limitations</a></p>' if guidance else '') + snapshot(pages[0], notes))
     document = region(document, 'pagination', navigation(site, 1, len(pages)))
     document = region(document, 'about', about)
+    document = curation.apply_home(document, root)
     document = region(document, 'schema', '<script type="application/ld+json" id="catalog-schema">' + json_script(ld) + '</script>')
     # Initial counters and edition labels must describe the same snapshot.
     for element, value in {'s-count': len(records), 's-cats': len(data.get('categories', [])),
@@ -234,6 +237,9 @@ def render(root=ROOT):
              '', method, '', '## Readable and structured resources', '', f'- [Catalog]({site})', f'- [Selection guide and evidence limits]({site}#catalog-guidance)',
              f'- [Methodology and snapshot date]({site}#catalog-methodology)', f'- [Current source snapshot (JSON)]({site}data.json)',
              f'- [Sitemap of published pages]({site}sitemap.xml)', '', '## Current catalog sample', '']
+    reviewed = curation.load(root)
+    if reviewed:
+        lines[lines.index('## Current catalog sample'):lines.index('## Current catalog sample')] = ['## Editor-reviewed projects', ''] + [f'- [{e["name"]}]({site}p/{e["slug"]}/) — {e["blurb"]}' for e in reviewed['pages']] + ['']
     lines += [f'- [{r["name"].replace(chr(10), " ")}]({r["url"]}) — {r["category"]}' for r in records[:40]]
     outputs[root / 'llms.txt'] = '\n'.join(lines) + '\n'
     # Pagination is a moving window, unlike persistent entity URLs. Retire only
