@@ -1,0 +1,2083 @@
+{
+ "reviewed_on": "2026-12-11",
+ "policy": "Only the home guide and these editor-reviewed pages are indexable and listed in sitemap.xml; other generated catalog pages are noindex,follow. Reviewed pages stay pinned even if a project leaves the daily snapshot.",
+ "home": {
+  "title": "AI Agent Frameworks Compared: 2026 Editor's Guide",
+  "description": "Compare AI agent frameworks with an editor's guide: LangChain, LangGraph, CrewAI, OpenAI Agents SDK, memory layers and more, plus a daily GitHub momentum index.",
+  "heading": "How to choose an AI agent framework in 2026",
+  "intro": [
+   "An agent framework turns a language model into something that can plan, call tools, remember and act. The choice matters less for a weekend demo and a great deal once an agent touches customer data, spends money or runs for hours. This guide covers the projects we have reviewed by hand; the ranked catalog below it is a daily snapshot of GitHub activity and is a discovery aid, not a quality verdict.",
+   "The landscape has settled into layers. Integration frameworks such as [[langchain-ai-langchain|LangChain]] and [[run-llama-llama-index|LlamaIndex]] connect models to data and tools. Orchestration libraries such as [[langchain-ai-langgraph|LangGraph]] control long-running, stateful flows. Lightweight SDKs from model vendors, including the [[openai-openai-agents-python|OpenAI Agents SDK]] and [[google-adk-python|Google ADK]], keep the core loop small. Multi-agent frameworks like [[crewaiinc-crewai|CrewAI]] and [[camel-ai-camel|CAMEL]] coordinate several agents. Memory layers, tool platforms and user-interface kits sit around all of them.",
+   "Two shifts stand out this year. Microsoft archived [[microsoft-autogen|AutoGen]] and points new users to Microsoft Agent Framework, so anyone still on it should plan a migration. And more projects now ship as applications for running agents, such as [[paperclipai-paperclip|Paperclip]], [[agno-agi-agno|Agno]] and [[ekkolearnai-ekko-studio|Ekko Studio]], rather than libraries for writing them."
+  ],
+  "use_cases": [
+   {
+    "need": "One reliable tool-using agent",
+    "advice": "Start small with [[pydantic-pydantic-ai|Pydantic AI]] for typed outputs or the [[openai-openai-agents-python|OpenAI Agents SDK]] for handoffs and tracing. Add a framework only when the code tells you to."
+   },
+   {
+    "need": "Long-running work with approvals",
+    "advice": "Use [[langchain-ai-langgraph|LangGraph]] for checkpoints, pauses and replay, or [[agno-agi-agno|Agno]] if you want the runtime, auth and scheduling provided."
+   },
+   {
+    "need": "Several agents with clear roles",
+    "advice": "[[crewaiinc-crewai|CrewAI]] is the most readable; [[camel-ai-camel|CAMEL]] suits research and simulation. Budget for extra tokens and evaluate whole tasks, not single replies."
+   },
+   {
+    "need": "Memory that lasts across sessions",
+    "advice": "[[mem0ai-mem0|Mem0]] is the fastest add-on; [[getzep-graphiti|Graphiti]] tracks facts over time; [[letta-ai-letta|Letta]] builds memory into the agent itself."
+   },
+   {
+    "need": "Acting in apps and websites",
+    "advice": "[[composiohq-composio|Composio]] covers authenticated APIs; [[browser-use-browser-use|Browser Use]] handles sites with no API. Restrict permissions and review irreversible actions."
+   },
+   {
+    "need": "A TypeScript stack",
+    "advice": "[[mastra-ai-mastra|Mastra]] for the agent backend and [[copilotkit-copilotkit|CopilotKit]] for the user interface."
+   }
+  ],
+  "picks_heading": "Editor-reviewed projects",
+  "groups": [
+   {
+    "title": "Frameworks and SDKs",
+    "slugs": [
+     "langchain-ai-langchain",
+     "langchain-ai-langgraph",
+     "openai-openai-agents-python",
+     "pydantic-pydantic-ai",
+     "google-adk-python",
+     "mastra-ai-mastra",
+     "run-llama-llama-index",
+     "deepseek-ai-deepseek-harness"
+    ]
+   },
+   {
+    "title": "Multi-agent and autonomous",
+    "slugs": [
+     "crewaiinc-crewai",
+     "camel-ai-camel",
+     "foundationagents-metagpt",
+     "microsoft-autogen",
+     "significant-gravitas-autogpt"
+    ]
+   },
+   {
+    "title": "Memory and state",
+    "slugs": [
+     "mem0ai-mem0",
+     "getzep-graphiti",
+     "letta-ai-letta",
+     "topoteretes-cognee",
+     "memtensor-memos"
+    ]
+   },
+   {
+    "title": "Running and managing agents",
+    "slugs": [
+     "agno-agi-agno",
+     "paperclipai-paperclip",
+     "ekkolearnai-ekko-studio",
+     "agentscope-ai-qwenpaw"
+    ]
+   },
+   {
+    "title": "Tools, browsers and UI",
+    "slugs": [
+     "composiohq-composio",
+     "browser-use-browser-use",
+     "copilotkit-copilotkit"
+    ]
+   }
+  ],
+  "method": "How we pick reviews: we write original analysis for projects that searchers and builders ask about most, checked against each project's README, documentation and repository status on the review date. We do not run benchmarks or accept payment for coverage. Pages without an editor review remain available from the catalog as data records."
+ },
+ "pages": [
+  {
+   "slug": "langchain-ai-langchain",
+   "name": "LangChain",
+   "blurb": "The broadest integration layer for LLM apps and agents in Python.",
+   "title": "LangChain review: when to use it and when to skip it",
+   "description": "LangChain review: what the agent framework is good at, how it relates to LangGraph and Deep Agents, real tradeoffs, and when a lighter SDK fits better.",
+   "heading": "LangChain is an integration layer first and an agent framework second",
+   "lede": "LangChain earns its place through breadth: a common interface for chat models, tools, retrievers and vector stores, plus hundreds of third-party integrations. That breadth is the reason to adopt it, and also the main cost.",
+   "sections": [
+    {
+     "heading": "What it is for",
+     "body": [
+      "The core package lets you swap model providers with one string, attach tools, and assemble retrieval or agent loops from interchangeable parts. The project now points newcomers to Deep Agents, a higher-level package for agents that plan, spawn subagents and work with files, and sends anyone who needs explicit control flow to [[langchain-ai-langgraph|LangGraph]]. LangSmith, the commercial tracing and evaluation service, is optional but tightly integrated."
+     ]
+    },
+    {
+     "heading": "Who it fits",
+     "body": [
+      "Python or JavaScript teams that expect to change model vendors, connect several data sources, or prototype many patterns quickly. It also suits organisations that want a framework most new hires have already seen, with a large body of examples and community answers."
+     ]
+    },
+    {
+     "heading": "Tradeoffs against alternatives",
+     "body": [
+      "The abstraction layers can hide what is actually sent to the model, which makes debugging and prompt tuning slower without tracing. Releases move fast, so pin versions and read migration notes. If you only need a typed agent loop, [[pydantic-pydantic-ai|Pydantic AI]] or the [[openai-openai-agents-python|OpenAI Agents SDK]] are smaller to learn. For document-heavy retrieval, [[run-llama-llama-index|LlamaIndex]] goes deeper on parsing and indexing."
+     ]
+    },
+    {
+     "heading": "Getting started without regret",
+     "body": [
+      "Begin with the core package and only the integration packages you need, rather than installing everything. Turn on tracing early, whether through LangSmith or an OpenTelemetry-compatible tool, so you can see the exact prompts the abstractions produce. Write a handful of end-to-end tests with fixed inputs before upgrading versions, because behaviour changes in chains and agents are easy to miss. If after a few weeks you are mostly calling one model with two tools, consider whether a provider SDK would be simpler to maintain."
+     ]
+    }
+   ],
+   "choose": [
+    "You need many model, vector store or tool integrations behind one interface.",
+    "Your team wants a widely known default with extensive examples.",
+    "You plan to add LangGraph orchestration or LangSmith tracing later."
+   ],
+   "skip": [
+    "A single provider SDK already covers your use case with less code.",
+    "You need tight control over every prompt and token without extra layers.",
+    "Your project cannot absorb frequent API changes between releases."
+   ],
+   "snapshot": {
+    "slug": "langchain-ai-langchain",
+    "name": "langchain",
+    "full_name": "langchain-ai/langchain",
+    "owner": "langchain-ai",
+    "owner_avatar": "https://avatars.githubusercontent.com/u/126733545?v=4",
+    "url": "https://github.com/langchain-ai/langchain",
+    "description": "The agent engineering platform.",
+    "category": "Agent Frameworks",
+    "stars": 150629,
+    "forks": 25270,
+    "momentum": 84,
+    "rank": 6,
+    "language": "Python",
+    "license": "MIT",
+    "topics": [
+     "agents",
+     "ai",
+     "ai-agents",
+     "anthropic",
+     "chatgpt",
+     "deepagents",
+     "enterprise",
+     "framework",
+     "gemini",
+     "generative-ai",
+     "langchain",
+     "langgraph",
+     "llm",
+     "multiagent",
+     "open-source",
+     "openai",
+     "pydantic",
+     "python",
+     "rag",
+     "typescript"
+    ],
+    "pushed_at": "2026-12-11T00:09:58Z",
+    "created_at": "2022-10-17T02:58:36Z"
+   },
+   "reviewed_on": "2026-12-11"
+  },
+  {
+   "slug": "langchain-ai-langgraph",
+   "name": "LangGraph",
+   "blurb": "Low-level graph orchestration for long-running, stateful agents.",
+   "title": "LangGraph review: stateful agent orchestration explained",
+   "description": "LangGraph review: how its graph model handles state, checkpoints and human approval, where it beats higher-level frameworks, and when it is overkill.",
+   "heading": "LangGraph is for agents that must survive failures, pauses and review",
+   "lede": "LangGraph models an agent as a graph of steps with shared state. Its value shows up when a run lasts minutes or days, needs a human to approve an action, or must resume exactly where it stopped.",
+   "sections": [
+    {
+     "heading": "What it is for",
+     "body": [
+      "You define nodes (model calls, tools, plain functions) and edges, including conditional routing and loops. State is checkpointed, so a run can be paused, inspected, edited and resumed, and the same mechanism gives you memory across sessions. It is MIT licensed, has a JavaScript port, and does not require the rest of [[langchain-ai-langchain|LangChain]], although the two are commonly used together."
+     ]
+    },
+    {
+     "heading": "Who it fits",
+     "body": [
+      "Engineers building production agents with approval gates, retries and audit needs: support escalation flows, back-office automation, research pipelines with checkpoints. It rewards teams comfortable thinking in state machines."
+     ]
+    },
+    {
+     "heading": "Tradeoffs against alternatives",
+     "body": [
+      "It is deliberately low level, so you write more wiring than with [[crewaiinc-crewai|CrewAI]] or [[agno-agi-agno|Agno]], and simple chatbots gain little. Graph debugging is easier with tracing in place. Compared with the [[openai-openai-agents-python|OpenAI Agents SDK]], LangGraph gives finer control over persistence and branching, while the SDK is quicker for handoff-style designs. Teams that only want a prebuilt agent can start with LangChain Deep Agents, which is built on LangGraph."
+     ]
+    },
+    {
+     "heading": "Getting started without regret",
+     "body": [
+      "Sketch your states and transitions on paper first; most LangGraph pain comes from graphs that grew organically. Choose a durable checkpointer such as a database-backed one before production, since in-memory checkpoints vanish on restart. Put interrupt points exactly where a person must approve something costly or irreversible, and test the resume path as carefully as the happy path. Keep nodes small and pure where you can, which makes individual steps unit-testable and failures easier to replay."
+     ]
+    }
+   ],
+   "choose": [
+    "Runs are long, interruptible or need human approval mid-flight.",
+    "You want explicit, testable control over every transition.",
+    "Persisted state and replay matter for audits or debugging."
+   ],
+   "skip": [
+    "A single request-response agent covers the job.",
+    "Your team prefers declarative role-based agents over graph code.",
+    "You need a hosted no-code builder rather than a library."
+   ],
+   "snapshot": {
+    "slug": "langchain-ai-langgraph",
+    "name": "langgraph",
+    "full_name": "langchain-ai/langgraph",
+    "owner": "langchain-ai",
+    "owner_avatar": "https://avatars.githubusercontent.com/u/126733545?v=4",
+    "url": "https://github.com/langchain-ai/langgraph",
+    "description": "Build resilient agents.",
+    "category": "Orchestration",
+    "stars": 46135,
+    "forks": 8015,
+    "momentum": 79,
+    "rank": 26,
+    "language": "Python",
+    "license": "MIT",
+    "topics": [
+     "agents",
+     "ai",
+     "ai-agents",
+     "chatgpt",
+     "deepagents",
+     "enterprise",
+     "framework",
+     "gemini",
+     "generative-ai",
+     "langchain",
+     "langgraph",
+     "llm",
+     "multiagent",
+     "open-source",
+     "openai",
+     "pydantic",
+     "python",
+     "rag"
+    ],
+    "pushed_at": "2026-12-11T00:40:30Z",
+    "created_at": "2023-08-09T18:33:12Z"
+   },
+   "reviewed_on": "2026-12-11"
+  },
+  {
+   "slug": "deepseek-ai-deepseek-harness",
+   "name": "DeepSeek Harness",
+   "blurb": "DeepSeek's plugin-first agent harness, still in developer preview.",
+   "title": "DeepSeek Harness (dsh) review: plugin agent harness",
+   "description": "DeepSeek Harness review: what the dsh plugin architecture is, how to try it safely, its developer-preview caveats, and how it compares with other harnesses.",
+   "heading": "DeepSeek Harness bets on everything being a plugin",
+   "lede": "DeepSeek Harness, run as dsh, is an open-source agent harness from DeepSeek AI. Its defining idea is that every capability, from tools to memory to model access, arrives as a plugin. It is explicitly a developer preview.",
+   "sections": [
+    {
+     "heading": "What it is for",
+     "body": [
+      "The harness gives you a local Web UI, started with npx @deepseek-ai/dsh web, that hosts an agent and the plugins you add. Composition is handled by the Cordis framework, which the project credits for its plugin lifecycle. Third parties already ship dsh plugins, for example [[memtensor-memos|MemOS]] for persistent memory. The project is MIT licensed and requires Node.js."
+     ]
+    },
+    {
+     "heading": "Who it fits",
+     "body": [
+      "Developers who want to experiment with a modular, self-hosted agent shell and are happy to track a fast-moving codebase. Teams already using DeepSeek models get the most natural fit, though plugins can bring other providers."
+     ]
+    },
+    {
+     "heading": "Tradeoffs against alternatives",
+     "body": [
+      "The README warns that compatibility-breaking changes will happen and asks users to read its safety notice before running it, so treat it as an evaluation tool, not production infrastructure. Plugins can execute code, which means you must vet each one; some popular plugins in the ecosystem route traffic through unofficial free model endpoints. If you need stability today, the [[openai-openai-agents-python|OpenAI Agents SDK]], [[google-adk-python|Google ADK]] or [[langchain-ai-langgraph|LangGraph]] have longer release histories."
+     ]
+    },
+    {
+     "heading": "How to evaluate it safely",
+     "body": [
+      "Run it on a machine or container without access to production credentials, and read the project safety notice first. Install plugins one at a time and check what each one can execute, which network endpoints it calls and which model provider it actually uses. Pin the exact version you test, because the preview label means interfaces will change. Record a few representative tasks so you can compare behaviour after upgrades, and keep notes on which plugins are official and which come from third parties."
+     ]
+    }
+   ],
+   "choose": [
+    "You want a local, plugin-composed agent environment to explore.",
+    "You are building or testing dsh plugins yourself.",
+    "Breaking changes are acceptable during evaluation."
+   ],
+   "skip": [
+    "You need a stable API for customer-facing systems.",
+    "You cannot audit third-party plugins before running them.",
+    "Your stack is Python-only and you want no Node.js runtime."
+   ],
+   "snapshot": {
+    "slug": "deepseek-ai-deepseek-harness",
+    "name": "deepseek-harness",
+    "full_name": "deepseek-ai/deepseek-harness",
+    "owner": "deepseek-ai",
+    "owner_avatar": "https://avatars.githubusercontent.com/u/148330874?v=4",
+    "url": "https://github.com/deepseek-ai/deepseek-harness",
+    "description": "DeepSeek Harness: Everything is a Plugin.",
+    "category": "Agent Frameworks",
+    "stars": 293225,
+    "forks": 36866,
+    "momentum": 86,
+    "rank": 3,
+    "language": "TypeScript",
+    "license": "MIT",
+    "topics": [
+     "ai-agents",
+     "cordis",
+     "dsh",
+     "dsh-plugin"
+    ],
+    "pushed_at": "2026-12-05T14:05:59Z",
+    "created_at": "2026-08-13T11:56:32Z"
+   },
+   "reviewed_on": "2026-12-11"
+  },
+  {
+   "slug": "mem0ai-mem0",
+   "name": "Mem0",
+   "blurb": "Drop-in long-term memory for assistants, with an open-source core and a managed platform.",
+   "title": "Mem0 review: agent memory layer, pros and cons",
+   "description": "Mem0 review: how the memory layer stores and recalls user facts, how open source differs from the managed platform, and when Graphiti or Letta fit better.",
+   "heading": "Mem0 adds memory without making you redesign the agent",
+   "lede": "Mem0 is a memory service you call from an existing agent: it extracts facts from conversations, stores them, and returns the relevant ones on the next turn. Adoption is mostly a few API calls, which is its biggest draw.",
+   "sections": [
+    {
+     "heading": "What it is for",
+     "body": [
+      "Typical uses are remembering user preferences, past decisions and account context across sessions, so the model does not need the full history in its prompt. The open-source package is Apache-2.0 and can run against your own vector store and model; the hosted platform adds managed infrastructure and, per the README, proprietary retrieval optimisations."
+     ]
+    },
+    {
+     "heading": "Who it fits",
+     "body": [
+      "Product teams adding personalisation to chat assistants, support bots or companions who want results quickly and do not want to design a memory schema from scratch."
+     ]
+    },
+    {
+     "heading": "Tradeoffs against alternatives",
+     "body": [
+      "The headline benchmark scores in the README describe the managed platform, so measure the open-source path on your own data before assuming the same quality. Automatic fact extraction costs model calls and can store wrong or stale facts, so plan for review and deletion. [[getzep-graphiti|Graphiti]] is stronger when facts change over time and you need provenance; [[letta-ai-letta|Letta]] makes memory part of a full stateful agent runtime; [[topoteretes-cognee|Cognee]] and [[memtensor-memos|MemOS]] lean further into knowledge graphs and memory management."
+     ]
+    },
+    {
+     "heading": "How to evaluate it",
+     "body": [
+      "Build a small test set of conversations where you know which facts should be remembered, updated or forgotten, then check what Mem0 extracts and returns. Watch for duplicates and contradictions after preferences change. Decide where memories are stored, how users can see or delete them, and how long they persist, since remembered personal data carries privacy obligations. Compare the open-source and hosted paths on the same set if you are undecided, and track added latency per turn."
+     ]
+    }
+   ],
+   "choose": [
+    "You want user-level memory added to an existing assistant fast.",
+    "A managed option is acceptable or even preferred.",
+    "Your memory needs are mostly preferences and short facts."
+   ],
+   "skip": [
+    "You need time-aware facts with clear provenance.",
+    "Every extra model call per turn is a cost problem.",
+    "Regulations require full control of how memories are derived."
+   ],
+   "snapshot": {
+    "slug": "mem0ai-mem0",
+    "name": "mem0",
+    "full_name": "mem0ai/mem0",
+    "owner": "mem0ai",
+    "owner_avatar": "https://avatars.githubusercontent.com/u/137054526?v=4",
+    "url": "https://github.com/mem0ai/mem0",
+    "description": "The Memory Layer for AI Agents - Drop-in memory infrastructure for AI agents and apps. Context that persists. Built for production.",
+    "category": "Memory & State",
+    "stars": 70326,
+    "forks": 8412,
+    "momentum": 80,
+    "rank": 15,
+    "language": "Python",
+    "license": "Apache-2.0",
+    "topics": [
+     "agentic-memory",
+     "agentic-memory-system",
+     "agents",
+     "ai",
+     "ai-agents",
+     "chatgpt",
+     "genai",
+     "llm",
+     "long-term-memory",
+     "memory",
+     "memory-management",
+     "python",
+     "rag",
+     "state-management"
+    ],
+    "pushed_at": "2026-12-09T09:26:50Z",
+    "created_at": "2023-06-20T08:58:36Z"
+   },
+   "reviewed_on": "2026-12-11"
+  },
+  {
+   "slug": "crewaiinc-crewai",
+   "name": "CrewAI",
+   "blurb": "Role-based multi-agent crews plus event-driven Flows, in Python.",
+   "title": "CrewAI review: role-based multi-agent framework",
+   "description": "CrewAI review: how Crews and Flows split autonomy from control, who the framework suits, its tradeoffs versus LangGraph and AutoGen, and when to avoid it.",
+   "heading": "CrewAI makes multi-agent teams easy to describe",
+   "lede": "CrewAI lets you define agents as roles with goals and tools, group them into a crew, and hand them tasks. It is quick to read and quick to demo, and its Flows feature adds the control that pure role-play lacks.",
+   "sections": [
+    {
+     "heading": "What it is for",
+     "body": [
+      "Crews optimise for collaboration between autonomous, role-based agents such as a researcher, a writer and a reviewer. Flows are event-driven workflows that mix single model calls, ordinary code and crews with precise sequencing. The framework is MIT licensed, standalone rather than built on [[langchain-ai-langchain|LangChain]], and backed by a commercial platform for deployment and monitoring."
+     ]
+    },
+    {
+     "heading": "Who it fits",
+     "body": [
+      "Teams automating content, research or operations processes that map naturally to job roles, and developers who want readable agent definitions that non-specialists can review."
+     ]
+    },
+    {
+     "heading": "Tradeoffs against alternatives",
+     "body": [
+      "Role-play prompts can produce long, costly conversations between agents, and results vary run to run, so set iteration limits and evaluate whole tasks. For strict, auditable control flow, [[langchain-ai-langgraph|LangGraph]] is more explicit. [[microsoft-autogen|AutoGen]] is now archived, which makes CrewAI one of the main maintained options for conversational multi-agent designs alongside [[camel-ai-camel|CAMEL]] and [[agno-agi-agno|Agno]] teams."
+     ]
+    },
+    {
+     "heading": "How to keep crews under control",
+     "body": [
+      "Give every agent a narrow goal and a short list of tools, set a maximum number of iterations, and log token usage per task so costs stay visible. Prefer Flows for steps that should always happen in the same order, and reserve autonomous crews for genuinely open-ended work. Evaluate on complete tasks with expected outcomes rather than judging individual messages. When a crew misbehaves, check the task descriptions first; vague expected outputs are the most common cause."
+     ]
+    }
+   ],
+   "choose": [
+    "Your process maps cleanly to roles and hand-offs.",
+    "You want readable definitions plus Flows for deterministic steps.",
+    "A Python framework with a commercial support path suits you."
+   ],
+   "skip": [
+    "One well-prompted agent with tools would do the job.",
+    "Token budgets are tight and agent chatter is unaffordable.",
+    "You need fine-grained checkpointing and replay of every step."
+   ],
+   "snapshot": {
+    "slug": "crewaiinc-crewai",
+    "name": "crewAI",
+    "full_name": "crewAIInc/crewAI",
+    "owner": "crewAIInc",
+    "owner_avatar": "https://avatars.githubusercontent.com/u/170677839?v=4",
+    "url": "https://github.com/crewAIInc/crewAI",
+    "description": "Framework for orchestrating role-playing, autonomous AI agents. By fostering collaborative intelligence, CrewAI empowers agents to work together seamlessly, tackling complex tasks.",
+    "category": "Multi-Agent",
+    "stars": 61721,
+    "forks": 9470,
+    "momentum": 80,
+    "rank": 17,
+    "language": "Python",
+    "license": "MIT",
+    "topics": [
+     "agents",
+     "ai",
+     "ai-agents",
+     "aiagentframework",
+     "llms"
+    ],
+    "pushed_at": "2026-12-11T02:15:47Z",
+    "created_at": "2023-10-27T03:26:59Z"
+   },
+   "reviewed_on": "2026-12-11"
+  },
+  {
+   "slug": "paperclipai-paperclip",
+   "name": "Paperclip",
+   "blurb": "An open-source control plane for running teams of AI agents against business goals.",
+   "title": "Paperclip review: managing teams of AI agents at work",
+   "description": "Paperclip review: how the open-source app runs agent teams with goals, budgets and governance, who it is for, and how it compares with CrewAI and AutoGPT.",
+   "heading": "Paperclip manages agents the way a company manages staff",
+   "lede": "Paperclip is not a framework for writing agents. It is a Node.js server and React dashboard for organising agents you already have into a team with goals, roles, budgets and approval rules.",
+   "sections": [
+    {
+     "heading": "What it is for",
+     "body": [
+      "You define a goal, assign agents from any provider or harness to roles, set spending limits and approve plans before they run. The dashboard tracks tasks, costs, permissions and history in one place. Its own tagline sums up the positioning: if an individual coding agent is an employee, Paperclip is the company. It is MIT licensed, with a hosted cloud version on a waitlist."
+     ]
+    },
+    {
+     "heading": "Who it fits",
+     "body": [
+      "Operators and founders running several coding or business agents in parallel who need visibility into what each one is doing and what it costs. It is also useful for teams experimenting with agent-run projects that require human sign-off."
+     ]
+    },
+    {
+     "heading": "Tradeoffs against alternatives",
+     "body": [
+      "Paperclip adds governance on top of agents rather than making any single agent smarter, so weak agents stay weak. Long-running autonomous work still needs clear goals and review. If you want to write the agent logic itself, use [[crewaiinc-crewai|CrewAI]], [[langchain-ai-langgraph|LangGraph]] or [[openai-openai-agents-python|OpenAI Agents SDK]]. [[significant-gravitas-autogpt|AutoGPT]] and [[agno-agi-agno|Agno]] offer comparable business-automation layers with different hosting models."
+     ]
+    },
+    {
+     "heading": "What to set up first",
+     "body": [
+      "Start with one goal, two or three agents and a strict budget, then expand once the reporting tells you what each agent actually does. Define which actions require approval, such as spending, publishing or merging code, before letting anything run unattended. Keep agent credentials scoped to the minimum each role needs. Review the cost and history views weekly at first; they are the main reason to use the tool, and they reveal agents that loop or duplicate work."
+     ]
+    }
+   ],
+   "choose": [
+    "You already run several agents and need budgets and approvals.",
+    "You want one dashboard for tasks, costs and history.",
+    "Self-hosting an MIT-licensed control plane matters to you."
+   ],
+   "skip": [
+    "You are still building your first agent.",
+    "You need a library API rather than an application.",
+    "Fully unattended operation without review is the goal."
+   ],
+   "snapshot": {
+    "slug": "paperclipai-paperclip",
+    "name": "paperclip",
+    "full_name": "paperclipai/paperclip",
+    "owner": "paperclipai",
+    "owner_avatar": "https://avatars.githubusercontent.com/u/264498616?v=4",
+    "url": "https://github.com/paperclipai/paperclip",
+    "description": "The open-source app everyone uses to manage agents at work",
+    "category": "Agent Frameworks",
+    "stars": 120972,
+    "forks": 20191,
+    "momentum": 83,
+    "rank": 10,
+    "language": "TypeScript",
+    "license": "MIT",
+    "topics": [
+     "acpx",
+     "agent-orchestration",
+     "agent-skills",
+     "agentic-ai",
+     "ai-agents",
+     "ai-engineering",
+     "ai-governance",
+     "ai-tools",
+     "autonomous-agents",
+     "claude",
+     "claude-code",
+     "claude-skills",
+     "codex",
+     "hermes",
+     "llm",
+     "mcp",
+     "multi-agent",
+     "openclaw",
+     "project-management",
+     "workflow-automation"
+    ],
+    "pushed_at": "2026-12-11T03:36:05Z",
+    "created_at": "2026-03-02T15:01:51Z"
+   },
+   "reviewed_on": "2026-12-11"
+  },
+  {
+   "slug": "getzep-graphiti",
+   "name": "Graphiti",
+   "blurb": "Temporal knowledge graphs that track how facts change, from the Zep team.",
+   "title": "Graphiti review: temporal knowledge graphs for agents",
+   "description": "Graphiti review: how Zep's framework builds time-aware context graphs with provenance, what infrastructure it needs, and how it compares with Mem0 and Cognee.",
+   "heading": "Graphiti remembers when a fact was true, not only that it was said",
+   "lede": "Graphiti builds a knowledge graph from conversations and documents in which every fact carries time and source information. That makes it a strong fit when answers depend on what changed and when.",
+   "sections": [
+    {
+     "heading": "What it is for",
+     "body": [
+      "Agents can query entities and relationships that update incrementally as new data arrives, rather than re-indexing everything. Facts that are superseded are marked rather than silently overwritten, and provenance links back to the source episode. The library is Apache-2.0 and comes from Zep, which also sells a managed memory service built on it."
+     ]
+    },
+    {
+     "heading": "Who it fits",
+     "body": [
+      "Teams building assistants for CRM, support, compliance or personal knowledge where relationships matter and history must be explainable. It suits engineers comfortable running a graph database.",
+      "A concrete example: an account-management assistant that must know a customer switched plans in March, who approved it, and what the previous plan was. A plain vector memory tends to return both plans with no sense of order; a temporal graph can answer with the current state and its history."
+     ]
+    },
+    {
+     "heading": "Tradeoffs against alternatives",
+     "body": [
+      "You need a graph backend such as Neo4j or FalkorDB plus model calls for entity extraction, so operating cost and complexity exceed a simple vector memory. Extraction quality depends on the model you choose. [[mem0ai-mem0|Mem0]] is faster to adopt for preference-style memory, [[topoteretes-cognee|Cognee]] focuses on turning document collections into graphs, and [[letta-ai-letta|Letta]] bundles memory into an agent runtime."
+     ]
+    },
+    {
+     "heading": "How to evaluate it",
+     "body": [
+      "Feed Graphiti a realistic history in which some facts change, for example a customer moving plans or a person changing jobs, and confirm that queries return the current state while older facts remain traceable. Measure ingestion cost per episode with your chosen model, since extraction runs on every new message or document. Test the graph backend you intend to operate in production rather than only the quick-start one, and check how you will back it up and migrate its schema."
+     ]
+    }
+   ],
+   "choose": [
+    "Answers depend on how facts changed over time.",
+    "You need provenance for every remembered fact.",
+    "Your team can run and tune a graph database."
+   ],
+   "skip": [
+    "Short-term chat history or simple preferences are enough.",
+    "You want zero additional infrastructure.",
+    "Model calls for extraction would dominate your costs."
+   ],
+   "snapshot": {
+    "slug": "getzep-graphiti",
+    "name": "graphiti",
+    "full_name": "getzep/graphiti",
+    "owner": "getzep",
+    "owner_avatar": "https://avatars.githubusercontent.com/u/132832125?v=4",
+    "url": "https://github.com/getzep/graphiti",
+    "description": "Build Real-Time Knowledge Graphs for AI Agents",
+    "category": "Memory & State",
+    "stars": 33458,
+    "forks": 3459,
+    "momentum": 77,
+    "rank": 43,
+    "language": "Python",
+    "license": "Apache-2.0",
+    "topics": [
+     "agents",
+     "graph",
+     "llms",
+     "rag"
+    ],
+    "pushed_at": "2026-12-10T21:46:13Z",
+    "created_at": "2024-08-08T22:08:30Z"
+   },
+   "reviewed_on": "2026-12-11"
+  },
+  {
+   "slug": "pydantic-pydantic-ai",
+   "name": "Pydantic AI",
+   "blurb": "A typed Python agent SDK from the Pydantic team, with model fallback and validation built in.",
+   "title": "Pydantic AI review: typed Python agent framework",
+   "description": "Pydantic AI review: why typed outputs and dependency injection make agents easier to test, how it compares with LangChain and OpenAI Agents SDK, and limits.",
+   "heading": "Pydantic AI treats agents like well-typed Python code",
+   "lede": "Pydantic AI comes from the maintainers of Pydantic, the validation library behind many Python APIs. It brings the same discipline to agents: typed inputs, validated outputs and plain Python control flow.",
+   "sections": [
+    {
+     "heading": "What it is for",
+     "body": [
+      "You define an agent with a model, instructions, tools and an output type; responses that fail validation are retried rather than passed downstream. Switching providers is a string change, and you can configure a fallback model for when one provider fails. The project now spans realtime voice, image generation and embeddings, and integrates with Pydantic Logfire for tracing. It is MIT licensed."
+     ]
+    },
+    {
+     "heading": "Who it fits",
+     "body": [
+      "Backend engineers who want agents that behave like the rest of their typed codebase, with unit tests, dependency injection and static checks. Data extraction and structured-output tasks benefit most.",
+      "A typical win is invoice or form extraction: define the fields once as a model, and every response either validates or is retried with the error, so downstream code never sees half-parsed data. The same pattern works for routing, classification and tool arguments."
+     ]
+    },
+    {
+     "heading": "Tradeoffs against alternatives",
+     "body": [
+      "It offers fewer ready-made integrations than [[langchain-ai-langchain|LangChain]] and less built-in multi-agent choreography than [[crewaiinc-crewai|CrewAI]]. For graph-style long-running workflows, pair it with your own orchestration or consider [[langchain-ai-langgraph|LangGraph]]. Against the [[openai-openai-agents-python|OpenAI Agents SDK]] the choice often comes down to typing depth versus handoff primitives."
+     ]
+    },
+    {
+     "heading": "How to get the most from it",
+     "body": [
+      "Model your outputs as precise Pydantic types and let validation catch bad responses instead of parsing free text yourself. Use dependency injection for databases and API clients so tests can swap in fakes. Configure a fallback model for production and record which one served each request. Connect tracing from the start; Logfire integrates closely, and OpenTelemetry-compatible tools also work. Keep agents small and compose them in ordinary Python rather than reaching for a heavier orchestration layer too early."
+     ]
+    }
+   ],
+   "choose": [
+    "Correct, validated structured output matters more than breadth.",
+    "Your team values type checking and testable dependencies.",
+    "You want easy provider switching with automatic fallback."
+   ],
+   "skip": [
+    "You need hundreds of prebuilt connectors out of the box.",
+    "You prefer declarative role-based multi-agent setups.",
+    "Your stack is TypeScript rather than Python."
+   ],
+   "snapshot": {
+    "slug": "pydantic-pydantic-ai",
+    "name": "pydantic-ai",
+    "full_name": "pydantic/pydantic-ai",
+    "owner": "pydantic",
+    "owner_avatar": "https://avatars.githubusercontent.com/u/110818415?v=4",
+    "url": "https://github.com/pydantic/pydantic-ai",
+    "description": "How Python does AI. Agents, realtime voice, image generation, embeddings. Every model, every interface, typed end to end.",
+    "category": "Agent SDKs",
+    "stars": 21641,
+    "forks": 3438,
+    "momentum": 76,
+    "rank": 62,
+    "language": "Python",
+    "license": "MIT",
+    "topics": [
+     "agent-framework",
+     "genai",
+     "harness",
+     "harness-engineering",
+     "llm",
+     "pydantic",
+     "python"
+    ],
+    "pushed_at": "2026-12-11T03:35:55Z",
+    "created_at": "2024-06-21T15:55:04Z"
+   },
+   "reviewed_on": "2026-12-11"
+  },
+  {
+   "slug": "microsoft-autogen",
+   "name": "AutoGen",
+   "blurb": "Microsoft's pioneering multi-agent framework, now archived in favour of Agent Framework.",
+   "title": "AutoGen review: archived, plus where to migrate",
+   "description": "AutoGen review: Microsoft archived the multi-agent framework. What that means for existing users, the official migration path, and maintained alternatives.",
+   "heading": "AutoGen is archived: plan a migration, not a new project",
+   "lede": "AutoGen shaped how many developers think about conversational multi-agent systems. Microsoft has now archived the repository and states it provides no bug fixes, security fixes or support.",
+   "sections": [
+    {
+     "heading": "What it is for",
+     "body": [
+      "Historically, AutoGen let agents talk to each other and to humans to solve tasks, with code execution and group-chat patterns that inspired many later frameworks. The repository remains available for reference, and much existing research code depends on it."
+     ]
+    },
+    {
+     "heading": "Who it fits now",
+     "body": [
+      "Only teams maintaining existing AutoGen systems, or researchers reproducing published results. Microsoft directs new users to Microsoft Agent Framework and publishes a migration guide from AutoGen. AG2, a community-run continuation of the earlier AutoGen line, is another option for code written against the older API.",
+      "If your team learned multi-agent design on AutoGen, that knowledge transfers. Group chat, tool-using assistants and human proxies all have counterparts in maintained frameworks, so a migration is mostly mechanical work rather than a redesign of how your agents cooperate."
+     ]
+    },
+    {
+     "heading": "Tradeoffs against alternatives",
+     "body": [
+      "Staying on an archived framework means unpatched vulnerabilities in it and its dependencies, so isolate it and avoid sensitive data. If you are choosing fresh, maintained frameworks with similar multi-agent ideas include [[crewaiinc-crewai|CrewAI]], [[camel-ai-camel|CAMEL]] and [[openai-openai-agents-python|OpenAI Agents SDK]]; [[langchain-ai-langgraph|LangGraph]] suits teams that want explicit control instead of free-form agent conversation."
+     ]
+    },
+    {
+     "heading": "A practical migration path",
+     "body": [
+      "Inventory where AutoGen is used, which agent patterns you rely on and which dependencies it pulls in. Read the official migration guide to Microsoft Agent Framework and port one workflow end to end, comparing outputs on a fixed set of tasks before switching traffic. Meanwhile, run the existing system in an isolated environment with pinned dependencies and no access to sensitive data. If you depend on the older 0.2-style API, compare the effort of moving to AG2 with a full port to a different framework."
+     ]
+    }
+   ],
+   "choose": [
+    "You must keep an existing AutoGen system running during migration.",
+    "You are reproducing research that was built on it.",
+    "You need it as a reference while porting to a maintained framework."
+   ],
+   "skip": [
+    "You are starting a new project.",
+    "The system handles sensitive or regulated data.",
+    "You need security fixes or vendor support."
+   ],
+   "snapshot": {
+    "slug": "microsoft-autogen",
+    "name": "autogen",
+    "full_name": "microsoft/autogen",
+    "owner": "microsoft",
+    "owner_avatar": "https://avatars.githubusercontent.com/u/6154722?v=4",
+    "url": "https://github.com/microsoft/autogen",
+    "description": "A programming framework for agentic AI",
+    "category": "Multi-Agent",
+    "stars": 61986,
+    "forks": 9459,
+    "momentum": 75,
+    "rank": 63,
+    "language": "Python",
+    "license": "CC-BY-4.0",
+    "topics": [
+     "agentic",
+     "agentic-agi",
+     "agents",
+     "ai",
+     "autogen",
+     "autogen-ecosystem",
+     "chatgpt",
+     "framework",
+     "llm-agent",
+     "llm-framework"
+    ],
+    "pushed_at": "2026-11-12T10:19:36Z",
+    "created_at": "2023-08-18T11:43:45Z"
+   },
+   "reviewed_on": "2026-12-11"
+  },
+  {
+   "slug": "run-llama-llama-index",
+   "name": "LlamaIndex",
+   "blurb": "A data framework for retrieval and agents, now centred on document parsing and extraction.",
+   "title": "LlamaIndex review: RAG and document agents compared",
+   "description": "LlamaIndex review: its strengths in parsing, indexing and retrieval for agents, the role of LlamaParse, and when LangChain or a lighter SDK is a better fit.",
+   "heading": "LlamaIndex is strongest where your data is messy documents",
+   "lede": "LlamaIndex began as a toolkit for connecting language models to private data. Its current focus, stated in the README, is document parsing and extraction, with the open-source framework still covering retrieval, agents and workflows.",
+   "sections": [
+    {
+     "heading": "What it is for",
+     "body": [
+      "The MIT-licensed framework provides loaders, indexes, query engines and agent workflows over your data. LlamaParse is the commercial service for difficult PDFs, scans and tables; LiteParse is the team's free, fast text parser. Together they target the hardest part of retrieval-augmented generation: getting clean text and structure out of real documents."
+     ]
+    },
+    {
+     "heading": "Who it fits",
+     "body": [
+      "Teams building question answering, extraction or research agents over contracts, reports, manuals or filings, where retrieval quality decides whether the agent is useful.",
+      "Examples include a due-diligence assistant answering questions across hundreds of contracts, a support bot grounded in product manuals with tables and diagrams, and an analyst agent extracting figures from quarterly filings. In each case, better parsing and indexing improves answers more than switching models does."
+     ]
+    },
+    {
+     "heading": "Tradeoffs against alternatives",
+     "body": [
+      "The best parsing quality sits in the paid service, so compare it against open parsers on your own files. For general integrations and orchestration, [[langchain-ai-langchain|LangChain]] and [[langchain-ai-langgraph|LangGraph]] are broader. When memory about users matters more than documents, look at [[mem0ai-mem0|Mem0]] or [[topoteretes-cognee|Cognee]] instead."
+     ]
+    },
+    {
+     "heading": "How to evaluate it",
+     "body": [
+      "Collect twenty or thirty of your hardest real documents, including scans, tables and multi-column layouts, and compare parsing output from LlamaParse, LiteParse and any open-source parser you already use. Then measure retrieval quality with questions whose answers you know. Most retrieval failures trace back to parsing and chunking rather than to the model, so time spent here pays off. Keep the framework version pinned and isolate integrations you do not use to reduce dependency churn."
+     ]
+    }
+   ],
+   "choose": [
+    "Your agent lives or dies on document retrieval quality.",
+    "You want mature indexing and query abstractions in Python.",
+    "A managed parsing service for hard PDFs is acceptable."
+   ],
+   "skip": [
+    "Your agent rarely touches documents.",
+    "You need everything open source including best-in-class parsing.",
+    "You want a minimal dependency footprint."
+   ],
+   "snapshot": {
+    "slug": "run-llama-llama-index",
+    "name": "llama_index",
+    "full_name": "run-llama/llama_index",
+    "owner": "run-llama",
+    "owner_avatar": "https://avatars.githubusercontent.com/u/130722866?v=4",
+    "url": "https://github.com/run-llama/llama_index",
+    "description": "LlamaIndex is the document processing platform for AI",
+    "category": "Agent Frameworks",
+    "stars": 53212,
+    "forks": 8781,
+    "momentum": 79,
+    "rank": 21,
+    "language": "Python",
+    "license": "MIT",
+    "topics": [
+     "agents",
+     "application",
+     "data",
+     "fine-tuning",
+     "framework",
+     "llamaindex",
+     "llm",
+     "multi-agents",
+     "rag",
+     "vector-database"
+    ],
+    "pushed_at": "2026-12-08T21:27:34Z",
+    "created_at": "2022-11-02T04:24:54Z"
+   },
+   "reviewed_on": "2026-12-11"
+  },
+  {
+   "slug": "significant-gravitas-autogpt",
+   "name": "AutoGPT",
+   "blurb": "The original autonomous-agent project, now a platform of task-specific AI experts.",
+   "title": "AutoGPT review: from viral demo to agent platform",
+   "description": "AutoGPT review: what the platform does today with its Otto coordinator and experts, hosted versus self-hosted options, licensing caveats, and alternatives.",
+   "heading": "AutoGPT today is a business-automation platform, not the 2023 demo",
+   "lede": "AutoGPT became famous as the first widely used autonomous GPT agent. The current project presents a team of AI experts for research, content, sales and operations, coordinated by an assistant called Otto.",
+   "sections": [
+    {
+     "heading": "What it is for",
+     "body": [
+      "You describe work in plain English, Otto routes it to experts, and you can shape each expert with instructions, context, skills and connected apps. There is a managed platform with pricing, and a self-hosting path for teams that want their own infrastructure and model access."
+     ]
+    },
+    {
+     "heading": "Who it fits",
+     "body": [
+      "Small teams and operators who want recurring knowledge work handled by configured assistants without writing framework code, and who value a polished interface over deep customisation.",
+      "Typical examples are weekly research summaries on competitors, first drafts of blog posts and social copy, lead research before sales calls, and recurring operations checklists. Each expert can keep its own instructions and connected apps, so repeated work gets more consistent over time."
+     ]
+    },
+    {
+     "heading": "Tradeoffs against alternatives",
+     "body": [
+      "GitHub does not report a single standard licence for the repository, so read the licence files for each component before self-hosting commercially. Results depend heavily on the connected tools and your instructions. Developers who want code-level control should look at [[crewaiinc-crewai|CrewAI]] or [[langchain-ai-langgraph|LangGraph]]; [[paperclipai-paperclip|Paperclip]] and [[agno-agi-agno|Agno]] offer alternative ways to run agent teams for a business."
+     ]
+    },
+    {
+     "heading": "How to evaluate it",
+     "body": [
+      "Pick two or three recurring tasks you already do by hand, brief the relevant experts, and compare their output and time saved over a couple of weeks. Check which connected apps each expert needs and what permissions you are granting. If you plan to self-host, confirm the licence of each component, the infrastructure required and how upgrades are delivered. Keep a person reviewing anything sent to customers until the quality is proven on your own work."
+     ]
+    }
+   ],
+   "choose": [
+    "You want configurable assistants for recurring business tasks.",
+    "A managed platform with an optional self-host path suits you.",
+    "Non-developers need to brief and adjust the agents."
+   ],
+   "skip": [
+    "You need a permissively licensed library to embed.",
+    "You want low-level control of every agent step.",
+    "You expect the classic 2023 command-line AutoGPT."
+   ],
+   "snapshot": {
+    "slug": "significant-gravitas-autogpt",
+    "name": "AutoGPT",
+    "full_name": "Significant-Gravitas/AutoGPT",
+    "owner": "Significant-Gravitas",
+    "owner_avatar": "https://avatars.githubusercontent.com/u/130738209?v=4",
+    "url": "https://github.com/Significant-Gravitas/AutoGPT",
+    "description": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access.",
+    "category": "Autonomous Agents",
+    "stars": 188433,
+    "forks": 45801,
+    "momentum": 85,
+    "rank": 5,
+    "language": "Python",
+    "license": "NOASSERTION",
+    "topics": [
+     "agentic-ai",
+     "agentic-workflow",
+     "agents",
+     "ai",
+     "ai-agent-builder",
+     "ai-agents",
+     "artificial-intelligence",
+     "automation",
+     "autonomous-agents",
+     "claude",
+     "gpt",
+     "llm",
+     "mcp",
+     "mcp-client",
+     "n8n-alternative",
+     "no-code",
+     "openai",
+     "python",
+     "self-hosted",
+     "workflow-automation"
+    ],
+    "pushed_at": "2026-12-11T03:34:13Z",
+    "created_at": "2023-03-16T09:21:07Z"
+   },
+   "reviewed_on": "2026-12-11"
+  },
+  {
+   "slug": "browser-use-browser-use",
+   "name": "Browser Use",
+   "blurb": "An open-source agent that drives a real browser by writing Python against Chrome DevTools.",
+   "title": "Browser Use review: AI browser automation agent",
+   "description": "Browser Use review: how the open-source browser agent works, when its cloud stealth browsers matter, and how it compares with Playwright and computer-use tools.",
+   "heading": "Browser Use lets the model write its own browser automation",
+   "lede": "Browser Use gives a language model a persistent Python REPL, helper functions and raw Chrome DevTools Protocol access, then lets it complete a web task by writing and running code step by step.",
+   "sections": [
+    {
+     "heading": "What it is for",
+     "body": [
+      "Tasks like filling multi-page forms, comparing prices, or booking appointments on sites without an API. It works with any model, runs locally under the MIT licence, and can use Browser Use Cloud for hosted browsers designed to pass bot protection. The README cites the company's own stealth benchmark results, which you should treat as vendor claims."
+     ]
+    },
+    {
+     "heading": "Who it fits",
+     "body": [
+      "Developers automating websites that change often, where hand-written selectors keep breaking, and teams prototyping web agents that need to adapt to unfamiliar pages.",
+      "Good first projects are monitoring prices or availability across several sites, gathering public information into a spreadsheet, or walking through a booking flow up to the final confirmation, where a person takes over."
+     ]
+    },
+    {
+     "heading": "Tradeoffs against alternatives",
+     "body": [
+      "Model-driven browsing is slower and costlier per task than a deterministic Playwright script and can take unexpected actions, so constrain permissions and review purchases or submissions. Bypassing bot walls may violate site terms. For desktop applications beyond the browser, computer-use agents such as Cua fit better; for tool access through APIs, [[composiohq-composio|Composio]] avoids the browser entirely."
+     ]
+    },
+    {
+     "heading": "How to run it responsibly",
+     "body": [
+      "Give the agent a separate browser profile with no saved passwords or payment methods, and require confirmation before purchases, submissions or messages. Log every action so you can audit what happened. Start with tasks that are read-only, such as collecting information, before allowing writes. Respect robots rules and site terms, and prefer official APIs where they exist. Measure success rate and cost over a batch of runs, because single successful demos hide the long tail of failures."
+     ]
+    }
+   ],
+   "choose": [
+    "The target site has no API and changes layout often.",
+    "You want an open-source agent that works with any model.",
+    "Occasional human review of actions is acceptable."
+   ],
+   "skip": [
+    "A stable Playwright script already does the job.",
+    "The site's terms prohibit automated access.",
+    "Per-task latency and model cost must be minimal."
+   ],
+   "snapshot": {
+    "slug": "browser-use-browser-use",
+    "name": "browser-use",
+    "full_name": "browser-use/browser-use",
+    "owner": "browser-use",
+    "owner_avatar": "https://avatars.githubusercontent.com/u/192012301?v=4",
+    "url": "https://github.com/browser-use/browser-use",
+    "description": "Stealth browser infrastructure for AI agents. 90.5% through bot walls on Stealth Bench V2, #1 of 7.",
+    "category": "Tools & Browser",
+    "stars": 123211,
+    "forks": 13801,
+    "momentum": 83,
+    "rank": 9,
+    "language": "Python",
+    "license": "MIT",
+    "topics": [
+     "ai-agents",
+     "ai-tools",
+     "browser-agent",
+     "browser-automation",
+     "browser-infrastructure",
+     "browser-use",
+     "cdp",
+     "cloud-browser",
+     "computer-use",
+     "headless-browser",
+     "llm",
+     "mcp",
+     "playwright",
+     "python",
+     "remote-browser",
+     "stealth-browser",
+     "web-automation",
+     "web-scraping"
+    ],
+    "pushed_at": "2026-12-09T15:50:25Z",
+    "created_at": "2024-10-31T16:00:56Z"
+   },
+   "reviewed_on": "2026-12-11"
+  },
+  {
+   "slug": "foundationagents-metagpt",
+   "name": "MetaGPT",
+   "blurb": "A multi-agent framework that simulates a software company with defined roles.",
+   "title": "MetaGPT review: multi-agent software company framework",
+   "description": "MetaGPT review: how role-based agents with standard operating procedures generate software, the project's current activity, and alternatives like CrewAI.",
+   "heading": "MetaGPT encodes a software team's process into agents",
+   "lede": "MetaGPT assigns product manager, architect, project manager and engineer roles to language-model agents and has them follow standard operating procedures to turn a one-line requirement into documents and code.",
+   "sections": [
+    {
+     "heading": "What it is for",
+     "body": [
+      "Its main contribution is structure: agents exchange formal artefacts such as requirement documents and designs instead of free chat, which reduces drift. The MIT-licensed framework is widely cited in multi-agent research and remains a good reference for SOP-driven designs."
+     ]
+    },
+    {
+     "heading": "Who it fits",
+     "body": [
+      "Researchers and builders studying how process and role definitions affect multi-agent output, and teams prototyping specification-first code generation.",
+      "It is also a useful teaching tool. Watching a product manager agent write requirements that an architect agent then turns into a design makes the value of structured hand-offs obvious, and the same lesson applies to any multi-agent system you build later, whatever framework you choose."
+     ]
+    },
+    {
+     "heading": "Tradeoffs against alternatives",
+     "body": [
+      "The repository's most recent push was in January 2026 while the team promotes its commercial MGX product, so expect slower maintenance. Generated projects still need real engineering review. ChatDev explores a similar virtual software company idea; [[crewaiinc-crewai|CrewAI]] is a more general maintained framework for role-based teams; modern coding agents are usually more practical for day-to-day development."
+     ]
+    },
+    {
+     "heading": "How to use it today",
+     "body": [
+      "Treat MetaGPT as a reference design and experimental tool. Run it on small, well-specified requirements and study the intermediate documents it produces; they often teach more than the generated code. Pin versions, since maintenance has slowed, and expect to adapt prompts and model settings for current models. If you like the idea of standard operating procedures between agents, you can apply the same pattern inside a maintained framework while keeping MetaGPT as a guide."
+     ]
+    }
+   ],
+   "choose": [
+    "You want to study or reuse SOP-style multi-agent design.",
+    "Formal intermediate artefacts suit your workflow.",
+    "Research reproducibility matters more than active development."
+   ],
+   "skip": [
+    "You need an actively maintained production framework.",
+    "You expect production-ready software from one prompt.",
+    "A single coding agent already fits your workflow."
+   ],
+   "snapshot": {
+    "slug": "foundationagents-metagpt",
+    "name": "MetaGPT",
+    "full_name": "FoundationAgents/MetaGPT",
+    "owner": "FoundationAgents",
+    "owner_avatar": "https://avatars.githubusercontent.com/u/198047230?v=4",
+    "url": "https://github.com/FoundationAgents/MetaGPT",
+    "description": "🌟 The Multi-Agent Framework: First AI Software Company, Towards Natural Language Programming",
+    "category": "Multi-Agent",
+    "stars": 71617,
+    "forks": 9141,
+    "momentum": 49,
+    "rank": 235,
+    "language": "Python",
+    "license": "MIT",
+    "topics": [
+     "agent",
+     "gpt",
+     "llm",
+     "metagpt",
+     "multi-agent"
+    ],
+    "pushed_at": "2026-01-21T10:12:33Z",
+    "created_at": "2023-06-30T09:04:55Z"
+   },
+   "reviewed_on": "2026-12-11"
+  },
+  {
+   "slug": "agno-agi-agno",
+   "name": "Agno",
+   "blurb": "An agent platform that pairs an SDK with AgentOS for running agents as durable services.",
+   "title": "Agno review: agent framework plus AgentOS runtime",
+   "description": "Agno review: how its SDK, AgentOS runtime and Company OS fit together, what self-hosting means for your data, and how it compares with CrewAI and LangGraph.",
+   "heading": "Agno focuses on running agents as services you control",
+   "lede": "Agno, previously known as Phidata, now describes itself as a self-managing agent platform. You build agents and teams, then run them on AgentOS inside your own cloud with authentication, approvals and scheduling built in.",
+   "sections": [
+    {
+     "heading": "What it is for",
+     "body": [
+      "Build with the Agno SDK, or bring agents written with the Claude Agent or Codex SDKs, and combine them into teams and workflows. AgentOS exposes them through a REST API, an MCP server and chat interfaces such as Slack, and handles role-based access, resume and replay, human approvals and durable execution. Company OS layers projects, tasks and routines on top. The code is Apache-2.0."
+     ]
+    },
+    {
+     "heading": "Who it fits",
+     "body": [
+      "Teams that want production plumbing for agents without assembling it from separate libraries, and that need data to stay in their own infrastructure.",
+      "Examples include an internal support agent exposed to employees in Slack, a customer-facing assistant behind your product's REST API, and recurring routines such as weekly reporting that run on a schedule with a person approving results. Because AgentOS also exposes an MCP server, the same agents can be used from Claude or ChatGPT."
+     ]
+    },
+    {
+     "heading": "Tradeoffs against alternatives",
+     "body": [
+      "Adopting the platform means accepting its conventions for runtime, storage and UI, which is heavier than a pure library such as [[pydantic-pydantic-ai|Pydantic AI]]. [[langchain-ai-langgraph|LangGraph]] offers lower-level control of state; [[crewaiinc-crewai|CrewAI]] is simpler for role-based crews; [[paperclipai-paperclip|Paperclip]] concentrates on governance of existing agents."
+     ]
+    },
+    {
+     "heading": "How to evaluate it",
+     "body": [
+      "Start from one of the prebuilt templates, deploy a single agent on AgentOS in a test account, and exercise the features you would otherwise build yourself: authentication, approvals, scheduling and replay. Check how state and knowledge are stored in your cloud and how you would back them up. Confirm that traces show enough detail for debugging. If you mainly need the SDK, try it without AgentOS first and add the runtime only when operational needs justify it."
+     ]
+    }
+   ],
+   "choose": [
+    "You need agents exposed as APIs and MCP servers with auth.",
+    "Data must stay in your own cloud.",
+    "Approvals, scheduling and replay are requirements."
+   ],
+   "skip": [
+    "A small script with one agent is all you need.",
+    "You want to avoid platform conventions.",
+    "Your team is TypeScript-first."
+   ],
+   "snapshot": {
+    "slug": "agno-agi-agno",
+    "name": "agno",
+    "full_name": "agno-agi/agno",
+    "owner": "agno-agi",
+    "owner_avatar": "https://avatars.githubusercontent.com/u/104874993?v=4",
+    "url": "https://github.com/agno-agi/agno",
+    "description": "The self-managing agent platform",
+    "category": "Agent Frameworks",
+    "stars": 43457,
+    "forks": 6439,
+    "momentum": 79,
+    "rank": 29,
+    "language": "Python",
+    "license": "Apache-2.0",
+    "topics": [
+     "agents",
+     "ai",
+     "ai-agents",
+     "developer-tools",
+     "python"
+    ],
+    "pushed_at": "2026-12-11T03:34:48Z",
+    "created_at": "2022-05-04T15:23:02Z"
+   },
+   "reviewed_on": "2026-12-11"
+  },
+  {
+   "slug": "openai-openai-agents-python",
+   "name": "OpenAI Agents SDK",
+   "blurb": "A small, provider-agnostic SDK for agents with handoffs, guardrails and tracing.",
+   "title": "OpenAI Agents SDK review: lightweight multi-agent kit",
+   "description": "OpenAI Agents SDK review: agents, handoffs, guardrails, sessions and sandbox agents explained, how provider-agnostic it is, and when LangGraph fits better.",
+   "heading": "The OpenAI Agents SDK keeps multi-agent design small",
+   "lede": "The Agents SDK is OpenAI's production successor to the experimental Swarm project. It offers a handful of primitives, agents with tools, handoffs between agents, guardrails and tracing, and stays out of the way otherwise.",
+   "sections": [
+    {
+     "heading": "What it is for",
+     "body": [
+      "You configure agents with instructions and tools, let one hand a conversation to another, validate inputs and outputs with guardrails, and inspect runs with built-in tracing. Sandbox agents come preconfigured to work inside a container. Despite the name it is provider-agnostic, supporting the Responses and Chat Completions APIs and many other models. It is MIT licensed and has a JavaScript and TypeScript version."
+     ]
+    },
+    {
+     "heading": "Who it fits",
+     "body": [
+      "Teams that want a minimal, well-documented foundation for tool-using and triage-style multi-agent apps, especially those already on OpenAI models.",
+      "Classic fits include a triage agent that routes customers to billing, technical or sales specialists, a research assistant that hands drafting to a writer agent, and coding helpers that run inside a sandbox container. The handoff model keeps each agent focused and its instructions short."
+     ]
+    },
+    {
+     "heading": "Tradeoffs against alternatives",
+     "body": [
+      "Fewer abstractions mean you build retrieval, long-term memory and complex persistence yourself or add libraries such as [[mem0ai-mem0|Mem0]]. [[langchain-ai-langgraph|LangGraph]] handles durable, branching workflows more explicitly. [[pydantic-pydantic-ai|Pydantic AI]] goes deeper on typed outputs, and [[google-adk-python|Google ADK]] is the closest equivalent for Gemini-first teams."
+     ]
+    },
+    {
+     "heading": "How to evaluate it",
+     "body": [
+      "Model one real workflow with two or three agents and explicit handoffs, add input and output guardrails for the risky parts, and inspect the traces to see where time and tokens go. Try a non-OpenAI model if portability matters to you, since provider-agnostic support is a key claim. Decide early how you will persist sessions and memory. If you are migrating from Swarm, map its routines and handoffs onto the SDK concepts; the ideas carry over closely."
+     ]
+    }
+   ],
+   "choose": [
+    "You want a small set of primitives that are easy to reason about.",
+    "Handoffs and guardrails match your design.",
+    "Built-in tracing is useful from day one."
+   ],
+   "skip": [
+    "You need durable checkpointing across long runs.",
+    "You want batteries-included retrieval and memory.",
+    "Your organisation avoids vendor-maintained SDKs."
+   ],
+   "snapshot": {
+    "slug": "openai-openai-agents-python",
+    "name": "openai-agents-python",
+    "full_name": "openai/openai-agents-python",
+    "owner": "openai",
+    "owner_avatar": "https://avatars.githubusercontent.com/u/14957082?v=4",
+    "url": "https://github.com/openai/openai-agents-python",
+    "description": "A lightweight, powerful framework for multi-agent workflows",
+    "category": "Multi-Agent",
+    "stars": 31148,
+    "forks": 5210,
+    "momentum": 77,
+    "rank": 47,
+    "language": "Python",
+    "license": "MIT",
+    "topics": [
+     "agents",
+     "ai",
+     "framework",
+     "harness",
+     "llm",
+     "openai",
+     "python"
+    ],
+    "pushed_at": "2026-12-11T03:16:31Z",
+    "created_at": "2025-03-11T03:42:36Z"
+   },
+   "reviewed_on": "2026-12-11"
+  },
+  {
+   "slug": "letta-ai-letta",
+   "name": "Letta",
+   "blurb": "Stateful agents with self-editing memory, from the creators of MemGPT.",
+   "title": "Letta review: stateful agents with long-term memory",
+   "description": "Letta review: how the former MemGPT manages agent memory, why active code moved to letta-code, deployment options, and how it compares with Mem0 and Graphiti.",
+   "heading": "Letta treats memory as the core of the agent, not an add-on",
+   "lede": "Letta, formerly MemGPT, builds agents that manage their own memory: they decide what to keep in context, what to archive and what to recall, so they can learn across long periods of use.",
+   "sections": [
+    {
+     "heading": "What it is for",
+     "body": [
+      "Long-lived assistants and agents that must accumulate knowledge about users, projects or codebases. Per the README, active development now lives in the letta-ai/letta-code repository, installed from npm, which includes the agent harness, a terminal interface, an App Server for self-hosting and the runtime behind Letta's desktop and web apps. This repository, Apache-2.0 licensed, last saw a push in October 2026."
+     ]
+    },
+    {
+     "heading": "Who it fits",
+     "body": [
+      "Builders of persistent personal assistants, tutoring or coding agents where continuity matters more than single-task speed.",
+      "Examples include a coding agent that remembers a repository's conventions and past decisions, a tutor that tracks what a student has mastered, and a personal assistant that builds up knowledge about routines and contacts. In each, the value compounds over months."
+     ]
+    },
+    {
+     "heading": "Tradeoffs against alternatives",
+     "body": [
+      "Memory self-management costs extra model calls and needs evaluation to confirm the agent stores the right things. Check which repository and package you depend on given the move. [[mem0ai-mem0|Mem0]] adds memory to any agent with less commitment; [[getzep-graphiti|Graphiti]] provides time-aware fact graphs; [[memtensor-memos|MemOS]] and [[topoteretes-cognee|Cognee]] focus on memory infrastructure."
+     ]
+    },
+    {
+     "heading": "How to evaluate it",
+     "body": [
+      "Install the current letta-code package rather than older MemGPT-era releases, and confirm which repository and documentation apply to your version. Run an agent over several sessions with deliberate changes in facts and preferences, then inspect its memory blocks to see what it chose to keep. Measure the extra calls memory management adds per turn. Decide whether you will use the hosted service, the desktop app or a self-hosted App Server, since operations differ for each."
+     ]
+    }
+   ],
+   "choose": [
+    "Agent continuity over weeks or months is the main goal.",
+    "You want memory management designed into the runtime.",
+    "A self-hostable App Server fits your deployment."
+   ],
+   "skip": [
+    "You only need short session memory.",
+    "You want to keep your current agent framework and add memory.",
+    "Extra calls for memory management are unaffordable."
+   ],
+   "snapshot": {
+    "slug": "letta-ai-letta",
+    "name": "letta",
+    "full_name": "letta-ai/letta",
+    "owner": "letta-ai",
+    "owner_avatar": "https://avatars.githubusercontent.com/u/177780362?v=4",
+    "url": "https://github.com/letta-ai/letta",
+    "description": "Platform for stateful agents: AI with advanced memory that can learn and self-improve over time.",
+    "category": "Memory & State",
+    "stars": 25708,
+    "forks": 2704,
+    "momentum": 67,
+    "rank": 175,
+    "language": "",
+    "license": "Apache-2.0",
+    "topics": [
+     "ai",
+     "ai-agents",
+     "llm",
+     "llm-agent"
+    ],
+    "pushed_at": "2026-10-18T22:28:04Z",
+    "created_at": "2023-10-11T07:38:37Z"
+   },
+   "reviewed_on": "2026-12-11"
+  },
+  {
+   "slug": "topoteretes-cognee",
+   "name": "Cognee",
+   "blurb": "Open-source agent memory that turns documents and conversations into a queryable knowledge graph.",
+   "title": "Cognee review: open-source knowledge graph memory",
+   "description": "Cognee review: how it builds self-hosted knowledge graphs for agent memory, running with local models or an API key, and how it compares with Graphiti and Mem0.",
+   "heading": "Cognee builds a memory graph you can host yourself",
+   "lede": "Cognee ingests documents, code and conversations, builds a knowledge graph with embeddings alongside it, and lets agents search and reuse that knowledge across sessions.",
+   "sections": [
+    {
+     "heading": "What it is for",
+     "body": [
+      "Giving agents persistent long-term memory grounded in your own material rather than only chat history. It is Apache-2.0 licensed and self-hosted. With an LLM API key you get the full pipeline; without one, the README says it can run on a CPU with small local models, which is useful for private or offline evaluation."
+     ]
+    },
+    {
+     "heading": "Who it fits",
+     "body": [
+      "Developers who want graph-structured memory over mixed sources and prefer open source they control, including teams experimenting with private data.",
+      "Examples include a research assistant connecting people, companies and events across many reports, an engineering helper that links code, tickets and design notes, and a support agent that combines product documentation with past conversations. The graph lets the agent follow relationships instead of matching keywords."
+     ]
+    },
+    {
+     "heading": "Tradeoffs against alternatives",
+     "body": [
+      "Graph construction quality depends on the model, and small local models trade accuracy for privacy and cost. Operating a graph plus vector store adds moving parts. [[getzep-graphiti|Graphiti]] emphasises temporal changes and provenance; [[mem0ai-mem0|Mem0]] is simpler for user preferences; [[run-llama-llama-index|LlamaIndex]] is the better fit when the task is document retrieval rather than memory."
+     ]
+    },
+    {
+     "heading": "How to evaluate it",
+     "body": [
+      "Ingest a representative slice of your documents and conversations, then ask questions that require connecting facts across sources, which is where a graph should beat plain vector search. Compare results with a frontier model and with a small local model to understand the quality gap before committing to either. Check how updates and deletions propagate through the graph, and how much storage and processing time a full re-ingest takes for your data volume."
+     ]
+    }
+   ],
+   "choose": [
+    "You want self-hosted graph memory over your own documents.",
+    "Running without a paid API key matters during evaluation.",
+    "Relationships between entities drive your agent's answers."
+   ],
+   "skip": [
+    "Plain vector search already answers your questions well.",
+    "You cannot operate extra storage components.",
+    "You need managed hosting with an SLA."
+   ],
+   "snapshot": {
+    "slug": "topoteretes-cognee",
+    "name": "cognee",
+    "full_name": "topoteretes/cognee",
+    "owner": "topoteretes",
+    "owner_avatar": "https://avatars.githubusercontent.com/u/125468716?v=4",
+    "url": "https://github.com/topoteretes/cognee",
+    "description": "Cognee is the open-source agent memory SDK. Give your AI agents persistent long-term for free",
+    "category": "Memory & State",
+    "stars": 33940,
+    "forks": 3619,
+    "momentum": 78,
+    "rank": 37,
+    "language": "Python",
+    "license": "Apache-2.0",
+    "topics": [
+     "agent-memory",
+     "agent-skills",
+     "ai",
+     "ai-agents",
+     "ai-memory",
+     "cognitive-architecture",
+     "cognitive-memory",
+     "context-engineering",
+     "contributions-welcome",
+     "good-first-issue",
+     "good-first-pr",
+     "graph-database",
+     "graph-rag",
+     "help-wanted",
+     "knowledge",
+     "knowledge-graph",
+     "memory-management",
+     "open-source",
+     "vector-database"
+    ],
+    "pushed_at": "2026-12-10T20:51:17Z",
+    "created_at": "2023-08-16T16:16:33Z"
+   },
+   "reviewed_on": "2026-12-11"
+  },
+  {
+   "slug": "camel-ai-camel",
+   "name": "CAMEL",
+   "blurb": "A research-driven multi-agent framework built around role-playing and agent societies.",
+   "title": "CAMEL review: research multi-agent framework",
+   "description": "CAMEL review: the role-playing multi-agent framework from CAMEL-AI, its research tools for agent societies and data generation, and when CrewAI fits better.",
+   "heading": "CAMEL is built for studying how agents behave together",
+   "lede": "CAMEL originated with the 2023 paper on communicative agents that cooperate through role-playing. The framework has grown into a broad toolkit for building and studying multi-agent systems at scale.",
+   "sections": [
+    {
+     "heading": "What it is for",
+     "body": [
+      "Role-playing agent pairs, larger agent societies, synthetic data generation and simulations. The wider CAMEL-AI community also maintains projects such as OASIS for social simulation. The framework is Apache-2.0 licensed and states a goal of finding scaling laws for agents."
+     ]
+    },
+    {
+     "heading": "Who it fits",
+     "body": [
+      "Researchers and advanced builders running experiments on cooperation, data generation or simulated environments, and teams that want many agent patterns in one library.",
+      "Concrete uses include generating instruction or dialogue datasets by letting assistant and user agents converse, simulating social networks with many agents to study information spread, and benchmarking how cooperation strategies change outcomes on tasks. These are research workloads more than product features. Product teams can still borrow its role-playing prompts and toolkits, but should expect to add their own monitoring, cost limits and deployment plumbing around them."
+     ]
+    },
+    {
+     "heading": "Tradeoffs against alternatives",
+     "body": [
+      "Breadth comes with a learning curve and research-first APIs that may change. For business workflows with clear roles, [[crewaiinc-crewai|CrewAI]] is easier to adopt; for explicit production control, [[langchain-ai-langgraph|LangGraph]]. Former [[microsoft-autogen|AutoGen]] users looking for conversational multi-agent research tooling will find CAMEL a maintained option."
+     ]
+    },
+    {
+     "heading": "How to get started",
+     "body": [
+      "Begin with the documented role-playing examples to understand how instructions shape agent behaviour, then move to the society or data-generation tools you actually need. Fix random seeds and model versions when running experiments so results are reproducible. Log full transcripts, since emergent behaviour is the point and you will want to analyse it later. Expect to read source code for advanced features, because research-oriented libraries document the common paths best."
+     ]
+    }
+   ],
+   "choose": [
+    "You are running multi-agent experiments or simulations.",
+    "Synthetic data generation with agents is part of the plan.",
+    "Research citations and reproducibility matter."
+   ],
+   "skip": [
+    "You need a minimal production framework.",
+    "Stable APIs over many releases are essential.",
+    "One tool-using agent solves your task."
+   ],
+   "snapshot": {
+    "slug": "camel-ai-camel",
+    "name": "camel",
+    "full_name": "camel-ai/camel",
+    "owner": "camel-ai",
+    "owner_avatar": "https://avatars.githubusercontent.com/u/134388954?v=4",
+    "url": "https://github.com/camel-ai/camel",
+    "description": "🐫 CAMEL: The first and the best multi-agent framework. Finding the Scaling Law of Agents. https://www.camel-ai.org",
+    "category": "Multi-Agent",
+    "stars": 18106,
+    "forks": 2175,
+    "momentum": 75,
+    "rank": 72,
+    "language": "Python",
+    "license": "Apache-2.0",
+    "topics": [
+     "agent",
+     "ai-societies",
+     "artificial-intelligence",
+     "communicative-ai",
+     "cooperative-ai",
+     "deep-learning",
+     "large-language-models",
+     "multi-agent-systems",
+     "natural-language-processing"
+    ],
+    "pushed_at": "2026-12-10T08:30:14Z",
+    "created_at": "2023-03-17T21:41:54Z"
+   },
+   "reviewed_on": "2026-12-11"
+  },
+  {
+   "slug": "google-adk-python",
+   "name": "Google ADK",
+   "blurb": "Google's code-first Agent Development Kit, optimised for Gemini but model-agnostic.",
+   "title": "Google ADK review: Agent Development Kit for Python",
+   "description": "Google ADK review: what the Agent Development Kit 2.0 offers for building, evaluating and deploying agents, its Gemini bias, language ports, and alternatives.",
+   "heading": "Google ADK brings software-engineering habits to agents",
+   "lede": "The Agent Development Kit is Google's open-source framework for building, evaluating and deploying agents in code. Version 2.0 is current, with ports for Java, Kotlin, Go and TypeScript.",
+   "sections": [
+    {
+     "heading": "What it is for",
+     "body": [
+      "Composing agents and multi-agent workflows, testing them with built-in evaluation, and inspecting runs in the ADK Web developer UI. It is optimised for Gemini and Google Cloud deployment yet stays model-agnostic and deployment-agnostic, and it can interoperate with other frameworks. The licence is Apache-2.0."
+     ]
+    },
+    {
+     "heading": "Who it fits",
+     "body": [
+      "Teams on Google Cloud or Gemini, and organisations that want one agent framework across several programming languages with evaluation built in.",
+      "Examples include a customer service agent that hands off to specialist sub-agents, a data agent querying BigQuery, and internal tools deployed on Cloud Run. Teams with Java or Go services gain the most from the ports, since agents can live next to existing code instead of in a separate Python service."
+     ]
+    },
+    {
+     "heading": "Tradeoffs against alternatives",
+     "body": [
+      "Defaults and documentation lean toward Google services, so non-Gemini setups need more configuration. The ecosystem of community extensions is younger than [[langchain-ai-langchain|LangChain]]'s. The [[openai-openai-agents-python|OpenAI Agents SDK]] is the closest counterpart for OpenAI-first teams, and [[mastra-ai-mastra|Mastra]] is a TypeScript-native alternative."
+     ]
+    },
+    {
+     "heading": "How to evaluate it",
+     "body": [
+      "Build a small agent with two tools, run it in ADK Web to inspect each step, and write evaluation cases with expected tool calls and answers so you can catch regressions. If you are not using Gemini, configure your preferred model early to see how smooth model-agnostic support is in practice. Try the deployment path you would really use, whether Google Cloud or your own containers, and check how sessions and memory are persisted between runs."
+     ]
+    }
+   ],
+   "choose": [
+    "You build on Gemini or Google Cloud.",
+    "Built-in evaluation and a dev UI matter to you.",
+    "You need consistent frameworks across Python, Java, Go or TypeScript."
+   ],
+   "skip": [
+    "You want the largest third-party integration catalogue.",
+    "Your models and hosting are all outside Google.",
+    "A tiny dependency is the priority."
+   ],
+   "snapshot": {
+    "slug": "google-adk-python",
+    "name": "adk-python",
+    "full_name": "google/adk-python",
+    "owner": "google",
+    "owner_avatar": "https://avatars.githubusercontent.com/u/1342004?v=4",
+    "url": "https://github.com/google/adk-python",
+    "description": "An open-source, code-first Python toolkit for building, evaluating, and deploying sophisticated AI agents with flexibility and control.",
+    "category": "Agent Frameworks",
+    "stars": 22623,
+    "forks": 4549,
+    "momentum": 76,
+    "rank": 60,
+    "language": "Python",
+    "license": "Apache-2.0",
+    "topics": [
+     "agent",
+     "agentic",
+     "agentic-ai",
+     "agents",
+     "agents-sdk",
+     "ai",
+     "ai-agents",
+     "aiagentframework",
+     "genai",
+     "genai-chatbot",
+     "llm",
+     "llms",
+     "multi-agent",
+     "multi-agent-systems",
+     "multi-agents",
+     "multi-agents-collaboration"
+    ],
+    "pushed_at": "2026-12-11T02:03:26Z",
+    "created_at": "2025-04-01T20:44:40Z"
+   },
+   "reviewed_on": "2026-12-11"
+  },
+  {
+   "slug": "mastra-ai-mastra",
+   "name": "Mastra",
+   "blurb": "A TypeScript framework for agents, workflows, memory and evals.",
+   "title": "Mastra review: TypeScript AI agent framework",
+   "description": "Mastra review: the TypeScript framework's agents, graph workflows, model routing and evals, how it fits Next.js and Node apps, licensing notes and alternatives.",
+   "heading": "Mastra is the agent framework for TypeScript-first teams",
+   "lede": "Mastra gives JavaScript and TypeScript developers the agent toolkit Python developers have long had: agents, workflows, memory, evals and model routing in one framework that fits React, Next.js and Node projects.",
+   "sections": [
+    {
+     "heading": "What it is for",
+     "body": [
+      "Building agents that reason about goals and call tools, plus graph-based workflows when you need explicit control of multi-step processes. Model routing connects to dozens of providers through one interface, and you can embed Mastra in an existing app or deploy it as a standalone server."
+     ]
+    },
+    {
+     "heading": "Who it fits",
+     "body": [
+      "Full-stack web teams shipping AI features inside TypeScript codebases who do not want a separate Python service.",
+      "Examples include a support agent inside a Next.js dashboard, a workflow that enriches new sign-ups and drafts a welcome email for approval, and a research agent behind an internal API. Keeping everything in one language simplifies hiring, code review and deployment."
+     ]
+    },
+    {
+     "heading": "Tradeoffs against alternatives",
+     "body": [
+      "GitHub does not show a single standard licence, so read the repository's licence files before commercial use. The Python ecosystem still has more research code and integrations. [[langchain-ai-langgraph|LangGraph]] has a JavaScript port with deeper checkpointing; [[copilotkit-copilotkit|CopilotKit]] focuses on the user-facing UI layer and works alongside agent frameworks; [[google-adk-python|Google ADK]] and the [[openai-openai-agents-python|OpenAI Agents SDK]] also ship TypeScript versions."
+     ]
+    },
+    {
+     "heading": "How to evaluate it",
+     "body": [
+      "Add one agent and one workflow to an existing Next.js or Node project and see how naturally they fit your routing, environment variables and deployment. Wire up the evals on a few cases with known answers, and try switching providers through the model router. Confirm how memory and workflow state are stored when you deploy to serverless platforms, where long-running processes are limited. Read the licence files before shipping a commercial product."
+     ]
+    }
+   ],
+   "choose": [
+    "Your product is built in TypeScript end to end.",
+    "You want agents and deterministic workflows in one framework.",
+    "Built-in evals and model routing save you integration work."
+   ],
+   "skip": [
+    "Your team and data tooling are Python-first.",
+    "Licence terms need to be a single standard OSI licence.",
+    "You only need a thin wrapper around one model API."
+   ],
+   "snapshot": {
+    "slug": "mastra-ai-mastra",
+    "name": "mastra",
+    "full_name": "mastra-ai/mastra",
+    "owner": "mastra-ai",
+    "owner_avatar": "https://avatars.githubusercontent.com/u/149120496?v=4",
+    "url": "https://github.com/mastra-ai/mastra",
+    "description": "Mastra is the modern TypeScript framework for AI-powered applications and agents.",
+    "category": "Agent Frameworks",
+    "stars": 30133,
+    "forks": 3206,
+    "momentum": 77,
+    "rank": 50,
+    "language": "TypeScript",
+    "license": "NOASSERTION",
+    "topics": [
+     "agents",
+     "ai",
+     "chatbots",
+     "evals",
+     "javascript",
+     "llm",
+     "mcp",
+     "nextjs",
+     "nodejs",
+     "reactjs",
+     "tts",
+     "typescript",
+     "workflows"
+    ],
+    "pushed_at": "2026-12-11T03:13:50Z",
+    "created_at": "2024-08-06T20:44:31Z"
+   },
+   "reviewed_on": "2026-12-11"
+  },
+  {
+   "slug": "memtensor-memos",
+   "name": "MemOS",
+   "blurb": "A memory operating system for agents with editable graph memory and memory cubes.",
+   "title": "MemOS review: memory operating system for AI agents",
+   "description": "MemOS review: how MemTensor's memory OS stores, edits and shares agent memory, its DeepSeek Harness plugin, vendor claims to verify, and alternatives like Mem0.",
+   "heading": "MemOS manages memory like an operating system manages storage",
+   "lede": "MemOS, from MemTensor, unifies adding, retrieving, editing and deleting agent memories behind one API, structured as an inspectable graph rather than an opaque embedding store.",
+   "sections": [
+    {
+     "heading": "What it is for",
+     "body": [
+      "Persistent memory across tasks, hybrid retrieval and reuse of learned skills. Multi-modal memory covers text, images, tool traces and personas. Memory cubes let you isolate or share knowledge bases between users, projects and agents. It ships a plugin for [[deepseek-ai-deepseek-harness|DeepSeek Harness]] with automatic recall and a local memory viewer, and it is Apache-2.0 licensed."
+     ]
+    },
+    {
+     "heading": "Who it fits",
+     "body": [
+      "Teams that need fine-grained control over what agents remember, with the ability to inspect and edit memories, and multi-tenant setups that need isolation between memory spaces.",
+      "Examples include a customer assistant that keeps separate memory cubes per client, a coding agent that reuses solutions it learned on earlier tasks, and a team knowledge base shared by several agents with controlled access. Being able to open, inspect and fix a memory is valuable when an agent repeats a mistake."
+     ]
+    },
+    {
+     "heading": "Tradeoffs against alternatives",
+     "body": [
+      "The repository description advertises token savings from its own measurements; verify with your workloads. The system has more concepts to learn than [[mem0ai-mem0|Mem0]]. [[getzep-graphiti|Graphiti]] is stronger on temporal facts, [[letta-ai-letta|Letta]] integrates memory into a full agent runtime, and [[topoteretes-cognee|Cognee]] is a simpler graph-memory pipeline."
+     ]
+    },
+    {
+     "heading": "How to evaluate it",
+     "body": [
+      "Load a realistic history for a few users, then check retrieval quality, the memory viewer and the ability to correct or delete memories by hand. Test isolation between memory cubes if you serve multiple tenants. Measure the token and latency effect on your own prompts rather than relying on the advertised savings. If you run DeepSeek Harness, try the plugin first, since it shows automatic recall and background capture with little setup."
+     ]
+    }
+   ],
+   "choose": [
+    "You need inspectable, editable memory rather than a black box.",
+    "Isolation and sharing between memory spaces matter.",
+    "You use DeepSeek Harness and want memory as a plugin."
+   ],
+   "skip": [
+    "Simple per-user preference memory is enough.",
+    "You cannot invest time in a richer memory model.",
+    "You need independent benchmarks before adopting."
+   ],
+   "snapshot": {
+    "slug": "memtensor-memos",
+    "name": "MemOS",
+    "full_name": "MemTensor/MemOS",
+    "owner": "MemTensor",
+    "owner_avatar": "https://avatars.githubusercontent.com/u/210160027?v=4",
+    "url": "https://github.com/MemTensor/MemOS",
+    "description": "Self-evolving memory OS for LLM & AI Agents: ultra-persistent memory, hybrid-retrieval, and cross-task skill reuse, with 35.24% token savings and DeepSeek Harness support.",
+    "category": "Memory & State",
+    "stars": 12621,
+    "forks": 1145,
+    "momentum": 73,
+    "rank": 90,
+    "language": "TypeScript",
+    "license": "Apache-2.0",
+    "topics": [
+     "agent",
+     "agentic-ai",
+     "ai",
+     "ai-agents",
+     "chatgpt",
+     "claude",
+     "deepseek-harness",
+     "dsh-plugin",
+     "hermes",
+     "llm",
+     "long-term-memory",
+     "mcp",
+     "memory",
+     "memory-management",
+     "openclaw",
+     "rag",
+     "self-evolving",
+     "skills",
+     "token-savings"
+    ],
+    "pushed_at": "2026-12-10T12:54:27Z",
+    "created_at": "2025-07-06T09:51:27Z"
+   },
+   "reviewed_on": "2026-12-11"
+  },
+  {
+   "slug": "agentscope-ai-qwenpaw",
+   "name": "QwenPaw",
+   "blurb": "A self-hosted personal AI assistant from the AgentScope team, with layered memory and local models.",
+   "title": "QwenPaw review: self-hosted personal AI assistant",
+   "description": "QwenPaw review: the AgentScope team's personal assistant with three-layer memory, local QwenPaw-Flash models and sandboxing, who it suits, and alternatives.",
+   "heading": "QwenPaw is a personal assistant you can run entirely yourself",
+   "lede": "QwenPaw is an assistant application rather than a developer framework. It runs on your machine or in the cloud, connects to chat apps, and extends through skills and plugins.",
+   "sections": [
+    {
+     "heading": "What it is for",
+     "body": [
+      "Everyday assistance with memory that persists: a live working context, a full verbatim history, and a self-evolving personal knowledge base stored as linked, editable Markdown. A built-in local runtime with QwenPaw-Flash models means no API key or cloud dependency is required, and it also works with Ollama, LM Studio and many cloud providers. Security features include a sandbox, tool and file guards, a skill scanner and access policies. Apache-2.0."
+     ]
+    },
+    {
+     "heading": "Who it fits",
+     "body": [
+      "Individuals and small teams who want a private assistant connected to their messaging apps, and tinkerers who want readable memory they can edit by hand.",
+      "It also suits people who want to try an always-available assistant on hardware they already own before deciding whether a paid cloud service is worth it."
+     ]
+    },
+    {
+     "heading": "Tradeoffs against alternatives",
+     "body": [
+      "Small local models are less capable than frontier APIs, so expect tradeoffs between privacy and quality. As an application, it is less flexible than building on the AgentScope framework directly. [[letta-ai-letta|Letta]] is a stronger base for developers building their own stateful agents, and [[ekkolearnai-ekko-studio|Ekko Studio]] focuses on running several coding agents in one workspace."
+     ]
+    },
+    {
+     "heading": "How to evaluate it",
+     "body": [
+      "Install it locally, start with the built-in runtime, and connect one chat app you use every day. After a week, open the Markdown memory to see what it learned and correct anything wrong. Compare a local model with a cloud provider on the same tasks to understand the quality trade. Review which skills and plugins you enable and keep the guards on, especially file and command access, before connecting accounts with sensitive data."
+     ]
+    }
+   ],
+   "choose": [
+    "You want a private assistant with no required cloud API.",
+    "Editable Markdown memory appeals to you.",
+    "Built-in guards for tools and files are important."
+   ],
+   "skip": [
+    "You need a framework to build your own product.",
+    "Frontier-model quality is non-negotiable and local models fall short.",
+    "Your organisation needs centrally managed deployment."
+   ],
+   "snapshot": {
+    "slug": "agentscope-ai-qwenpaw",
+    "name": "QwenPaw",
+    "full_name": "agentscope-ai/QwenPaw",
+    "owner": "agentscope-ai",
+    "owner_avatar": "https://avatars.githubusercontent.com/u/211762292?v=4",
+    "url": "https://github.com/agentscope-ai/QwenPaw",
+    "description": "Your Personal AI Assistant; easy to install, deploy on your own machine or on the cloud; supports multiple chat apps with easily extensible capabilities.",
+    "category": "Agent Frameworks",
+    "stars": 38688,
+    "forks": 3358,
+    "momentum": 78,
+    "rank": 34,
+    "language": "Python",
+    "license": "Apache-2.0",
+    "topics": [
+     "agent",
+     "agent-harness",
+     "agentscope",
+     "ai-agent",
+     "ai-agents",
+     "chatbot",
+     "harness-engineering",
+     "llm-tools",
+     "llms",
+     "loop-engineering",
+     "mcp",
+     "personal-ai-assistant",
+     "self-hosted",
+     "skills",
+     "super-agent",
+     "webui"
+    ],
+    "pushed_at": "2026-12-10T12:34:22Z",
+    "created_at": "2026-02-24T03:42:56Z"
+   },
+   "reviewed_on": "2026-12-11"
+  },
+  {
+   "slug": "ekkolearnai-ekko-studio",
+   "name": "Ekko Studio",
+   "blurb": "A local-first workspace for running several coding and chat agents side by side.",
+   "title": "Ekko Studio review: local multi-agent AI workspace",
+   "description": "Ekko Studio review: a local-first workspace for Claude Code, Codex, Hermes and Ekko agents with group chat and visual workflows, licence notes, alternatives.",
+   "heading": "Ekko Studio puts your agents in one room",
+   "lede": "Ekko Studio, formerly Hermes Studio, is a desktop and web workspace that runs several agents on your own machine and lets them share conversations, files and workflows.",
+   "sections": [
+    {
+     "heading": "What it is for",
+     "body": [
+      "Running Ekko Agent, Hermes Agent, Claude Code and Codex locally with streaming responses, tool traces and file previews. You can give a bot its own workspace and character, bring agents into a group chat, or chain their steps in a visual workflow with approval gates, for example having one agent write and another review. Mobile apps let you follow the same work from a phone."
+     ]
+    },
+    {
+     "heading": "Who it fits",
+     "body": [
+      "Developers who already use more than one coding agent and want a single interface to coordinate them, plus teams that like visual workflows with explicit human approval points."
+     ]
+    },
+    {
+     "heading": "Tradeoffs against alternatives",
+     "body": [
+      "GitHub does not report a standard licence, so check the terms before redistributing or using it commercially. Each connected agent still needs its own credentials and costs. [[paperclipai-paperclip|Paperclip]] offers heavier governance for agent teams with budgets; frameworks such as [[google-adk-python|Google ADK]] are for building agents rather than hosting them; [[agentscope-ai-qwenpaw|QwenPaw]] is a single personal assistant rather than a multi-agent workspace."
+     ]
+    },
+    {
+     "heading": "How to evaluate it",
+     "body": [
+      "Connect the agents you already pay for, then try one realistic workflow, such as an implementation step followed by a review step with an approval gate in between. Check where sessions, files and credentials are stored on your machine and how mobile follow-up is secured. Confirm the licence terms for your use. Note that the project was renamed from Hermes Studio, so older links and documentation may use the previous name."
+     ]
+    }
+   ],
+   "choose": [
+    "You juggle several coding agents and want one workspace.",
+    "Visual workflows with approval gates suit your process.",
+    "Local-first operation with phone follow-up appeals to you."
+   ],
+   "skip": [
+    "You need an SDK to embed agents in your own product.",
+    "Licence clarity is required before any use.",
+    "You only ever use one agent."
+   ],
+   "snapshot": {
+    "slug": "ekkolearnai-ekko-studio",
+    "name": "ekko-studio",
+    "full_name": "EKKOLearnAI/ekko-studio",
+    "owner": "EKKOLearnAI",
+    "owner_avatar": "https://avatars.githubusercontent.com/u/152005280?v=4",
+    "url": "https://github.com/EKKOLearnAI/ekko-studio",
+    "description": "Ekko Studio is a local-first AI workspace for multi-agent chat, coding, and visual workflows, available on desktop and the web.",
+    "category": "Multi-Agent",
+    "stars": 11945,
+    "forks": 1482,
+    "momentum": 73,
+    "rank": 91,
+    "language": "TypeScript",
+    "license": "NOASSERTION",
+    "topics": [
+     "agent",
+     "ai-agent",
+     "chat-ui",
+     "coding-agents",
+     "dashboard",
+     "ekko-studio",
+     "hermes",
+     "hermes-agent",
+     "hermes-studio",
+     "hermes-web-ui",
+     "llm",
+     "multi-agent",
+     "multi-model",
+     "multi-platform",
+     "self-hosted",
+     "typescript",
+     "vue3",
+     "web-ui",
+     "workflow-automation"
+    ],
+    "pushed_at": "2026-12-11T02:57:15Z",
+    "created_at": "2026-04-11T07:38:18Z"
+   },
+   "reviewed_on": "2026-12-11"
+  },
+  {
+   "slug": "copilotkit-copilotkit",
+   "name": "CopilotKit",
+   "blurb": "The open-source frontend stack for putting agents in front of users, from the makers of AG-UI.",
+   "title": "CopilotKit review: frontend stack for AI agents",
+   "description": "CopilotKit review: adding chat, generative UI, shared state and human-in-the-loop to apps with any agent framework, the AG-UI protocol, and when you need it.",
+   "heading": "CopilotKit solves the part of agents users actually see",
+   "lede": "Most agent frameworks stop at the backend. CopilotKit is the user-facing layer: chat, generative UI, shared state between app and agent, and human-in-the-loop interactions.",
+   "sections": [
+    {
+     "heading": "What it is for",
+     "body": [
+      "Bringing an agent built with any framework into React, Angular, Vue, React Native, Slack or Microsoft Teams. The team created the AG-UI protocol, which standardises how agents stream events to front ends, so the UI is not tied to one backend. The core is MIT licensed, with commercial add-ons for production analytics."
+     ]
+    },
+    {
+     "heading": "Who it fits",
+     "body": [
+      "Product teams embedding copilots into existing SaaS apps, and agent developers who need a polished interface without building streaming, state sync and approval flows from scratch.",
+      "Examples include a CRM sidebar where an agent drafts follow-ups the user can edit before sending, a spreadsheet-style app where the agent fills cells while the user watches, and an approval card that pauses an agent until a manager clicks confirm. These patterns are hard to build well from scratch."
+     ]
+    },
+    {
+     "heading": "Tradeoffs against alternatives",
+     "body": [
+      "It adds a frontend dependency and its own concepts to learn, which is unnecessary for back-office agents with no UI. It complements rather than replaces backend frameworks such as [[langchain-ai-langgraph|LangGraph]], [[crewaiinc-crewai|CrewAI]] or [[mastra-ai-mastra|Mastra]]. Simple chat boxes can be built directly with a model SDK if you do not need generative UI or shared state."
+     ]
+    },
+    {
+     "heading": "How to evaluate it",
+     "body": [
+      "Connect your existing agent backend through AG-UI or a supported adapter and build one interaction end to end: a chat, a generated UI component and an approval step. Check that streaming, interruption and state synchronisation behave well on slow networks and mobile screens. Make sure the UI clearly shows when the agent is acting on the user's behalf. Decide whether you need the commercial production features or whether the open-source core covers you."
+     ]
+    }
+   ],
+   "choose": [
+    "Users interact with your agent inside a web or mobile app.",
+    "You want generative UI and shared state with the agent.",
+    "Your backend agent framework may change later."
+   ],
+   "skip": [
+    "Your agent runs headless with no user interface.",
+    "A basic chat box is all you need.",
+    "You cannot add frontend dependencies."
+   ],
+   "snapshot": {
+    "slug": "copilotkit-copilotkit",
+    "name": "CopilotKit",
+    "full_name": "CopilotKit/CopilotKit",
+    "owner": "CopilotKit",
+    "owner_avatar": "https://avatars.githubusercontent.com/u/131273140?v=4",
+    "url": "https://github.com/CopilotKit/CopilotKit",
+    "description": "The Frontend Stack for Agents & Generative UI. React, Angular, Mobile, Slack, and more.  Makers of the AG-UI Protocol",
+    "category": "Agent Frameworks",
+    "stars": 39231,
+    "forks": 4892,
+    "momentum": 78,
+    "rank": 32,
+    "language": "TypeScript",
+    "license": "MIT",
+    "topics": [
+     "agent",
+     "agent-native",
+     "agentic-ai",
+     "agents",
+     "ai",
+     "ai-agent",
+     "ai-assistant",
+     "assistant",
+     "assistant-chat-bots",
+     "copilot",
+     "copilot-chat",
+     "generative-ui",
+     "js",
+     "llm",
+     "nextjs",
+     "open-source",
+     "react",
+     "reactjs",
+     "ts",
+     "typescript"
+    ],
+    "pushed_at": "2026-12-11T03:36:20Z",
+    "created_at": "2023-06-19T04:08:31Z"
+   },
+   "reviewed_on": "2026-12-11"
+  },
+  {
+   "slug": "composiohq-composio",
+   "name": "Composio",
+   "blurb": "Pre-authenticated toolkits, triggers and a sandbox that give agents access to real apps.",
+   "title": "Composio review: tool integrations for AI agents",
+   "description": "Composio review: 1,000+ authenticated toolkits for agents, per-user sessions, triggers and a sandbox workbench, how it plugs into agent SDKs, and tradeoffs.",
+   "heading": "Composio handles the integrations agents need to act",
+   "lede": "Most of the work in a useful agent is connecting it to email, calendars, CRMs and developer tools with proper per-user authentication. Composio packages that work as a service with SDKs.",
+   "sections": [
+    {
+     "heading": "What it is for",
+     "body": [
+      "Giving agents over a thousand toolkits with managed OAuth, per-user sessions, event triggers, tool search and a sandboxed workbench. The monorepo contains TypeScript and Python SDKs, a CLI, and adapters for the [[openai-openai-agents-python|OpenAI Agents SDK]], Claude Agent SDK, Vercel AI SDK and [[langchain-ai-langchain|LangChain]]. The SDKs are MIT licensed."
+     ]
+    },
+    {
+     "heading": "Who it fits",
+     "body": [
+      "Teams building agents that take actions in third-party apps on behalf of many users, who would rather not maintain dozens of OAuth integrations themselves.",
+      "Examples include a sales agent that reads Gmail, updates HubSpot and books meetings in Google Calendar for each rep, a developer agent that opens GitHub issues and posts to Slack, and triggers that wake an agent when a new support ticket arrives."
+     ]
+    },
+    {
+     "heading": "Tradeoffs against alternatives",
+     "body": [
+      "The managed authentication and tool execution run through Composio's hosted service, which means a vendor dependency and data flowing through a third party. Review scopes carefully so agents cannot do more than intended. Writing a few integrations yourself, or using MCP servers directly, can be simpler for a small fixed set of tools. [[browser-use-browser-use|Browser Use]] covers sites with no API at all."
+     ]
+    },
+    {
+     "heading": "How to evaluate it",
+     "body": [
+      "List the exact apps and actions your agent needs, confirm each toolkit supports them, and test the authentication flow as a real end user would experience it. Inspect the scopes requested for each connection and limit them where possible. Check how triggers, rate limits and errors surface to your agent. Read the data handling terms for the hosted service, and estimate what it would cost to build and maintain the same integrations yourself."
+     ]
+    }
+   ],
+   "choose": [
+    "Your agent must act in many SaaS apps for many users.",
+    "Managed OAuth and triggers would save significant work.",
+    "You want adapters for several agent frameworks."
+   ],
+   "skip": [
+    "You only need two or three integrations.",
+    "Data must not pass through a third-party service.",
+    "You prefer self-hosted MCP servers you control."
+   ],
+   "snapshot": {
+    "slug": "composiohq-composio",
+    "name": "composio",
+    "full_name": "ComposioHQ/composio",
+    "owner": "ComposioHQ",
+    "owner_avatar": "https://avatars.githubusercontent.com/u/128464815?v=4",
+    "url": "https://github.com/ComposioHQ/composio",
+    "description": "Composio powers 1000+ toolkits, tool search, context management, authentication, and a sandboxed workbench to help you build AI agents that turn intent into action.",
+    "category": "Agent Frameworks",
+    "stars": 31548,
+    "forks": 5031,
+    "momentum": 77,
+    "rank": 45,
+    "language": "TypeScript",
+    "license": "MIT",
+    "topics": [
+     "agentic-ai",
+     "agents",
+     "ai",
+     "ai-agents",
+     "aiagents",
+     "developer-tools",
+     "function-calling",
+     "gpt-4",
+     "javascript",
+     "js",
+     "llm",
+     "llmops",
+     "mcp",
+     "python",
+     "remote-mcp-server",
+     "sse",
+     "typescript"
+    ],
+    "pushed_at": "2026-12-10T23:27:21Z",
+    "created_at": "2024-02-23T13:58:27Z"
+   },
+   "reviewed_on": "2026-12-11"
+  }
+ ]
+}
