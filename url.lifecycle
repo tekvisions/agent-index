@@ -1077,6 +1077,30 @@
         }
       ],
       "evidence_sha256": "86af0f6a35bce3482163827386f9cbd75650f3ba5ed95e39181e164fc1e205c7"
+    },
+    {
+      "slug": "ibm-assetopsbench",
+      "entity": "IBM/AssetOpsBench",
+      "canonical_url": "https://agents.kymatalabs.com/p/ibm-assetopsbench/",
+      "previous_repository": "https://github.com/IBM/AssetOpsBench",
+      "repository": "https://github.com/ibm-opensource/AssetOpsBench",
+      "summary": "Publisher description of IBM/AssetOpsBench: AssetOpsBench - Industry 4.0: A unified benchmark and framework for building, orchestrating, and evaluating domain-specific AI agents for Industry 4.0 asset operations and maintenance, with 460+ scenarios, 5 specialist agents (IoT, FMSR, TSFM, Work Order,...), and multi-agent orchestration blueprints (MetaAgent, AgentHive) over MCP. The saved 2026-12-10 catalog classified it under Multi-Agent.",
+      "selection_context": "Use this dated reference to locate the publisher documentation for Multi-Agent work, then compare it with the current ranked catalog before choosing a tool.",
+      "limitations": "Automated dated publisher-documentation check, not an independent runtime, security or performance test. No current rank or momentum score is assigned. Verify current availability, license and requirements. GitHub now resolves IBM/AssetOpsBench to ibm-opensource/AssetOpsBench. Confirm the current scope under that name.",
+      "last_catalog_snapshot": "2026-12-10T00:57:45.437502+00:00",
+      "reviewed_on": "2026-12-11",
+      "last_successful_source_commit": "4fa0e38900f9f2c484293dd80b3d7da2a6360c6b",
+      "decision": "Retain the published route as a dated unranked reference when absent from the current discovery snapshot.",
+      "upstream_status": "publisher source reachable (HTTP 200) on the 2026-12-11 automated check",
+      "primary_sources": [
+        {
+          "url": "https://github.com/ibm-opensource/AssetOpsBench/blob/main/README.md",
+          "title": "Publisher README",
+          "evidence_sha256": "edfa894db99e4fc501aa3e6e12b16af22607bb10d73263bed87b9a07c367cdc8",
+          "blob_sha": "c8f5fae07ea7d3f789b5804e09daac57e54478d4"
+        }
+      ],
+      "evidence_sha256": "edfa894db99e4fc501aa3e6e12b16af22607bb10d73263bed87b9a07c367cdc8"
     }
   ],
   "retirements": [],

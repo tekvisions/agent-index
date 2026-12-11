@@ -2,8 +2,8 @@
 
 > The Agent Index: a source-backed catalog published by Kymata Labs.
 
-Snapshot collected: 2026-12-10T00:57:45.437502+00:00
-Current catalog records: 280
+Snapshot collected: 2026-12-11T03:36:48.199155+00:00
+Current catalog records: 279
 
 ## Sources and interpretation
 
@@ -25,19 +25,18 @@ Momentum blends log-scaled GitHub stars (55%), push recency decaying over 180 da
 - [Ebony-Vinyl/dsh-our-free-model](https://agents.kymatalabs.com/p/ebony-vinyl-dsh-our-free-model/) — Agent Frameworks
 - [ccch1mneyyy/dsh-Go](https://agents.kymatalabs.com/p/ccch1mneyyy-dsh-go/) — Agent Frameworks
 - [deepseek-ai/deepseek-harness](https://agents.kymatalabs.com/p/deepseek-ai-deepseek-harness/) — Agent Frameworks
+- [DietrichGebert/ponytail](https://agents.kymatalabs.com/p/dietrichgebert-ponytail/) — Agent Frameworks
 - [Significant-Gravitas/AutoGPT](https://agents.kymatalabs.com/p/significant-gravitas-autogpt/) — Autonomous Agents
 - [langchain-ai/langchain](https://agents.kymatalabs.com/p/langchain-ai-langchain/) — Agent Frameworks
 - [BaaRai/ARTEX](https://agents.kymatalabs.com/p/baarai-artex/) — Autonomous Agents
+- [Leonxlnx/taste-skill](https://agents.kymatalabs.com/p/leonxlnx-taste-skill/) — Agent Frameworks
 - [browser-use/browser-use](https://agents.kymatalabs.com/p/browser-use-browser-use/) — Tools & Browser
 - [paperclipai/paperclip](https://agents.kymatalabs.com/p/paperclipai-paperclip/) — Agent Frameworks
-- [DietrichGebert/ponytail](https://agents.kymatalabs.com/p/dietrichgebert-ponytail/) — Agent Frameworks
-- [Leonxlnx/taste-skill](https://agents.kymatalabs.com/p/leonxlnx-taste-skill/) — Agent Frameworks
 - [bytedance/deer-flow](https://agents.kymatalabs.com/p/bytedance-deer-flow/) — Agent Frameworks
-- [microsoft/FreeHand](https://agents.kymatalabs.com/p/microsoft-freehand/) — Orchestration
-- [mem0ai/mem0](https://agents.kymatalabs.com/p/mem0ai-mem0/) — Memory & State
 - [hindsightai/hindsight](https://agents.kymatalabs.com/p/hindsightai-hindsight/) — Memory & State
 - [mdiri-ai/SoduWork](https://agents.kymatalabs.com/p/mdiri-ai-soduwork/) — Multi-Agent
 - [unclecode/crawl4ai](https://agents.kymatalabs.com/p/unclecode-crawl4ai/) — Agent Frameworks
+- [mem0ai/mem0](https://agents.kymatalabs.com/p/mem0ai-mem0/) — Memory & State
 - [HKUDS/DeepTutor](https://agents.kymatalabs.com/p/hkuds-deeptutor/) — Agent Frameworks
 - [crewAIInc/crewAI](https://agents.kymatalabs.com/p/crewaiinc-crewai/) — Multi-Agent
 - [alibaba/open-code-review](https://agents.kymatalabs.com/p/alibaba-open-code-review/) — Agent Frameworks
@@ -49,19 +48,20 @@ Momentum blends log-scaled GitHub stars (55%), push recency decaying over 180 da
 - [LibreChat-AI/LibreChat](https://agents.kymatalabs.com/p/librechat-ai-librechat/) — Memory & State
 - [streamlit/streamlit](https://agents.kymatalabs.com/p/streamlit-streamlit/) — Agent Frameworks
 - [langchain-ai/langgraph](https://agents.kymatalabs.com/p/langchain-ai-langgraph/) — Orchestration
-- [agno-agi/agno](https://agents.kymatalabs.com/p/agno-agi-agno/) — Agent Frameworks
-- [volcengine/OpenViking](https://agents.kymatalabs.com/p/volcengine-openviking/) — Memory & State
 - [gitroomhq/postiz-app](https://agents.kymatalabs.com/p/gitroomhq-postiz-app/) — Agent Frameworks
-- [deepseek-ai/dsh-superagent-prototype](https://agents.kymatalabs.com/p/deepseek-ai-dsh-superagent-prototype/) — Autonomous Agents
+- [volcengine/OpenViking](https://agents.kymatalabs.com/p/volcengine-openviking/) — Memory & State
+- [agno-agi/agno](https://agents.kymatalabs.com/p/agno-agi-agno/) — Agent Frameworks
 - [666ghj/BettaFish](https://agents.kymatalabs.com/p/666ghj-bettafish/) — Agent Frameworks
-- [CopilotKit/CopilotKit](https://agents.kymatalabs.com/p/copilotkit-copilotkit/) — Agent Frameworks
 - [Tencent/WeKnora](https://agents.kymatalabs.com/p/tencent-weknora/) — Autonomous Agents
+- [CopilotKit/CopilotKit](https://agents.kymatalabs.com/p/copilotkit-copilotkit/) — Agent Frameworks
 - [Dokploy/dokploy](https://agents.kymatalabs.com/p/dokploy-dokploy/) — Agent Frameworks
 - [agentscope-ai/QwenPaw](https://agents.kymatalabs.com/p/agentscope-ai-qwenpaw/) — Agent Frameworks
 - [agentscope-ai/agentscope](https://agents.kymatalabs.com/p/agentscope-ai-agentscope/) — Agent Frameworks
-- [vxcontrol/pentagi](https://agents.kymatalabs.com/p/vxcontrol-pentagi/) — Autonomous Agents
 - [trycua/cua](https://agents.kymatalabs.com/p/trycua-cua/) — Tools & Browser
 - [topoteretes/cognee](https://agents.kymatalabs.com/p/topoteretes-cognee/) — Memory & State
+- [Infisical/infisical](https://agents.kymatalabs.com/p/infisical-infisical/) — Agent Frameworks
+- [deepseek-ai/dsh-superagent-prototype](https://agents.kymatalabs.com/p/deepseek-ai-dsh-superagent-prototype/) — Autonomous Agents
+- [Fei-Craft/DS-Bot](https://agents.kymatalabs.com/p/fei-craft-ds-bot/) — Multi-Agent
 
 <!-- Kymata discovery capabilities -->
 ## Mission and scope
