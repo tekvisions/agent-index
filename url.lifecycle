@@ -1101,6 +1101,29 @@
         }
       ],
       "evidence_sha256": "edfa894db99e4fc501aa3e6e12b16af22607bb10d73263bed87b9a07c367cdc8"
+    },
+    {
+      "slug": "alibaba-roll",
+      "entity": "alibaba/ROLL",
+      "canonical_url": "https://agents.kymatalabs.com/p/alibaba-roll/",
+      "repository": "https://github.com/alibaba/ROLL",
+      "summary": "Publisher description of alibaba/ROLL: An Efficient and User-Friendly Scaling Library for Reinforcement Learning with Large Language Models. The saved 2026-12-11 catalog classified it under Agent Frameworks.",
+      "selection_context": "Use this dated reference to locate the publisher documentation for Agent Frameworks work, then compare it with the current ranked catalog before choosing a tool.",
+      "limitations": "Automated dated publisher-documentation check, not an independent runtime, security or performance test. No current rank or momentum score is assigned. Verify current availability, license and requirements.",
+      "last_catalog_snapshot": "2026-12-11T03:36:48.199155+00:00",
+      "reviewed_on": "2026-12-11",
+      "last_successful_source_commit": "abfb5245bc0416c866b80e1b6389a3343ce2bf5d",
+      "decision": "Retain the published route as a dated unranked reference when absent from the current discovery snapshot.",
+      "upstream_status": "publisher source reachable (HTTP 200) on the 2026-12-11 automated check",
+      "primary_sources": [
+        {
+          "url": "https://github.com/alibaba/ROLL/blob/main/README.md",
+          "title": "Publisher README",
+          "evidence_sha256": "1599e0075b6f852c437dc9f92bec4bccec8609732c32e95cfa14950e2e63314b",
+          "blob_sha": "c06e59168e379998d9168bc32a5089972581552b"
+        }
+      ],
+      "evidence_sha256": "1599e0075b6f852c437dc9f92bec4bccec8609732c32e95cfa14950e2e63314b"
     }
   ],
   "retirements": [],
