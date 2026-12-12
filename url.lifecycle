@@ -1124,6 +1124,52 @@
         }
       ],
       "evidence_sha256": "1599e0075b6f852c437dc9f92bec4bccec8609732c32e95cfa14950e2e63314b"
+    },
+    {
+      "slug": "devin-axis-ipollowork",
+      "entity": "Devin-AXIS/iPolloWork",
+      "canonical_url": "https://agents.kymatalabs.com/p/devin-axis-ipollowork/",
+      "repository": "https://github.com/Devin-AXIS/iPolloWork",
+      "summary": "Publisher description of Devin-AXIS/iPolloWork: An enterprise collaboration platform for people and multi-agent teams, built on the open-source DeepSeek Harness. Shared projects, plugins and Skills, integrated messaging, and editable code, documents, presentations, design, websites and video. The saved 2026-12-11 catalog classified it under Multi-Agent.",
+      "selection_context": "Use this dated reference to locate the publisher documentation for Multi-Agent work, then compare it with the current ranked catalog before choosing a tool.",
+      "limitations": "Automated dated publisher-documentation check, not an independent runtime, security or performance test. No current rank or momentum score is assigned. Verify current availability, license and requirements.",
+      "last_catalog_snapshot": "2026-12-11T14:31:34.570485+00:00",
+      "reviewed_on": "2026-12-12",
+      "last_successful_source_commit": "dd6b1156ae642350f09fb47502e38b5fa177a5ed",
+      "decision": "Retain the published route as a dated unranked reference when absent from the current discovery snapshot.",
+      "upstream_status": "publisher source reachable (HTTP 200) on the 2026-12-12 automated check",
+      "primary_sources": [
+        {
+          "url": "https://github.com/Devin-AXIS/iPolloWork/blob/main/README.md",
+          "title": "Publisher README",
+          "evidence_sha256": "6020487e76026bfd580360562f6833a1aa04ecaadd4b7ab7326ee67f63f7bd06",
+          "blob_sha": "61d38b5ccd3950e776b1dc0abcda8963bcdf6a46"
+        }
+      ],
+      "evidence_sha256": "6020487e76026bfd580360562f6833a1aa04ecaadd4b7ab7326ee67f63f7bd06"
+    },
+    {
+      "slug": "simonlin1212-tradingagents-astock",
+      "entity": "simonlin1212/TradingAgents-astock",
+      "canonical_url": "https://agents.kymatalabs.com/p/simonlin1212-tradingagents-astock/",
+      "repository": "https://github.com/simonlin1212/TradingAgents-astock",
+      "summary": "The saved 2026-12-11 catalog classified simonlin1212/TradingAgents-astock under Multi-Agent; the publisher description is not in English, so see the README for scope.",
+      "selection_context": "Use this dated reference to locate the publisher documentation for Multi-Agent work, then compare it with the current ranked catalog before choosing a tool.",
+      "limitations": "Automated dated publisher-documentation check, not an independent runtime, security or performance test. No current rank or momentum score is assigned. Verify current availability, license and requirements.",
+      "last_catalog_snapshot": "2026-12-11T14:31:34.570485+00:00",
+      "reviewed_on": "2026-12-12",
+      "last_successful_source_commit": "dd6b1156ae642350f09fb47502e38b5fa177a5ed",
+      "decision": "Retain the published route as a dated unranked reference when absent from the current discovery snapshot.",
+      "upstream_status": "publisher source reachable (HTTP 200) on the 2026-12-12 automated check",
+      "primary_sources": [
+        {
+          "url": "https://github.com/simonlin1212/TradingAgents-astock/blob/main/README.md",
+          "title": "Publisher README",
+          "evidence_sha256": "e0e57d8f23e73ad60bf6dc7af4f06fc896398deb59ce91f2dbfa8be8d8b0dbc3",
+          "blob_sha": "1d39d971d16caa4f2984ab343991e8afb53f6d4a"
+        }
+      ],
+      "evidence_sha256": "e0e57d8f23e73ad60bf6dc7af4f06fc896398deb59ce91f2dbfa8be8d8b0dbc3"
     }
   ],
   "retirements": [],

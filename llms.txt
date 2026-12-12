@@ -2,8 +2,8 @@
 
 > The Agent Index: a source-backed catalog published by Kymata Labs.
 
-Snapshot collected: 2026-12-11T14:31:34.570485+00:00
-Current catalog records: 279
+Snapshot collected: 2026-12-12T03:28:05.405316+00:00
+Current catalog records: 277
 
 ## Sources and interpretation
 
@@ -68,16 +68,16 @@ Momentum blends log-scaled GitHub stars (55%), push recency decaying over 180 da
 - [unclecode/crawl4ai](https://agents.kymatalabs.com/p/unclecode-crawl4ai/) — Agent Frameworks
 - [crewAIInc/crewAI](https://agents.kymatalabs.com/p/crewaiinc-crewai/) — Multi-Agent
 - [alibaba/open-code-review](https://agents.kymatalabs.com/p/alibaba-open-code-review/) — Agent Frameworks
+- [run-llama/llama_index](https://agents.kymatalabs.com/p/run-llama-llama-index/) — Agent Frameworks
 - [google/elephant-goldfish-model](https://agents.kymatalabs.com/p/google-elephant-goldfish-model/) — Agent Frameworks
 - [herdrdev/herdr](https://agents.kymatalabs.com/p/herdrdev-herdr/) — Agent Frameworks
-- [run-llama/llama_index](https://agents.kymatalabs.com/p/run-llama-llama-index/) — Agent Frameworks
 - [HKUDS/nanobot](https://agents.kymatalabs.com/p/hkuds-nanobot/) — Agent SDKs
 - [AstrBotDevs/AstrBot](https://agents.kymatalabs.com/p/astrbotdevs-astrbot/) — Agent Frameworks
 - [LibreChat-AI/LibreChat](https://agents.kymatalabs.com/p/librechat-ai-librechat/) — Memory & State
 - [streamlit/streamlit](https://agents.kymatalabs.com/p/streamlit-streamlit/) — Agent Frameworks
 - [langchain-ai/langgraph](https://agents.kymatalabs.com/p/langchain-ai-langgraph/) — Orchestration
-- [volcengine/OpenViking](https://agents.kymatalabs.com/p/volcengine-openviking/) — Memory & State
 - [gitroomhq/postiz-app](https://agents.kymatalabs.com/p/gitroomhq-postiz-app/) — Agent Frameworks
+- [volcengine/OpenViking](https://agents.kymatalabs.com/p/volcengine-openviking/) — Memory & State
 - [agno-agi/agno](https://agents.kymatalabs.com/p/agno-agi-agno/) — Agent Frameworks
 - [Tencent/WeKnora](https://agents.kymatalabs.com/p/tencent-weknora/) — Autonomous Agents
 - [CopilotKit/CopilotKit](https://agents.kymatalabs.com/p/copilotkit-copilotkit/) — Agent Frameworks
