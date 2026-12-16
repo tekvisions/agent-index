@@ -2,8 +2,8 @@
 
 > The Agent Index: a source-backed catalog published by Kymata Labs.
 
-Snapshot collected: 2026-12-16T04:47:15.611119+00:00
-Current catalog records: 274
+Snapshot collected: 2026-12-16T19:57:38.836511+00:00
+Current catalog records: 275
 
 ## Sources and interpretation
 
@@ -60,8 +60,8 @@ Momentum blends log-scaled GitHub stars (55%), push recency decaying over 180 da
 - [Leonxlnx/taste-skill](https://agents.kymatalabs.com/p/leonxlnx-taste-skill/) — Agent Frameworks
 - [browser-use/browser-use](https://agents.kymatalabs.com/p/browser-use-browser-use/) — Tools & Browser
 - [paperclipai/paperclip](https://agents.kymatalabs.com/p/paperclipai-paperclip/) — Agent Frameworks
-- [bytedance/deer-flow](https://agents.kymatalabs.com/p/bytedance-deer-flow/) — Agent Frameworks
 - [unclecode/crawl4ai](https://agents.kymatalabs.com/p/unclecode-crawl4ai/) — Agent Frameworks
+- [bytedance/deer-flow](https://agents.kymatalabs.com/p/bytedance-deer-flow/) — Agent Frameworks
 - [hindsightai/hindsight](https://agents.kymatalabs.com/p/hindsightai-hindsight/) — Memory & State
 - [mem0ai/mem0](https://agents.kymatalabs.com/p/mem0ai-mem0/) — Memory & State
 - [HKUDS/DeepTutor](https://agents.kymatalabs.com/p/hkuds-deeptutor/) — Agent Frameworks

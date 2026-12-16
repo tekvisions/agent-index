@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-16T04:47:15.611119+00:00",
- "count": 274,
+ "generated_at": "2026-12-16T19:57:38.836511+00:00",
+ "count": 275,
  "categories": [
   {
    "name": "Agent Frameworks",
@@ -12,7 +12,7 @@
   },
   {
    "name": "Orchestration",
-   "count": 29
+   "count": 30
   },
   {
    "name": "Memory & State",
@@ -43,12 +43,12 @@
    "url": "https://github.com/deepseek-ai/deepseek-harness",
    "owner": "deepseek-ai",
    "owner_avatar": "https://avatars.githubusercontent.com/u/148330874?v=4",
-   "stars": 295678,
-   "forks": 37201,
+   "stars": 296034,
+   "forks": 37253,
    "open_issues": 0,
    "language": "TypeScript",
    "license": "MIT",
-   "pushed_at": "2026-12-14T08:37:38Z",
+   "pushed_at": "2026-12-16T08:21:56Z",
    "created_at": "2026-08-13T11:56:32Z",
    "description": "DeepSeek Harness: Everything is a Plugin.",
    "topics": [
@@ -68,12 +68,12 @@
    "url": "https://github.com/ccch1mneyyy/dsh-Go",
    "owner": "ccch1mneyyy",
    "owner_avatar": "https://avatars.githubusercontent.com/u/268149062?v=4",
-   "stars": 57286,
-   "forks": 2272,
-   "open_issues": 1630,
+   "stars": 59158,
+   "forks": 2314,
+   "open_issues": 1670,
    "language": "Dart",
    "license": "AGPL-3.0",
-   "pushed_at": "2026-12-15T20:49:56Z",
+   "pushed_at": "2026-12-16T14:15:51Z",
    "created_at": "2026-10-25T08:09:52Z",
    "description": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
    "topics": [
@@ -100,12 +100,12 @@
    "url": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
    "owner": "Ebony-Vinyl",
    "owner_avatar": "https://avatars.githubusercontent.com/u/245557608?v=4",
-   "stars": 98777,
-   "forks": 2859,
-   "open_issues": 143,
+   "stars": 99019,
+   "forks": 2866,
+   "open_issues": 151,
    "language": "JavaScript",
    "license": "NOASSERTION",
-   "pushed_at": "2026-12-16T04:46:29Z",
+   "pushed_at": "2026-12-16T11:34:43Z",
    "created_at": "2026-09-24T16:17:19Z",
    "description": "在 dsh 里装上这个插件即可，无需登录、注册或填 API Key，就能使用包括 DeepSeek V4.1 Flash、Kimi K3 在内的前沿模型——完全免费，不限量。 All you do is install this plugin in dsh: no login, no sign-up, no API key — the frontier models are just there, DeepSeek V4.1 Flash and Kimi K3 among them. Completely free, with no usage cap.",
    "topics": [
@@ -131,9 +131,9 @@
    "url": "https://github.com/DietrichGebert/ponytail",
    "owner": "DietrichGebert",
    "owner_avatar": "https://avatars.githubusercontent.com/u/137048761?v=4",
-   "stars": 214068,
-   "forks": 12710,
-   "open_issues": 392,
+   "stars": 214599,
+   "forks": 12756,
+   "open_issues": 407,
    "language": "JavaScript",
    "license": "MIT",
    "pushed_at": "2026-12-14T17:44:57Z",
@@ -162,12 +162,12 @@
    "url": "https://github.com/Significant-Gravitas/AutoGPT",
    "owner": "Significant-Gravitas",
    "owner_avatar": "https://avatars.githubusercontent.com/u/130738209?v=4",
-   "stars": 188533,
-   "forks": 45785,
+   "stars": 188544,
+   "forks": 45778,
    "open_issues": 808,
    "language": "Python",
    "license": "NOASSERTION",
-   "pushed_at": "2026-12-16T04:40:30Z",
+   "pushed_at": "2026-12-16T19:54:23Z",
    "created_at": "2023-03-16T09:21:07Z",
    "description": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access.",
    "topics": [
@@ -203,12 +203,12 @@
    "url": "https://github.com/langchain-ai/langchain",
    "owner": "langchain-ai",
    "owner_avatar": "https://avatars.githubusercontent.com/u/126733545?v=4",
-   "stars": 150843,
-   "forks": 25308,
-   "open_issues": 846,
+   "stars": 150877,
+   "forks": 25316,
+   "open_issues": 848,
    "language": "Python",
    "license": "MIT",
-   "pushed_at": "2026-12-15T23:57:37Z",
+   "pushed_at": "2026-12-16T18:04:29Z",
    "created_at": "2022-10-17T02:58:36Z",
    "description": "The agent engineering platform.",
    "topics": [
@@ -244,12 +244,12 @@
    "url": "https://github.com/BaaRai/ARTEX",
    "owner": "BaaRai",
    "owner_avatar": "https://avatars.githubusercontent.com/u/130491490?v=4",
-   "stars": 43081,
-   "forks": 15486,
-   "open_issues": 192,
+   "stars": 43870,
+   "forks": 15789,
+   "open_issues": 212,
    "language": "Go",
    "license": "AGPL-3.0",
-   "pushed_at": "2026-12-16T03:24:04Z",
+   "pushed_at": "2026-12-16T17:56:06Z",
    "created_at": "2026-10-08T21:14:39Z",
    "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
    "topics": [
@@ -285,12 +285,12 @@
    "url": "https://github.com/Leonxlnx/taste-skill",
    "owner": "Leonxlnx",
    "owner_avatar": "https://avatars.githubusercontent.com/u/219127460?v=4",
-   "stars": 129734,
-   "forks": 8801,
+   "stars": 129968,
+   "forks": 8818,
    "open_issues": 40,
    "language": "JavaScript",
    "license": "MIT",
-   "pushed_at": "2026-12-16T04:39:53Z",
+   "pushed_at": "2026-12-16T16:52:03Z",
    "created_at": "2026-02-19T21:44:05Z",
    "description": "Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages",
    "topics": [
@@ -317,12 +317,12 @@
    "url": "https://github.com/browser-use/browser-use",
    "owner": "browser-use",
    "owner_avatar": "https://avatars.githubusercontent.com/u/192012301?v=4",
-   "stars": 123617,
-   "forks": 13862,
-   "open_issues": 572,
+   "stars": 123685,
+   "forks": 13869,
+   "open_issues": 578,
    "language": "Python",
    "license": "MIT",
-   "pushed_at": "2026-12-14T11:26:35Z",
+   "pushed_at": "2026-12-16T19:51:26Z",
    "created_at": "2024-10-31T16:00:56Z",
    "description": "Stealth browser infrastructure for AI agents. 90.5% through bot walls on Stealth Bench V2, #1 of 7.",
    "topics": [
@@ -356,12 +356,12 @@
    "url": "https://github.com/paperclipai/paperclip",
    "owner": "paperclipai",
    "owner_avatar": "https://avatars.githubusercontent.com/u/264498616?v=4",
-   "stars": 122229,
-   "forks": 20425,
-   "open_issues": 6717,
+   "stars": 122389,
+   "forks": 20454,
+   "open_issues": 6748,
    "language": "TypeScript",
    "license": "MIT",
-   "pushed_at": "2026-12-16T04:44:14Z",
+   "pushed_at": "2026-12-16T19:53:59Z",
    "created_at": "2026-03-02T15:01:51Z",
    "description": "The open-source app everyone uses to manage agents at work",
    "topics": [
@@ -391,18 +391,55 @@
    "rank": 10
   },
   {
+   "name": "crawl4ai",
+   "full_name": "unclecode/crawl4ai",
+   "slug": "unclecode-crawl4ai",
+   "url": "https://github.com/unclecode/crawl4ai",
+   "owner": "unclecode",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/12494079?v=4",
+   "stars": 89078,
+   "forks": 9316,
+   "open_issues": 424,
+   "language": "Python",
+   "license": "Apache-2.0",
+   "pushed_at": "2026-12-16T10:55:59Z",
+   "created_at": "2024-05-09T09:48:50Z",
+   "description": "Official Crawl4AI Cloud: a hosted web scraping, extraction, and search API for AI agents. Free API key, 1,000 credits a month, no card. Fully open source: this repo is the Apache-2.0 crawler that powers it, and you can self-host it.",
+   "topics": [
+    "ai",
+    "ai-agents",
+    "crawl4ai-cloud",
+    "crawler",
+    "data-extraction",
+    "llm",
+    "markdown",
+    "mcp",
+    "open-source",
+    "playwright",
+    "python",
+    "rag",
+    "scraper",
+    "web-crawler",
+    "web-crawling",
+    "web-scraping"
+   ],
+   "category": "Agent Frameworks",
+   "momentum": 82,
+   "rank": 11
+  },
+  {
    "name": "deer-flow",
    "full_name": "bytedance/deer-flow",
    "slug": "bytedance-deer-flow",
    "url": "https://github.com/bytedance/deer-flow",
    "owner": "bytedance",
    "owner_avatar": "https://avatars.githubusercontent.com/u/4158466?v=4",
-   "stars": 86513,
-   "forks": 12263,
-   "open_issues": 1059,
+   "stars": 86535,
+   "forks": 12274,
+   "open_issues": 1075,
    "language": "Python",
    "license": "MIT",
-   "pushed_at": "2026-12-16T03:39:46Z",
+   "pushed_at": "2026-12-16T07:06:52Z",
    "created_at": "2025-05-07T02:50:19Z",
    "description": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.",
    "topics": [
@@ -427,43 +464,6 @@
    ],
    "category": "Agent Frameworks",
    "momentum": 82,
-   "rank": 11
-  },
-  {
-   "name": "crawl4ai",
-   "full_name": "unclecode/crawl4ai",
-   "slug": "unclecode-crawl4ai",
-   "url": "https://github.com/unclecode/crawl4ai",
-   "owner": "unclecode",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/12494079?v=4",
-   "stars": 89048,
-   "forks": 9318,
-   "open_issues": 425,
-   "language": "Python",
-   "license": "Apache-2.0",
-   "pushed_at": "2026-12-14T10:23:20Z",
-   "created_at": "2024-05-09T09:48:50Z",
-   "description": "Official Crawl4AI Cloud: a hosted web scraping, extraction, and search API for AI agents. Free API key, 1,000 credits a month, no card. Fully open source: this repo is the Apache-2.0 crawler that powers it, and you can self-host it.",
-   "topics": [
-    "ai",
-    "ai-agents",
-    "crawl4ai-cloud",
-    "crawler",
-    "data-extraction",
-    "llm",
-    "markdown",
-    "mcp",
-    "open-source",
-    "playwright",
-    "python",
-    "rag",
-    "scraper",
-    "web-crawler",
-    "web-crawling",
-    "web-scraping"
-   ],
-   "category": "Agent Frameworks",
-   "momentum": 81,
    "rank": 12
   },
   {
@@ -473,12 +473,12 @@
    "url": "https://github.com/hindsightai/hindsight",
    "owner": "hindsightai",
    "owner_avatar": "https://avatars.githubusercontent.com/u/255575677?v=4",
-   "stars": 73766,
-   "forks": 9138,
-   "open_issues": 189,
+   "stars": 74003,
+   "forks": 9164,
+   "open_issues": 193,
    "language": "Python",
    "license": "MIT",
-   "pushed_at": "2026-12-15T21:31:02Z",
+   "pushed_at": "2026-12-16T18:01:54Z",
    "created_at": "2025-10-30T11:49:48Z",
    "description": "Hindsight: Agent Memory That Learns",
    "topics": [
@@ -498,12 +498,12 @@
    "url": "https://github.com/mem0ai/mem0",
    "owner": "mem0ai",
    "owner_avatar": "https://avatars.githubusercontent.com/u/137054526?v=4",
-   "stars": 70555,
-   "forks": 8442,
-   "open_issues": 1193,
+   "stars": 70590,
+   "forks": 8450,
+   "open_issues": 1196,
    "language": "Python",
    "license": "Apache-2.0",
-   "pushed_at": "2026-12-16T01:25:43Z",
+   "pushed_at": "2026-12-16T11:30:24Z",
    "created_at": "2023-06-20T08:58:36Z",
    "description": "The Memory Layer for AI Agents - Drop-in memory infrastructure for AI agents and apps. Context that persists. Built for production.",
    "topics": [
@@ -533,12 +533,12 @@
    "url": "https://github.com/HKUDS/DeepTutor",
    "owner": "HKUDS",
    "owner_avatar": "https://avatars.githubusercontent.com/u/118165258?v=4",
-   "stars": 67698,
-   "forks": 8173,
-   "open_issues": 468,
+   "stars": 67839,
+   "forks": 8199,
+   "open_issues": 474,
    "language": "Python",
    "license": "Apache-2.0",
-   "pushed_at": "2026-12-16T03:28:16Z",
+   "pushed_at": "2026-12-16T15:29:45Z",
    "created_at": "2025-12-28T15:35:54Z",
    "description": "DeepTutor: Lifelong Personalized Tutoring. Open-Source Docs: https://deeptutor.info",
    "topics": [
@@ -563,12 +563,12 @@
    "url": "https://github.com/crewAIInc/crewAI",
    "owner": "crewAIInc",
    "owner_avatar": "https://avatars.githubusercontent.com/u/170677839?v=4",
-   "stars": 61928,
-   "forks": 9532,
-   "open_issues": 1204,
+   "stars": 61954,
+   "forks": 9544,
+   "open_issues": 1238,
    "language": "Python",
    "license": "MIT",
-   "pushed_at": "2026-12-15T20:04:08Z",
+   "pushed_at": "2026-12-16T16:23:58Z",
    "created_at": "2023-10-27T03:26:59Z",
    "description": "Framework for orchestrating role-playing, autonomous AI agents. By fostering collaborative intelligence, CrewAI empowers agents to work together seamlessly, tackling complex tasks.",
    "topics": [
@@ -589,12 +589,12 @@
    "url": "https://github.com/alibaba/open-code-review",
    "owner": "alibaba",
    "owner_avatar": "https://avatars.githubusercontent.com/u/1961952?v=4",
-   "stars": 59479,
-   "forks": 4706,
-   "open_issues": 314,
+   "stars": 59522,
+   "forks": 4711,
+   "open_issues": 316,
    "language": "Go",
    "license": "Apache-2.0",
-   "pushed_at": "2026-12-16T04:01:19Z",
+   "pushed_at": "2026-12-16T15:56:14Z",
    "created_at": "2026-05-18T02:16:36Z",
    "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
    "topics": [
@@ -616,12 +616,12 @@
    "url": "https://github.com/mdiri-ai/SoduWork",
    "owner": "mdiri-ai",
    "owner_avatar": "https://avatars.githubusercontent.com/u/342439292?v=4",
-   "stars": 10449,
-   "forks": 1045,
-   "open_issues": 91,
+   "stars": 10465,
+   "forks": 1047,
+   "open_issues": 92,
    "language": "JavaScript",
    "license": "MIT",
-   "pushed_at": "2026-12-16T03:22:02Z",
+   "pushed_at": "2026-12-16T15:14:36Z",
    "created_at": "2026-10-29T02:43:14Z",
    "description": "The AI-native engine for teams and their agents. Multi-harness, multi-agent, self-hosted.",
    "topics": [
@@ -657,9 +657,9 @@
    "url": "https://github.com/run-llama/llama_index",
    "owner": "run-llama",
    "owner_avatar": "https://avatars.githubusercontent.com/u/130722866?v=4",
-   "stars": 53271,
-   "forks": 8820,
-   "open_issues": 1830,
+   "stars": 53275,
+   "forks": 8826,
+   "open_issues": 1745,
    "language": "Python",
    "license": "MIT",
    "pushed_at": "2026-12-15T23:17:35Z",
@@ -688,12 +688,12 @@
    "url": "https://github.com/HKUDS/nanobot",
    "owner": "HKUDS",
    "owner_avatar": "https://avatars.githubusercontent.com/u/118165258?v=4",
-   "stars": 50779,
-   "forks": 8827,
-   "open_issues": 641,
+   "stars": 50792,
+   "forks": 8828,
+   "open_issues": 655,
    "language": "Python",
    "license": "MIT",
-   "pushed_at": "2026-12-16T04:03:40Z",
+   "pushed_at": "2026-12-16T16:44:06Z",
    "created_at": "2026-02-01T07:16:15Z",
    "description": "Your lightweight open-source personal agent.",
    "topics": [
@@ -729,14 +729,14 @@
    "url": "https://github.com/AstrBotDevs/AstrBot",
    "owner": "AstrBotDevs",
    "owner_avatar": "https://avatars.githubusercontent.com/u/197911947?v=4",
-   "stars": 48468,
-   "forks": 3828,
-   "open_issues": 1403,
+   "stars": 48494,
+   "forks": 3829,
+   "open_issues": 1408,
    "language": "Python",
    "license": "AGPL-3.0",
-   "pushed_at": "2026-12-16T03:20:47Z",
+   "pushed_at": "2026-12-16T17:29:54Z",
    "created_at": "2022-12-08T13:27:46Z",
-   "description": "AI Agent Assistant & development framework that integrates lots of IM platforms, LLMs, plugins and AI feature, and can be your openclaw alternative. ✨",
+   "description": "AI Agent Assistant & development framework that integrates lots of IM platforms, LLMs, plugins and AI feature. ✨",
    "topics": [
     "agent",
     "ai",
@@ -767,12 +767,12 @@
    "url": "https://github.com/LibreChat-AI/LibreChat",
    "owner": "LibreChat-AI",
    "owner_avatar": "https://avatars.githubusercontent.com/u/169401942?v=4",
-   "stars": 48261,
+   "stars": 48282,
    "forks": 9969,
-   "open_issues": 1071,
+   "open_issues": 1070,
    "language": "TypeScript",
    "license": "MIT",
-   "pushed_at": "2026-12-16T03:49:29Z",
+   "pushed_at": "2026-12-16T19:54:12Z",
    "created_at": "2023-02-12T01:06:52Z",
    "description": "The open-source, self-hosted AI platform. Unified access to OpenAI, Claude, Gemini, DeepSeek, local models & more. Features Agents, Subagents, MCP, Skills, Artifacts, Code Interpreter, Web Search, Memory, Projects, Scheduled Chats, Agent Channels, multimodal chat, Voice & Image Generation, and secure multi-user access. Every AI for Everyone.",
    "topics": [
@@ -808,12 +808,12 @@
    "url": "https://github.com/streamlit/streamlit",
    "owner": "streamlit",
    "owner_avatar": "https://avatars.githubusercontent.com/u/45109972?v=4",
-   "stars": 46776,
-   "forks": 4480,
-   "open_issues": 1214,
+   "stars": 46797,
+   "forks": 4481,
+   "open_issues": 1218,
    "language": "Python",
    "license": "Apache-2.0",
-   "pushed_at": "2026-12-16T04:32:20Z",
+   "pushed_at": "2026-12-16T19:50:04Z",
    "created_at": "2019-08-24T00:14:52Z",
    "description": "Streamlit — The agent-native framework for data apps and dashboards.",
    "topics": [
@@ -842,12 +842,12 @@
    "url": "https://github.com/langchain-ai/langgraph",
    "owner": "langchain-ai",
    "owner_avatar": "https://avatars.githubusercontent.com/u/126733545?v=4",
-   "stars": 46372,
-   "forks": 8068,
-   "open_issues": 542,
+   "stars": 46399,
+   "forks": 8073,
+   "open_issues": 544,
    "language": "Python",
    "license": "MIT",
-   "pushed_at": "2026-12-15T18:57:53Z",
+   "pushed_at": "2026-12-16T17:53:02Z",
    "created_at": "2023-08-09T18:33:12Z",
    "description": "Build resilient agents.",
    "topics": [
@@ -881,9 +881,9 @@
    "url": "https://github.com/gitroomhq/postiz-app",
    "owner": "gitroomhq",
    "owner_avatar": "https://avatars.githubusercontent.com/u/128401275?v=4",
-   "stars": 43855,
-   "forks": 8490,
-   "open_issues": 231,
+   "stars": 43903,
+   "forks": 8512,
+   "open_issues": 232,
    "language": "TypeScript",
    "license": "AGPL-3.0",
    "pushed_at": "2026-12-16T03:40:47Z",
@@ -916,12 +916,12 @@
    "url": "https://github.com/volcengine/OpenViking",
    "owner": "volcengine",
    "owner_avatar": "https://avatars.githubusercontent.com/u/67365215?v=4",
-   "stars": 43715,
-   "forks": 3697,
-   "open_issues": 1902,
+   "stars": 43746,
+   "forks": 3705,
+   "open_issues": 1922,
    "language": "Python",
    "license": "AGPL-3.0",
-   "pushed_at": "2026-12-16T04:23:14Z",
+   "pushed_at": "2026-12-16T15:23:36Z",
    "created_at": "2026-01-05T07:11:17Z",
    "description": "Self-evolving Context Database for AI Agents. Unify Agent Memory, Knowledge RAG and Skills.",
    "topics": [
@@ -948,14 +948,14 @@
    "url": "https://github.com/agno-agi/agno",
    "owner": "agno-agi",
    "owner_avatar": "https://avatars.githubusercontent.com/u/104874993?v=4",
-   "stars": 43519,
-   "forks": 6457,
-   "open_issues": 2114,
+   "stars": 43526,
+   "forks": 6463,
+   "open_issues": 2116,
    "language": "Python",
    "license": "Apache-2.0",
-   "pushed_at": "2026-12-15T16:26:18Z",
+   "pushed_at": "2026-12-16T17:44:32Z",
    "created_at": "2022-05-04T15:23:02Z",
-   "description": "The self-managing agent platform",
+   "description": "The proactive agent platform",
    "topics": [
     "agents",
     "ai",
@@ -974,12 +974,12 @@
    "url": "https://github.com/google/elephant-goldfish-model",
    "owner": "google",
    "owner_avatar": "https://avatars.githubusercontent.com/u/1342004?v=4",
-   "stars": 27306,
-   "forks": 2043,
-   "open_issues": 126,
+   "stars": 27380,
+   "forks": 2048,
+   "open_issues": 125,
    "language": "Python",
    "license": "Apache-2.0",
-   "pushed_at": "2026-12-16T04:43:48Z",
+   "pushed_at": "2026-12-16T14:10:54Z",
    "created_at": "2026-09-13T16:31:06Z",
    "description": "Open-source plugin for designing and reviewing software with agents",
    "topics": [
@@ -1011,9 +1011,9 @@
    "url": "https://github.com/herdrdev/herdr",
    "owner": "herdrdev",
    "owner_avatar": "https://avatars.githubusercontent.com/u/309108654?v=4",
-   "stars": 55593,
-   "forks": 4469,
-   "open_issues": 599,
+   "stars": 55655,
+   "forks": 4479,
+   "open_issues": 603,
    "language": "Rust",
    "license": "Apache-2.0",
    "pushed_at": "2026-12-05T21:06:12Z",
@@ -1050,12 +1050,12 @@
    "url": "https://github.com/Tencent/WeKnora",
    "owner": "Tencent",
    "owner_avatar": "https://avatars.githubusercontent.com/u/18461506?v=4",
-   "stars": 39535,
-   "forks": 5658,
-   "open_issues": 1662,
+   "stars": 39572,
+   "forks": 5664,
+   "open_issues": 1630,
    "language": "Go",
    "license": "NOASSERTION",
-   "pushed_at": "2026-12-14T12:22:24Z",
+   "pushed_at": "2026-12-16T12:22:47Z",
    "created_at": "2025-07-22T08:01:23Z",
    "description": "Open-source LLM knowledge platform: turn raw documents into a queryable RAG, an autonomous reasoning agent, and a self-maintaining Wiki.",
    "topics": [
@@ -1091,12 +1091,12 @@
    "url": "https://github.com/CopilotKit/CopilotKit",
    "owner": "CopilotKit",
    "owner_avatar": "https://avatars.githubusercontent.com/u/131273140?v=4",
-   "stars": 39293,
-   "forks": 4910,
-   "open_issues": 446,
+   "stars": 39304,
+   "forks": 4915,
+   "open_issues": 452,
    "language": "TypeScript",
    "license": "MIT",
-   "pushed_at": "2026-12-16T03:00:05Z",
+   "pushed_at": "2026-12-16T15:12:50Z",
    "created_at": "2023-06-19T04:08:31Z",
    "description": "The Frontend Stack for Agents & Generative UI. React, Angular, Mobile, Slack, and more.  Makers of the AG-UI Protocol",
    "topics": [
@@ -1132,12 +1132,12 @@
    "url": "https://github.com/Dokploy/dokploy",
    "owner": "Dokploy",
    "owner_avatar": "https://avatars.githubusercontent.com/u/156882017?v=4",
-   "stars": 39093,
-   "forks": 3272,
-   "open_issues": 683,
+   "stars": 39100,
+   "forks": 3274,
+   "open_issues": 686,
    "language": "TypeScript",
    "license": "NOASSERTION",
-   "pushed_at": "2026-12-16T00:30:27Z",
+   "pushed_at": "2026-12-16T15:06:37Z",
    "created_at": "2024-04-19T07:49:30Z",
    "description": "Open Source Alternative to Vercel, Netlify and Heroku.",
    "topics": [
@@ -1171,12 +1171,12 @@
    "url": "https://github.com/agentscope-ai/QwenPaw",
    "owner": "agentscope-ai",
    "owner_avatar": "https://avatars.githubusercontent.com/u/211762292?v=4",
-   "stars": 38407,
-   "forks": 3371,
-   "open_issues": 1299,
+   "stars": 38421,
+   "forks": 3373,
+   "open_issues": 1295,
    "language": "Python",
    "license": "Apache-2.0",
-   "pushed_at": "2026-12-16T00:30:34Z",
+   "pushed_at": "2026-12-16T08:56:19Z",
    "created_at": "2026-02-24T03:42:56Z",
    "description": "Your Personal AI Assistant; easy to install, deploy on your own machine or on the cloud; supports multiple chat apps with easily extensible capabilities.",
    "topics": [
@@ -1208,12 +1208,12 @@
    "url": "https://github.com/agentscope-ai/agentscope",
    "owner": "agentscope-ai",
    "owner_avatar": "https://avatars.githubusercontent.com/u/211762292?v=4",
-   "stars": 37602,
-   "forks": 4063,
-   "open_issues": 927,
+   "stars": 37626,
+   "forks": 4068,
+   "open_issues": 929,
    "language": "Python",
    "license": "Apache-2.0",
-   "pushed_at": "2026-12-16T04:13:08Z",
+   "pushed_at": "2026-12-16T12:17:37Z",
    "created_at": "2024-01-12T03:41:59Z",
    "description": "Build and run agents you can see, understand and trust.",
    "topics": [
@@ -1241,12 +1241,12 @@
    "url": "https://github.com/trycua/cua",
    "owner": "trycua",
    "owner_avatar": "https://avatars.githubusercontent.com/u/191107687?v=4",
-   "stars": 35956,
-   "forks": 2699,
-   "open_issues": 1697,
+   "stars": 36040,
+   "forks": 2710,
+   "open_issues": 1713,
    "language": "Rust",
    "license": "MIT",
-   "pushed_at": "2026-12-16T04:23:57Z",
+   "pushed_at": "2026-12-16T19:49:53Z",
    "created_at": "2025-01-31T15:02:49Z",
    "description": "Scale computer-use 2.0 with open-source drivers, cross-OS sandboxes, and benchmarks for training, evaluation, and data generation.",
    "topics": [
@@ -1280,12 +1280,12 @@
    "url": "https://github.com/Twigpine/openclaude",
    "owner": "Twigpine",
    "owner_avatar": "https://avatars.githubusercontent.com/u/268502891?v=4",
-   "stars": 34810,
-   "forks": 9142,
-   "open_issues": 17,
+   "stars": 34814,
+   "forks": 9143,
+   "open_issues": 19,
    "language": "TypeScript",
    "license": "NOASSERTION",
-   "pushed_at": "2026-12-16T02:41:50Z",
+   "pushed_at": "2026-12-16T16:36:32Z",
    "created_at": "2026-04-01T03:15:49Z",
    "description": "runs anywhere. uses anything",
    "topics": [
@@ -1306,12 +1306,12 @@
    "url": "https://github.com/Infisical/infisical",
    "owner": "Infisical",
    "owner_avatar": "https://avatars.githubusercontent.com/u/107880645?v=4",
-   "stars": 34182,
-   "forks": 2806,
-   "open_issues": 947,
+   "stars": 34210,
+   "forks": 2812,
+   "open_issues": 941,
    "language": "TypeScript",
    "license": "NOASSERTION",
-   "pushed_at": "2026-12-16T04:16:46Z",
+   "pushed_at": "2026-12-16T19:56:25Z",
    "created_at": "2022-08-05T13:50:00Z",
    "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
    "topics": [
@@ -1347,12 +1347,12 @@
    "url": "https://github.com/topoteretes/cognee",
    "owner": "topoteretes",
    "owner_avatar": "https://avatars.githubusercontent.com/u/125468716?v=4",
-   "stars": 34027,
-   "forks": 3615,
-   "open_issues": 587,
+   "stars": 34044,
+   "forks": 3620,
+   "open_issues": 594,
    "language": "Python",
    "license": "Apache-2.0",
-   "pushed_at": "2026-12-16T01:00:05Z",
+   "pushed_at": "2026-12-16T19:56:09Z",
    "created_at": "2023-08-16T16:16:33Z",
    "description": "Cognee is the open-source agent memory SDK. Give your AI agents persistent long-term for free",
    "topics": [
@@ -1387,12 +1387,12 @@
    "url": "https://github.com/Fei-Craft/DS-Bot",
    "owner": "Fei-Craft",
    "owner_avatar": "https://avatars.githubusercontent.com/u/359839545?v=4",
-   "stars": 10525,
-   "forks": 1082,
-   "open_issues": 723,
+   "stars": 10561,
+   "forks": 1093,
+   "open_issues": 762,
    "language": "JavaScript",
    "license": "Apache-2.0",
-   "pushed_at": "2026-12-16T04:35:28Z",
+   "pushed_at": "2026-12-16T17:23:16Z",
    "created_at": "2026-10-07T15:37:36Z",
    "description": "A team of long-lived bots for DeepSeek Harness, with main bots, bot-to-bot messages and group chats.",
    "topics": [
@@ -1412,8 +1412,8 @@
    "url": "https://github.com/666ghj/BettaFish",
    "owner": "666ghj",
    "owner_avatar": "https://avatars.githubusercontent.com/u/110395318?v=4",
-   "stars": 42901,
-   "forks": 7663,
+   "stars": 42905,
+   "forks": 7662,
    "open_issues": 5,
    "language": "Python",
    "license": "",
@@ -1443,12 +1443,12 @@
    "url": "https://github.com/getzep/graphiti",
    "owner": "getzep",
    "owner_avatar": "https://avatars.githubusercontent.com/u/132832125?v=4",
-   "stars": 33587,
-   "forks": 3479,
-   "open_issues": 580,
+   "stars": 33609,
+   "forks": 3483,
+   "open_issues": 587,
    "language": "Python",
    "license": "Apache-2.0",
-   "pushed_at": "2026-12-15T13:37:54Z",
+   "pushed_at": "2026-12-16T17:03:03Z",
    "created_at": "2024-08-08T22:08:30Z",
    "description": "Build Real-Time Knowledge Graphs for AI Agents",
    "topics": [
@@ -1468,12 +1468,12 @@
    "url": "https://github.com/conductor-oss/conductor",
    "owner": "conductor-oss",
    "owner_avatar": "https://avatars.githubusercontent.com/u/153258413?v=4",
-   "stars": 32588,
-   "forks": 1115,
-   "open_issues": 295,
+   "stars": 32585,
+   "forks": 1116,
+   "open_issues": 301,
    "language": "Java",
    "license": "Apache-2.0",
-   "pushed_at": "2026-12-16T02:25:37Z",
+   "pushed_at": "2026-12-16T18:57:41Z",
    "created_at": "2023-12-08T06:06:09Z",
    "description": "Durable workflow and agent orchestration. Open-source durable execution for workflows, microservices, and AI agents. Created at Netflix.",
    "topics": [
@@ -1504,12 +1504,12 @@
    "url": "https://github.com/ComposioHQ/composio",
    "owner": "ComposioHQ",
    "owner_avatar": "https://avatars.githubusercontent.com/u/128464815?v=4",
-   "stars": 31610,
-   "forks": 5045,
-   "open_issues": 148,
+   "stars": 31623,
+   "forks": 5044,
+   "open_issues": 147,
    "language": "TypeScript",
    "license": "MIT",
-   "pushed_at": "2026-12-16T02:07:22Z",
+   "pushed_at": "2026-12-16T19:56:29Z",
    "created_at": "2024-02-23T13:58:27Z",
    "description": "Composio powers 1000+ toolkits, tool search, context management, authentication, and a sandboxed workbench to help you build AI agents that turn intent into action.",
    "topics": [
@@ -1542,12 +1542,12 @@
    "url": "https://github.com/TencentCloud/TencentDB-Agent-Memory",
    "owner": "TencentCloud",
    "owner_avatar": "https://avatars.githubusercontent.com/u/20101770?v=4",
-   "stars": 31512,
-   "forks": 3105,
-   "open_issues": 872,
+   "stars": 31522,
+   "forks": 3107,
+   "open_issues": 880,
    "language": "TypeScript",
    "license": "NOASSERTION",
-   "pushed_at": "2026-12-16T02:09:35Z",
+   "pushed_at": "2026-12-16T14:08:35Z",
    "created_at": "2026-04-07T06:34:26Z",
    "description": "TencentDB Agent Memory is a team-level memory hub for AI Agents — turning conversations, docs, and code into four reusable memory assets (Chat Memory, Skill, LLM-Wiki, Code-Graph) that are governed, shared, and equipped across agents and frameworks.",
    "topics": [
@@ -1572,12 +1572,12 @@
    "url": "https://github.com/openai/openai-agents-python",
    "owner": "openai",
    "owner_avatar": "https://avatars.githubusercontent.com/u/14957082?v=4",
-   "stars": 31284,
-   "forks": 5250,
-   "open_issues": 29,
+   "stars": 31304,
+   "forks": 5254,
+   "open_issues": 37,
    "language": "Python",
    "license": "MIT",
-   "pushed_at": "2026-12-16T02:25:30Z",
+   "pushed_at": "2026-12-16T19:38:50Z",
    "created_at": "2025-03-11T03:42:36Z",
    "description": "A lightweight, powerful framework for multi-agent workflows",
    "topics": [
@@ -1594,18 +1594,50 @@
    "rank": 45
   },
   {
+   "name": "gpt-researcher",
+   "full_name": "assafelovic/gpt-researcher",
+   "slug": "assafelovic-gpt-researcher",
+   "url": "https://github.com/assafelovic/gpt-researcher",
+   "owner": "assafelovic",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/13554167?v=4",
+   "stars": 31200,
+   "forks": 4328,
+   "open_issues": 45,
+   "language": "Python",
+   "license": "Apache-2.0",
+   "pushed_at": "2026-12-16T10:50:07Z",
+   "created_at": "2023-05-12T10:33:54Z",
+   "description": "An autonomous agent that conducts deep research on any data using any LLM providers",
+   "topics": [
+    "agent",
+    "ai",
+    "automation",
+    "deepresearch",
+    "llms",
+    "mcp",
+    "mcp-server",
+    "python",
+    "research",
+    "search",
+    "webscraping"
+   ],
+   "category": "Autonomous Agents",
+   "momentum": 77,
+   "rank": 46
+  },
+  {
    "name": "kestra",
    "full_name": "kestra-io/kestra",
    "slug": "kestra-io-kestra",
    "url": "https://github.com/kestra-io/kestra",
    "owner": "kestra-io",
    "owner_avatar": "https://avatars.githubusercontent.com/u/59033362?v=4",
-   "stars": 30538,
-   "forks": 3566,
-   "open_issues": 660,
+   "stars": 30535,
+   "forks": 3565,
+   "open_issues": 659,
    "language": "Java",
    "license": "Apache-2.0",
-   "pushed_at": "2026-12-16T03:33:28Z",
+   "pushed_at": "2026-12-16T16:46:22Z",
    "created_at": "2019-08-24T13:56:15Z",
    "description": "Orchestrate everything, everywhere. The open-source control plane for workflows across data, infrastructure, business processes and AI agents. Declarative YAML, event-driven, any language, Git-versioned, scalable to millions of executions.",
    "topics": [
@@ -1632,7 +1664,7 @@
    ],
    "category": "Orchestration",
    "momentum": 77,
-   "rank": 46
+   "rank": 47
   },
   {
    "name": "sim",
@@ -1641,12 +1673,12 @@
    "url": "https://github.com/simstudioai/sim",
    "owner": "simstudioai",
    "owner_avatar": "https://avatars.githubusercontent.com/u/199344406?v=4",
-   "stars": 30317,
-   "forks": 3959,
-   "open_issues": 366,
+   "stars": 30322,
+   "forks": 3960,
+   "open_issues": 368,
    "language": "TypeScript",
    "license": "Apache-2.0",
-   "pushed_at": "2026-12-16T04:45:38Z",
+   "pushed_at": "2026-12-16T19:52:02Z",
    "created_at": "2025-01-05T22:47:49Z",
    "description": "Translate company workflows into background agents. 280+ integrations, durable execution, and observability.",
    "topics": [
@@ -1672,7 +1704,7 @@
    ],
    "category": "Orchestration",
    "momentum": 77,
-   "rank": 47
+   "rank": 48
   },
   {
    "name": "mastra",
@@ -1681,12 +1713,12 @@
    "url": "https://github.com/mastra-ai/mastra",
    "owner": "mastra-ai",
    "owner_avatar": "https://avatars.githubusercontent.com/u/149120496?v=4",
-   "stars": 30216,
-   "forks": 3218,
-   "open_issues": 982,
+   "stars": 30231,
+   "forks": 3222,
+   "open_issues": 960,
    "language": "TypeScript",
    "license": "NOASSERTION",
-   "pushed_at": "2026-12-16T04:41:23Z",
+   "pushed_at": "2026-12-16T19:51:47Z",
    "created_at": "2024-08-06T20:44:31Z",
    "description": "Mastra is the modern TypeScript framework for AI-powered applications and agents.",
    "topics": [
@@ -1706,7 +1738,7 @@
    ],
    "category": "Agent Frameworks",
    "momentum": 77,
-   "rank": 48
+   "rank": 49
   },
   {
    "name": "paseo",
@@ -1715,12 +1747,12 @@
    "url": "https://github.com/getpaseo/paseo",
    "owner": "getpaseo",
    "owner_avatar": "https://avatars.githubusercontent.com/u/259503569?v=4",
-   "stars": 28179,
-   "forks": 3506,
+   "stars": 28239,
+   "forks": 3514,
    "open_issues": 2255,
    "language": "TypeScript",
    "license": "NOASSERTION",
-   "pushed_at": "2026-12-16T04:30:18Z",
+   "pushed_at": "2026-12-16T19:49:40Z",
    "created_at": "2025-10-13T12:27:02Z",
    "description": "Orchestrate multiple coding agents from desktop and mobile",
    "topics": [
@@ -1742,7 +1774,7 @@
    ],
    "category": "Orchestration",
    "momentum": 77,
-   "rank": 49
+   "rank": 50
   },
   {
    "name": "haystack",
@@ -1751,12 +1783,12 @@
    "url": "https://github.com/deepset-ai/haystack",
    "owner": "deepset-ai",
    "owner_avatar": "https://avatars.githubusercontent.com/u/51827949?v=4",
-   "stars": 27248,
-   "forks": 3600,
+   "stars": 27253,
+   "forks": 3606,
    "open_issues": 183,
    "language": "Python",
    "license": "Apache-2.0",
-   "pushed_at": "2026-12-15T16:46:55Z",
+   "pushed_at": "2026-12-16T17:09:30Z",
    "created_at": "2019-11-14T09:05:28Z",
    "description": "Open-source AI orchestration framework for building context-engineered, production-ready LLM applications. Design modular pipelines and agent workflows with explicit control over retrieval, routing, memory, and generation. Built for scalable agents, RAG, multimodal applications, semantic search, and conversational systems.",
    "topics": [
@@ -1783,7 +1815,7 @@
    ],
    "category": "Memory & State",
    "momentum": 77,
-   "rank": 50
+   "rank": 51
   },
   {
    "name": "dsh-superagent-prototype",
@@ -1792,7 +1824,7 @@
    "url": "https://github.com/deepseek-ai/dsh-superagent-prototype",
    "owner": "deepseek-ai",
    "owner_avatar": "https://avatars.githubusercontent.com/u/148330874?v=4",
-   "stars": 25536,
+   "stars": 25561,
    "forks": 3251,
    "open_issues": 0,
    "language": "TypeScript",
@@ -1803,7 +1835,7 @@
    "topics": [],
    "category": "Autonomous Agents",
    "momentum": 77,
-   "rank": 51
+   "rank": 52
   },
   {
    "name": "pentagi",
@@ -1812,8 +1844,8 @@
    "url": "https://github.com/vxcontrol/pentagi",
    "owner": "vxcontrol",
    "owner_avatar": "https://avatars.githubusercontent.com/u/39194251?v=4",
-   "stars": 36287,
-   "forks": 5987,
+   "stars": 36340,
+   "forks": 6000,
    "open_issues": 98,
    "language": "Go",
    "license": "MIT",
@@ -1842,35 +1874,6 @@
    ],
    "category": "Autonomous Agents",
    "momentum": 76,
-   "rank": 52
-  },
-  {
-   "name": "agenticSeek",
-   "full_name": "Fosowl/agenticSeek",
-   "slug": "fosowl-agenticseek",
-   "url": "https://github.com/Fosowl/agenticSeek",
-   "owner": "Fosowl",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/49105846?v=4",
-   "stars": 27752,
-   "forks": 3131,
-   "open_issues": 45,
-   "language": "Python",
-   "license": "GPL-3.0",
-   "pushed_at": "2026-12-09T19:42:15Z",
-   "created_at": "2025-02-19T18:03:06Z",
-   "description": "Fully Local Manus AI. No APIs, No $200 monthly bills. Enjoy an autonomous agent that thinks, browses the web, and code for the sole cost of electricity.",
-   "topics": [
-    "agentic-ai",
-    "agents",
-    "ai",
-    "autonomous-agents",
-    "deepseek-r1",
-    "llm",
-    "llm-agents",
-    "voice-assistant"
-   ],
-   "category": "Autonomous Agents",
-   "momentum": 76,
    "rank": 53
   },
   {
@@ -1880,8 +1883,8 @@
    "url": "https://github.com/pascalorg/editor",
    "owner": "pascalorg",
    "owner_avatar": "https://avatars.githubusercontent.com/u/214160140?v=4",
-   "stars": 26244,
-   "forks": 3285,
+   "stars": 26255,
+   "forks": 3287,
    "open_issues": 71,
    "language": "TypeScript",
    "license": "MIT",
@@ -1915,18 +1918,59 @@
    "rank": 54
   },
   {
+   "name": "dapr",
+   "full_name": "dapr/dapr",
+   "slug": "dapr-dapr",
+   "url": "https://github.com/dapr/dapr",
+   "owner": "dapr",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/51932459?v=4",
+   "stars": 26250,
+   "forks": 2198,
+   "open_issues": 523,
+   "language": "Go",
+   "license": "Apache-2.0",
+   "pushed_at": "2026-12-16T19:54:07Z",
+   "created_at": "2019-06-19T00:49:06Z",
+   "description": "Dapr is a portable runtime for microservices architecture and agentic AI. It gives any language APIs for workflow orchestration, pub/sub, state management, actors and service invocation, with resiliency built in. A CNCF graduated project that runs on Kubernetes or self-hosted.",
+   "topics": [
+    "actor-model",
+    "agentic-ai",
+    "ai-agents",
+    "cloud-native",
+    "cncf",
+    "dapr",
+    "dapr-workflow",
+    "distributed-systems",
+    "durable-execution",
+    "event-driven-architecture",
+    "kubernetes",
+    "microservices",
+    "microservices-architecture",
+    "pub-sub",
+    "pubsub",
+    "resiliency",
+    "sidecar",
+    "state-management",
+    "workflow-engine",
+    "workflow-orchestration"
+   ],
+   "category": "Orchestration",
+   "momentum": 76,
+   "rank": 55
+  },
+  {
    "name": "activepieces",
    "full_name": "activepieces/activepieces",
    "slug": "activepieces-activepieces",
    "url": "https://github.com/activepieces/activepieces",
    "owner": "activepieces",
    "owner_avatar": "https://avatars.githubusercontent.com/u/99494700?v=4",
-   "stars": 26126,
-   "forks": 4684,
-   "open_issues": 942,
+   "stars": 26141,
+   "forks": 4691,
+   "open_issues": 954,
    "language": "TypeScript",
    "license": "NOASSERTION",
-   "pushed_at": "2026-12-15T22:16:18Z",
+   "pushed_at": "2026-12-16T19:07:03Z",
    "created_at": "2022-12-03T02:52:46Z",
    "description": "AI Agents & MCPs & AI Workflow Automation • (~400 MCP servers for AI agents) • AI Automation / AI Agent with MCPs • AI Workflows & AI Agents • MCPs for AI Agents",
    "topics": [
@@ -1946,7 +1990,7 @@
    ],
    "category": "Orchestration",
    "momentum": 76,
-   "rank": 55
+   "rank": 56
   },
   {
    "name": "nocobase",
@@ -1955,12 +1999,12 @@
    "url": "https://github.com/nocobase/nocobase",
    "owner": "nocobase",
    "owner_avatar": "https://avatars.githubusercontent.com/u/66196787?v=4",
-   "stars": 25292,
+   "stars": 25301,
    "forks": 2991,
-   "open_issues": 285,
+   "open_issues": 298,
    "language": "TypeScript",
    "license": "NOASSERTION",
-   "pushed_at": "2026-12-16T04:41:44Z",
+   "pushed_at": "2026-12-16T18:33:09Z",
    "created_at": "2020-10-24T07:27:48Z",
    "description": "NocoBase is the open-source platform for building, running, and evolving business systems with AI. Agents write the code and do the work, NocoBase provides the foundation and governance, and people make the decisions.",
    "topics": [
@@ -1987,7 +2031,7 @@
    ],
    "category": "Agent Frameworks",
    "momentum": 76,
-   "rank": 56
+   "rank": 57
   },
   {
    "name": "moli",
@@ -1996,12 +2040,12 @@
    "url": "https://github.com/lexmount/moli",
    "owner": "lexmount",
    "owner_avatar": "https://avatars.githubusercontent.com/u/231927209?v=4",
-   "stars": 25158,
-   "forks": 736,
-   "open_issues": 1220,
+   "stars": 25195,
+   "forks": 737,
+   "open_issues": 1223,
    "language": "Rust",
    "license": "Apache-2.0",
-   "pushed_at": "2026-12-16T04:42:08Z",
+   "pushed_at": "2026-12-16T19:50:08Z",
    "created_at": "2026-08-10T13:20:30Z",
    "description": "Best headless browser for AI agents. Lite, Fast, High-Compatibility. Built in Rust",
    "topics": [
@@ -2024,7 +2068,7 @@
    ],
    "category": "Agent Frameworks",
    "momentum": 76,
-   "rank": 57
+   "rank": 58
   },
   {
    "name": "openwork",
@@ -2033,12 +2077,12 @@
    "url": "https://github.com/different-ai/openwork",
    "owner": "different-ai",
    "owner_avatar": "https://avatars.githubusercontent.com/u/118544361?v=4",
-   "stars": 24790,
-   "forks": 2539,
-   "open_issues": 466,
+   "stars": 24800,
+   "forks": 2542,
+   "open_issues": 471,
    "language": "TypeScript",
    "license": "NOASSERTION",
-   "pushed_at": "2026-12-16T04:35:28Z",
+   "pushed_at": "2026-12-16T19:42:41Z",
    "created_at": "2026-01-14T01:39:31Z",
    "description": "The open-source alternative to Claude Cowork (powered by opencode)",
    "topics": [
@@ -2059,7 +2103,7 @@
    ],
    "category": "Agent Frameworks",
    "momentum": 76,
-   "rank": 58
+   "rank": 59
   },
   {
    "name": "adk-python",
@@ -2068,12 +2112,12 @@
    "url": "https://github.com/google/adk-python",
    "owner": "google",
    "owner_avatar": "https://avatars.githubusercontent.com/u/1342004?v=4",
-   "stars": 22680,
-   "forks": 4568,
-   "open_issues": 707,
+   "stars": 22686,
+   "forks": 4572,
+   "open_issues": 724,
    "language": "Python",
    "license": "Apache-2.0",
-   "pushed_at": "2026-12-16T03:55:31Z",
+   "pushed_at": "2026-12-16T19:51:29Z",
    "created_at": "2025-04-01T20:44:40Z",
    "description": "An open-source, code-first Python toolkit for building, evaluating, and deploying sophisticated AI agents with flexibility and control.",
    "topics": [
@@ -2096,7 +2140,7 @@
    ],
    "category": "Agent Frameworks",
    "momentum": 76,
-   "rank": 59
+   "rank": 60
   },
   {
    "name": "teable",
@@ -2107,10 +2151,10 @@
    "owner_avatar": "https://avatars.githubusercontent.com/u/113977713?v=4",
    "stars": 22103,
    "forks": 1372,
-   "open_issues": 78,
+   "open_issues": 70,
    "language": "TypeScript",
    "license": "NOASSERTION",
-   "pushed_at": "2026-12-16T03:51:06Z",
+   "pushed_at": "2026-12-16T12:30:22Z",
    "created_at": "2022-11-01T07:02:49Z",
    "description": "✨ AI Spreadsheet for Business",
    "topics": [
@@ -2129,7 +2173,7 @@
    ],
    "category": "Agent Frameworks",
    "momentum": 76,
-   "rank": 60
+   "rank": 61
   },
   {
    "name": "pydantic-ai",
@@ -2138,12 +2182,12 @@
    "url": "https://github.com/pydantic/pydantic-ai",
    "owner": "pydantic",
    "owner_avatar": "https://avatars.githubusercontent.com/u/110818415?v=4",
-   "stars": 21723,
-   "forks": 3477,
-   "open_issues": 2965,
+   "stars": 21731,
+   "forks": 3481,
+   "open_issues": 2968,
    "language": "Python",
    "license": "MIT",
-   "pushed_at": "2026-12-16T04:43:19Z",
+   "pushed_at": "2026-12-16T19:56:35Z",
    "created_at": "2024-06-21T15:55:04Z",
    "description": "How Python does AI. Agents, realtime voice, image generation, embeddings. Every model, every interface, typed end to end.",
    "topics": [
@@ -2157,7 +2201,7 @@
    ],
    "category": "Agent SDKs",
    "momentum": 76,
-   "rank": 61
+   "rank": 62
   },
   {
    "name": "mindshub",
@@ -2193,7 +2237,36 @@
    ],
    "category": "Agent Frameworks",
    "momentum": 75,
-   "rank": 62
+   "rank": 63
+  },
+  {
+   "name": "agenticSeek",
+   "full_name": "Fosowl/agenticSeek",
+   "slug": "fosowl-agenticseek",
+   "url": "https://github.com/Fosowl/agenticSeek",
+   "owner": "Fosowl",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/49105846?v=4",
+   "stars": 27756,
+   "forks": 3132,
+   "open_issues": 47,
+   "language": "Python",
+   "license": "GPL-3.0",
+   "pushed_at": "2026-12-09T19:42:15Z",
+   "created_at": "2025-02-19T18:03:06Z",
+   "description": "Fully Local Manus AI. No APIs, No $200 monthly bills. Enjoy an autonomous agent that thinks, browses the web, and code for the sole cost of electricity.",
+   "topics": [
+    "agentic-ai",
+    "agents",
+    "ai",
+    "autonomous-agents",
+    "deepseek-r1",
+    "llm",
+    "llm-agents",
+    "voice-assistant"
+   ],
+   "category": "Autonomous Agents",
+   "momentum": 75,
+   "rank": 64
   },
   {
    "name": "CompanyOS",
@@ -2202,12 +2275,12 @@
    "url": "https://github.com/kortix-ai/CompanyOS",
    "owner": "kortix-ai",
    "owner_avatar": "https://avatars.githubusercontent.com/u/170767358?v=4",
-   "stars": 20926,
-   "forks": 3491,
-   "open_issues": 41,
+   "stars": 20928,
+   "forks": 3490,
+   "open_issues": 63,
    "language": "TypeScript",
    "license": "NOASSERTION",
-   "pushed_at": "2026-12-16T04:19:54Z",
+   "pushed_at": "2026-12-16T19:55:49Z",
    "created_at": "2024-10-05T17:01:01Z",
    "description": "Kortix CompanyOS – the open-source operating system for the AI-native company. Connect every data source, orchestrate agents, and keep their skills, memory and connectors in one git repo you own. Any model, in our cloud or yours.",
    "topics": [
@@ -2232,7 +2305,7 @@
    ],
    "category": "Memory & State",
    "momentum": 75,
-   "rank": 63
+   "rank": 65
   },
   {
    "name": "owl",
@@ -2242,7 +2315,7 @@
    "owner": "camel-ai",
    "owner_avatar": "https://avatars.githubusercontent.com/u/134388954?v=4",
    "stars": 20201,
-   "forks": 2282,
+   "forks": 2283,
    "open_issues": 124,
    "language": "Python",
    "license": "",
@@ -2258,7 +2331,7 @@
    ],
    "category": "Multi-Agent",
    "momentum": 75,
-   "rank": 64
+   "rank": 66
   },
   {
    "name": "eliza",
@@ -2267,12 +2340,12 @@
    "url": "https://github.com/elizaOS/eliza",
    "owner": "elizaOS",
    "owner_avatar": "https://avatars.githubusercontent.com/u/186240462?v=4",
-   "stars": 19987,
-   "forks": 5924,
-   "open_issues": 2428,
+   "stars": 19991,
+   "forks": 5925,
+   "open_issues": 3429,
    "language": "TypeScript",
    "license": "MIT",
-   "pushed_at": "2026-12-16T04:45:12Z",
+   "pushed_at": "2026-12-16T19:24:43Z",
    "created_at": "2024-07-09T07:55:40Z",
    "description": "Open source agentic operating system",
    "topics": [
@@ -2294,7 +2367,7 @@
    ],
    "category": "Agent Frameworks",
    "momentum": 75,
-   "rank": 65
+   "rank": 67
   },
   {
    "name": "rocketride-server",
@@ -2303,12 +2376,12 @@
    "url": "https://github.com/rocketride-org/rocketride-server",
    "owner": "rocketride-org",
    "owner_avatar": "https://avatars.githubusercontent.com/u/258325502?v=4",
-   "stars": 19863,
-   "forks": 8560,
-   "open_issues": 788,
+   "stars": 19856,
+   "forks": 8557,
+   "open_issues": 798,
    "language": "Python",
    "license": "MIT",
-   "pushed_at": "2026-12-16T03:17:11Z",
+   "pushed_at": "2026-12-16T19:41:16Z",
    "created_at": "2026-02-11T17:02:53Z",
    "description": "RocketRide is an open source AI meta-harness with the only enterprise-grade runtime built on C++. Build, test and publish durable agents that scale in production.",
    "topics": [
@@ -2335,7 +2408,7 @@
    ],
    "category": "Orchestration",
    "momentum": 75,
-   "rank": 66
+   "rank": 68
   },
   {
    "name": "windmill",
@@ -2344,12 +2417,12 @@
    "url": "https://github.com/windmill-labs/windmill",
    "owner": "windmill-labs",
    "owner_avatar": "https://avatars.githubusercontent.com/u/98025271?v=4",
-   "stars": 19121,
-   "forks": 1200,
-   "open_issues": 861,
+   "stars": 19124,
+   "forks": 1201,
+   "open_issues": 862,
    "language": "Rust",
    "license": "NOASSERTION",
-   "pushed_at": "2026-12-15T22:00:40Z",
+   "pushed_at": "2026-12-16T19:48:06Z",
    "created_at": "2022-05-05T02:21:17Z",
    "description": "Code-first platform for workflows, apps and AI agents, on the fastest self-hostable orchestrator (benchmarked against Airflow, Prefect and Temporal). Business teams build with AI, engineers control what ships. Open-source alternative to Lovable, Retool and n8n.",
    "topics": [
@@ -2369,7 +2442,7 @@
    ],
    "category": "Orchestration",
    "momentum": 75,
-   "rank": 67
+   "rank": 69
   },
   {
    "name": "OpenSandbox",
@@ -2378,12 +2451,12 @@
    "url": "https://github.com/opensandbox-group/OpenSandbox",
    "owner": "opensandbox-group",
    "owner_avatar": "https://avatars.githubusercontent.com/u/290567599?v=4",
-   "stars": 18462,
-   "forks": 1840,
-   "open_issues": 362,
+   "stars": 18482,
+   "forks": 1846,
+   "open_issues": 306,
    "language": "Go",
    "license": "Apache-2.0",
-   "pushed_at": "2026-12-16T04:39:07Z",
+   "pushed_at": "2026-12-16T16:50:32Z",
    "created_at": "2025-12-17T08:41:09Z",
    "description": "Secure, Fast, and Extensible Sandbox runtime for AI agents.",
    "topics": [
@@ -2396,7 +2469,7 @@
    ],
    "category": "Agent Frameworks",
    "momentum": 75,
-   "rank": 68
+   "rank": 70
   },
   {
    "name": "DocsGPT",
@@ -2405,12 +2478,12 @@
    "url": "https://github.com/arc53/DocsGPT",
    "owner": "arc53",
    "owner_avatar": "https://avatars.githubusercontent.com/u/103419759?v=4",
-   "stars": 18417,
-   "forks": 2296,
-   "open_issues": 80,
+   "stars": 18419,
+   "forks": 2297,
+   "open_issues": 74,
    "language": "Python",
    "license": "MIT",
-   "pushed_at": "2026-12-15T21:37:03Z",
+   "pushed_at": "2026-12-16T19:52:35Z",
    "created_at": "2023-02-02T11:03:23Z",
    "description": "Private AI platform for agents, assistants and enterprise search. Built-in Agent Builder, Deep research, Document analysis, Multi-model support, and API connectivity for agents.",
    "topics": [
@@ -2437,7 +2510,7 @@
    ],
    "category": "Agent Frameworks",
    "momentum": 75,
-   "rank": 69
+   "rank": 71
   },
   {
    "name": "camel",
@@ -2446,12 +2519,12 @@
    "url": "https://github.com/camel-ai/camel",
    "owner": "camel-ai",
    "owner_avatar": "https://avatars.githubusercontent.com/u/134388954?v=4",
-   "stars": 18125,
+   "stars": 18127,
    "forks": 2180,
    "open_issues": 735,
    "language": "Python",
    "license": "Apache-2.0",
-   "pushed_at": "2026-12-14T14:21:23Z",
+   "pushed_at": "2026-12-16T07:16:29Z",
    "created_at": "2023-03-17T21:41:54Z",
    "description": "🐫 CAMEL: The first and the best multi-agent framework. Finding the Scaling Law of Agents. https://www.camel-ai.org",
    "topics": [
@@ -2467,7 +2540,7 @@
    ],
    "category": "Multi-Agent",
    "momentum": 75,
-   "rank": 70
+   "rank": 72
   },
   {
    "name": "leon",
@@ -2476,12 +2549,12 @@
    "url": "https://github.com/leon-ai/leon",
    "owner": "leon-ai",
    "owner_avatar": "https://avatars.githubusercontent.com/u/35167224?v=4",
-   "stars": 17787,
+   "stars": 17788,
    "forks": 1500,
    "open_issues": 124,
    "language": "TypeScript",
    "license": "MIT",
-   "pushed_at": "2026-12-15T05:14:00Z",
+   "pushed_at": "2026-12-16T05:13:22Z",
    "created_at": "2019-02-10T12:25:12Z",
    "description": "🧠 Leon is your open-source personal assistant.",
    "topics": [
@@ -2508,7 +2581,7 @@
    ],
    "category": "Agent Frameworks",
    "momentum": 75,
-   "rank": 71
+   "rank": 73
   },
   {
    "name": "Paradev",
@@ -2517,12 +2590,12 @@
    "url": "https://github.com/ParadevAI/Paradev",
    "owner": "ParadevAI",
    "owner_avatar": "https://avatars.githubusercontent.com/u/242687620?v=4",
-   "stars": 17459,
-   "forks": 1580,
-   "open_issues": 1397,
+   "stars": 17481,
+   "forks": 1581,
+   "open_issues": 1411,
    "language": "TypeScript",
    "license": "MIT",
-   "pushed_at": "2026-12-16T04:46:34Z",
+   "pushed_at": "2026-12-16T19:51:14Z",
    "created_at": "2025-10-21T09:16:51Z",
    "description": "Paradev is an open-source Codex App and Conductor alternative. Orchestrate an army coding agents in parallel with your own subscriptions.",
    "topics": [
@@ -2549,7 +2622,7 @@
    ],
    "category": "Orchestration",
    "momentum": 75,
-   "rank": 72
+   "rank": 74
   },
   {
    "name": "ai-memory",
@@ -2558,18 +2631,52 @@
    "url": "https://github.com/akitaonrails/ai-memory",
    "owner": "akitaonrails",
    "owner_avatar": "https://avatars.githubusercontent.com/u/2840?v=4",
-   "stars": 17038,
-   "forks": 1342,
-   "open_issues": 38,
+   "stars": 17050,
+   "forks": 1343,
+   "open_issues": 60,
    "language": "Rust",
    "license": "MIT",
-   "pushed_at": "2026-12-15T23:35:37Z",
+   "pushed_at": "2026-12-16T15:13:47Z",
    "created_at": "2026-05-21T23:23:51Z",
    "description": "Solution for long term memory for agent coding CLIs and to facilitate handoff between different agent vendors",
    "topics": [],
    "category": "Memory & State",
    "momentum": 75,
-   "rank": 73
+   "rank": 75
+  },
+  {
+   "name": "trigger.dev",
+   "full_name": "triggerdotdev/trigger.dev",
+   "slug": "triggerdotdev-trigger-dev",
+   "url": "https://github.com/triggerdotdev/trigger.dev",
+   "owner": "triggerdotdev",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/95297378?v=4",
+   "stars": 16963,
+   "forks": 1574,
+   "open_issues": 281,
+   "language": "TypeScript",
+   "license": "Apache-2.0",
+   "pushed_at": "2026-12-16T17:42:13Z",
+   "created_at": "2022-11-30T14:59:07Z",
+   "description": "Trigger.dev – build and deploy durable AI agents and workflows",
+   "topics": [
+    "ai",
+    "ai-agent-framework",
+    "ai-agents",
+    "automation",
+    "background-jobs",
+    "mcp",
+    "mcp-server",
+    "nextjs",
+    "orchestration",
+    "scheduler",
+    "serverless",
+    "workflow-automation",
+    "workflows"
+   ],
+   "category": "Orchestration",
+   "momentum": 75,
+   "rank": 76
   },
   {
    "name": "autogen",
@@ -2578,9 +2685,9 @@
    "url": "https://github.com/microsoft/autogen",
    "owner": "microsoft",
    "owner_avatar": "https://avatars.githubusercontent.com/u/6154722?v=4",
-   "stars": 61998,
-   "forks": 9473,
-   "open_issues": 1171,
+   "stars": 62003,
+   "forks": 9474,
+   "open_issues": 1168,
    "language": "Python",
    "license": "CC-BY-4.0",
    "pushed_at": "2026-11-12T10:19:36Z",
@@ -2600,73 +2707,7 @@
    ],
    "category": "Multi-Agent",
    "momentum": 74,
-   "rank": 74
-  },
-  {
-   "name": "gpt-researcher",
-   "full_name": "assafelovic/gpt-researcher",
-   "slug": "assafelovic-gpt-researcher",
-   "url": "https://github.com/assafelovic/gpt-researcher",
-   "owner": "assafelovic",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/13554167?v=4",
-   "stars": 31195,
-   "forks": 4329,
-   "open_issues": 102,
-   "language": "Python",
-   "license": "Apache-2.0",
-   "pushed_at": "2026-11-28T18:34:39Z",
-   "created_at": "2023-05-12T10:33:54Z",
-   "description": "An autonomous agent that conducts deep research on any data using any LLM providers",
-   "topics": [
-    "agent",
-    "ai",
-    "automation",
-    "deepresearch",
-    "llms",
-    "mcp",
-    "mcp-server",
-    "python",
-    "research",
-    "search",
-    "webscraping"
-   ],
-   "category": "Autonomous Agents",
-   "momentum": 74,
-   "rank": 75
-  },
-  {
-   "name": "trigger.dev",
-   "full_name": "triggerdotdev/trigger.dev",
-   "slug": "triggerdotdev-trigger-dev",
-   "url": "https://github.com/triggerdotdev/trigger.dev",
-   "owner": "triggerdotdev",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/95297378?v=4",
-   "stars": 16958,
-   "forks": 1573,
-   "open_issues": 279,
-   "language": "TypeScript",
-   "license": "Apache-2.0",
-   "pushed_at": "2026-12-16T00:44:49Z",
-   "created_at": "2022-11-30T14:59:07Z",
-   "description": "Trigger.dev – build and deploy durable AI agents and workflows",
-   "topics": [
-    "ai",
-    "ai-agent-framework",
-    "ai-agents",
-    "automation",
-    "background-jobs",
-    "mcp",
-    "mcp-server",
-    "nextjs",
-    "orchestration",
-    "scheduler",
-    "serverless",
-    "workflow-automation",
-    "workflows"
-   ],
-   "category": "Orchestration",
-   "momentum": 74,
-   "rank": 76
+   "rank": 77
   },
   {
    "name": "DeepCode",
@@ -2675,12 +2716,12 @@
    "url": "https://github.com/HKUDS/DeepCode",
    "owner": "HKUDS",
    "owner_avatar": "https://avatars.githubusercontent.com/u/118165258?v=4",
-   "stars": 16928,
-   "forks": 2210,
-   "open_issues": 93,
+   "stars": 16932,
+   "forks": 2212,
+   "open_issues": 97,
    "language": "Python",
    "license": "MIT",
-   "pushed_at": "2026-12-15T09:00:44Z",
+   "pushed_at": "2026-12-16T18:07:08Z",
    "created_at": "2025-05-14T05:23:02Z",
    "description": "\"DeepCode: Open Agentic Coding (Agent Harness & Loop Engineering & Multi-Agent Orchestration)\"",
    "topics": [
@@ -2690,7 +2731,7 @@
    ],
    "category": "Multi-Agent",
    "momentum": 74,
-   "rank": 77
+   "rank": 78
   },
   {
    "name": "web-ui",
@@ -2699,8 +2740,8 @@
    "url": "https://github.com/browser-use/web-ui",
    "owner": "browser-use",
    "owner_avatar": "https://avatars.githubusercontent.com/u/192012301?v=4",
-   "stars": 16693,
-   "forks": 2762,
+   "stars": 16695,
+   "forks": 2763,
    "open_issues": 330,
    "language": "Python",
    "license": "MIT",
@@ -2715,7 +2756,7 @@
    ],
    "category": "Agent Frameworks",
    "momentum": 74,
-   "rank": 78
+   "rank": 79
   },
   {
    "name": "eigent",
@@ -2724,12 +2765,12 @@
    "url": "https://github.com/eigent-ai/eigent",
    "owner": "eigent-ai",
    "owner_avatar": "https://avatars.githubusercontent.com/u/163795819?v=4",
-   "stars": 16022,
-   "forks": 1901,
+   "stars": 16023,
+   "forks": 1900,
    "open_issues": 268,
    "language": "TypeScript",
    "license": "Apache-2.0",
-   "pushed_at": "2026-12-15T17:30:45Z",
+   "pushed_at": "2026-12-16T11:00:06Z",
    "created_at": "2025-07-29T15:56:02Z",
    "description": "Eigent Desktop: The Open-Source and Free Alternative to Claude Cowork",
    "topics": [
@@ -2745,7 +2786,7 @@
    ],
    "category": "Agent Frameworks",
    "momentum": 74,
-   "rank": 79
+   "rank": 80
   },
   {
    "name": "agents",
@@ -2754,12 +2795,12 @@
    "url": "https://github.com/livekit/agents",
    "owner": "livekit",
    "owner_avatar": "https://avatars.githubusercontent.com/u/69438833?v=4",
-   "stars": 15606,
-   "forks": 4308,
-   "open_issues": 1219,
+   "stars": 15610,
+   "forks": 4312,
+   "open_issues": 1223,
    "language": "Python",
    "license": "Apache-2.0",
-   "pushed_at": "2026-12-16T04:34:07Z",
+   "pushed_at": "2026-12-16T19:04:30Z",
    "created_at": "2023-10-19T23:00:55Z",
    "description": "A framework for building realtime voice AI agents 🤖🎙️📹",
    "topics": [
@@ -2772,7 +2813,7 @@
    ],
    "category": "Agent Frameworks",
    "momentum": 74,
-   "rank": 80
+   "rank": 81
   },
   {
    "name": "BrowserOS",
@@ -2781,12 +2822,12 @@
    "url": "https://github.com/browseros-ai/BrowserOS",
    "owner": "browseros-ai",
    "owner_avatar": "https://avatars.githubusercontent.com/u/218857586?v=4",
-   "stars": 14714,
-   "forks": 1610,
-   "open_issues": 168,
+   "stars": 14719,
+   "forks": 1614,
+   "open_issues": 174,
    "language": "Rust",
    "license": "AGPL-3.0",
-   "pushed_at": "2026-12-16T00:14:06Z",
+   "pushed_at": "2026-12-16T10:08:06Z",
    "created_at": "2025-05-18T16:23:54Z",
    "description": "🌐 The browser built for your agents!",
    "topics": [
@@ -2808,33 +2849,6 @@
    ],
    "category": "Agent Frameworks",
    "momentum": 74,
-   "rank": 81
-  },
-  {
-   "name": "hermes-desktop",
-   "full_name": "fathah/hermes-desktop",
-   "slug": "fathah-hermes-desktop",
-   "url": "https://github.com/fathah/hermes-desktop",
-   "owner": "fathah",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/48355244?v=4",
-   "stars": 14690,
-   "forks": 1648,
-   "open_issues": 307,
-   "language": "TypeScript",
-   "license": "MIT",
-   "pushed_at": "2026-12-14T10:18:11Z",
-   "created_at": "2026-04-02T15:26:49Z",
-   "description": "Desktop Companion for Hermes Agent",
-   "topics": [
-    "ai",
-    "ai-agent",
-    "autonomous-agents",
-    "chatbot",
-    "hermes",
-    "llm"
-   ],
-   "category": "Agent Frameworks",
-   "momentum": 74,
    "rank": 82
   },
   {
@@ -2844,12 +2858,12 @@
    "url": "https://github.com/NevaMind-AI/memU",
    "owner": "NevaMind-AI",
    "owner_avatar": "https://avatars.githubusercontent.com/u/217726889?v=4",
-   "stars": 14676,
+   "stars": 14677,
    "forks": 1113,
-   "open_issues": 159,
+   "open_issues": 156,
    "language": "Python",
    "license": "NOASSERTION",
-   "pushed_at": "2026-12-15T08:24:55Z",
+   "pushed_at": "2026-12-16T07:50:28Z",
    "created_at": "2025-07-29T01:54:40Z",
    "description": "Personal memory across agents",
    "topics": [
@@ -2875,12 +2889,12 @@
    "url": "https://github.com/lsdefine/GenericAgent",
    "owner": "lsdefine",
    "owner_avatar": "https://avatars.githubusercontent.com/u/3377819?v=4",
-   "stars": 14573,
-   "forks": 1692,
-   "open_issues": 222,
+   "stars": 14574,
+   "forks": 1689,
+   "open_issues": 220,
    "language": "Python",
    "license": "MIT",
-   "pushed_at": "2026-12-15T14:27:26Z",
+   "pushed_at": "2026-12-16T17:10:14Z",
    "created_at": "2026-01-16T15:45:24Z",
    "description": "Self-evolving agent: grows skill tree from 3.3K-line seed, achieving full system control with 6x less token consumption",
    "topics": [
@@ -2905,18 +2919,56 @@
    "rank": 84
   },
   {
+   "name": "EverOS",
+   "full_name": "EverMind-AI/EverOS",
+   "slug": "evermind-ai-everos",
+   "url": "https://github.com/EverMind-AI/EverOS",
+   "owner": "EverMind-AI",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/229275294?v=4",
+   "stars": 14108,
+   "forks": 998,
+   "open_issues": 58,
+   "language": "Python",
+   "license": "Apache-2.0",
+   "pushed_at": "2026-12-16T10:25:53Z",
+   "created_at": "2025-10-28T15:09:32Z",
+   "description": "One portable memory layer for every AI agent: local-first, Markdown-native, user-owned, and self-evolving across apps, tools, and workflows.",
+   "topics": [
+    "agent-memory",
+    "agentic-ai",
+    "ai",
+    "chats",
+    "clawdbot",
+    "clawdbot-skill",
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "llm",
+    "long-term-memory",
+    "mcp",
+    "memory",
+    "memory-management",
+    "python3",
+    "rag",
+    "skills"
+   ],
+   "category": "Memory & State",
+   "momentum": 74,
+   "rank": 85
+  },
+  {
    "name": "Octop",
    "full_name": "TencentCloud/Octop",
    "slug": "tencentcloud-octop",
    "url": "https://github.com/TencentCloud/Octop",
    "owner": "TencentCloud",
    "owner_avatar": "https://avatars.githubusercontent.com/u/20101770?v=4",
-   "stars": 13552,
-   "forks": 1915,
-   "open_issues": 719,
+   "stars": 13576,
+   "forks": 1918,
+   "open_issues": 717,
    "language": "Python",
    "license": "MIT",
-   "pushed_at": "2026-12-16T04:41:25Z",
+   "pushed_at": "2026-12-16T14:04:16Z",
    "created_at": "2026-07-08T12:54:20Z",
    "description": "A smarter, self-hosted AI assistant — multi-user, multi-agent.",
    "topics": [
@@ -2930,7 +2982,7 @@
    ],
    "category": "Multi-Agent",
    "momentum": 74,
-   "rank": 85
+   "rank": 86
   },
   {
    "name": "langchain4j",
@@ -2939,12 +2991,12 @@
    "url": "https://github.com/langchain4j/langchain4j",
    "owner": "langchain4j",
    "owner_avatar": "https://avatars.githubusercontent.com/u/132277850?v=4",
-   "stars": 13517,
-   "forks": 2758,
-   "open_issues": 1301,
+   "stars": 13520,
+   "forks": 2761,
+   "open_issues": 1308,
    "language": "Java",
    "license": "Apache-2.0",
-   "pushed_at": "2026-12-16T03:28:26Z",
+   "pushed_at": "2026-12-16T17:49:43Z",
    "created_at": "2023-06-20T15:30:29Z",
    "description": "LangChain4j is an idiomatic, open-source Java library for building LLM-powered applications on the JVM. It offers a unified API over popular LLM providers and vector stores, and makes implementing tool calling (including MCP support), agents and RAG easy. It integrates seamlessly with enterprise Java frameworks like Quarkus and Spring Boot.",
    "topics": [
@@ -2971,45 +3023,34 @@
    ],
    "category": "Agent Frameworks",
    "momentum": 74,
-   "rank": 86
+   "rank": 87
   },
   {
-   "name": "EverOS",
-   "full_name": "EverMind-AI/EverOS",
-   "slug": "evermind-ai-everos",
-   "url": "https://github.com/EverMind-AI/EverOS",
-   "owner": "EverMind-AI",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/229275294?v=4",
-   "stars": 14099,
-   "forks": 998,
-   "open_issues": 75,
-   "language": "Python",
-   "license": "Apache-2.0",
-   "pushed_at": "2026-12-12T13:12:01Z",
-   "created_at": "2025-10-28T15:09:32Z",
-   "description": "One portable memory layer for every AI agent: local-first, Markdown-native, user-owned, and self-evolving across apps, tools, and workflows.",
+   "name": "hermes-desktop",
+   "full_name": "fathah/hermes-desktop",
+   "slug": "fathah-hermes-desktop",
+   "url": "https://github.com/fathah/hermes-desktop",
+   "owner": "fathah",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/48355244?v=4",
+   "stars": 14691,
+   "forks": 1649,
+   "open_issues": 307,
+   "language": "TypeScript",
+   "license": "MIT",
+   "pushed_at": "2026-12-14T10:18:11Z",
+   "created_at": "2026-04-02T15:26:49Z",
+   "description": "Desktop Companion for Hermes Agent",
    "topics": [
-    "agent-memory",
-    "agentic-ai",
     "ai",
-    "chats",
-    "clawdbot",
-    "clawdbot-skill",
-    "deepseek-harness",
-    "dsh",
-    "dsh-plugin",
-    "llm",
-    "long-term-memory",
-    "mcp",
-    "memory",
-    "memory-management",
-    "python3",
-    "rag",
-    "skills"
+    "ai-agent",
+    "autonomous-agents",
+    "chatbot",
+    "hermes",
+    "llm"
    ],
-   "category": "Memory & State",
+   "category": "Agent Frameworks",
    "momentum": 73,
-   "rank": 87
+   "rank": 88
   },
   {
    "name": "MemOS",
@@ -3018,12 +3059,12 @@
    "url": "https://github.com/MemTensor/MemOS",
    "owner": "MemTensor",
    "owner_avatar": "https://avatars.githubusercontent.com/u/210160027?v=4",
-   "stars": 12651,
-   "forks": 1145,
-   "open_issues": 111,
+   "stars": 12658,
+   "forks": 1147,
+   "open_issues": 112,
    "language": "TypeScript",
    "license": "Apache-2.0",
-   "pushed_at": "2026-12-16T04:04:12Z",
+   "pushed_at": "2026-12-16T12:31:11Z",
    "created_at": "2025-07-06T09:51:27Z",
    "description": "Self-evolving memory OS for LLM & AI Agents: ultra-persistent memory, hybrid-retrieval, and cross-task skill reuse, with 35.24% token savings and DeepSeek Harness support.",
    "topics": [
@@ -3049,7 +3090,7 @@
    ],
    "category": "Memory & State",
    "momentum": 73,
-   "rank": 88
+   "rank": 89
   },
   {
    "name": "ekko-studio",
@@ -3058,12 +3099,12 @@
    "url": "https://github.com/EKKOLearnAI/ekko-studio",
    "owner": "EKKOLearnAI",
    "owner_avatar": "https://avatars.githubusercontent.com/u/152005280?v=4",
-   "stars": 12011,
-   "forks": 1483,
+   "stars": 12019,
+   "forks": 1484,
    "open_issues": 614,
    "language": "TypeScript",
    "license": "NOASSERTION",
-   "pushed_at": "2026-12-16T04:14:09Z",
+   "pushed_at": "2026-12-16T05:22:11Z",
    "created_at": "2026-04-11T07:38:18Z",
    "description": "Ekko Studio is a local-first AI workspace for multi-agent chat, coding, and visual workflows, available on desktop and the web.",
    "topics": [
@@ -3089,7 +3130,7 @@
    ],
    "category": "Multi-Agent",
    "momentum": 73,
-   "rank": 89
+   "rank": 90
   },
   {
    "name": "rakazo",
@@ -3098,12 +3139,12 @@
    "url": "https://github.com/elie222/rakazo",
    "owner": "elie222",
    "owner_avatar": "https://avatars.githubusercontent.com/u/3090527?v=4",
-   "stars": 11934,
-   "forks": 2149,
-   "open_issues": 670,
+   "stars": 11974,
+   "forks": 2156,
+   "open_issues": 675,
    "language": "TypeScript",
    "license": "Apache-2.0",
-   "pushed_at": "2026-12-16T02:44:26Z",
+   "pushed_at": "2026-12-16T19:54:47Z",
    "created_at": "2026-08-13T06:28:56Z",
    "description": "Open-source Grok Bot alternative. Choose your own model and sandbox.",
    "topics": [
@@ -3130,7 +3171,7 @@
    ],
    "category": "Agent Frameworks",
    "momentum": 73,
-   "rank": 90
+   "rank": 91
   },
   {
    "name": "loop-engineering",
@@ -3139,12 +3180,12 @@
    "url": "https://github.com/cobusgreyling/loop-engineering",
    "owner": "cobusgreyling",
    "owner_avatar": "https://avatars.githubusercontent.com/u/7868717?v=4",
-   "stars": 11926,
+   "stars": 11928,
    "forks": 1590,
-   "open_issues": 58,
+   "open_issues": 59,
    "language": "TypeScript",
    "license": "MIT",
-   "pushed_at": "2026-12-16T02:21:37Z",
+   "pushed_at": "2026-12-16T08:01:58Z",
    "created_at": "2026-06-09T06:28:20Z",
    "description": "Practical patterns, starters & CLI tools for loop engineering with AI coding agents. Design systems that prompt and orchestrate agents (inspired by Addy Osmani and Boris Cherny). Includes loop-audit, loop-init, loop-cost.",
    "topics": [
@@ -3168,7 +3209,7 @@
    ],
    "category": "Orchestration",
    "momentum": 73,
-   "rank": 91
+   "rank": 92
   },
   {
    "name": "spring-ai-alibaba",
@@ -3177,12 +3218,12 @@
    "url": "https://github.com/alibaba/spring-ai-alibaba",
    "owner": "alibaba",
    "owner_avatar": "https://avatars.githubusercontent.com/u/1961952?v=4",
-   "stars": 11259,
-   "forks": 2503,
-   "open_issues": 181,
+   "stars": 11261,
+   "forks": 2502,
+   "open_issues": 184,
    "language": "Java",
    "license": "Apache-2.0",
-   "pushed_at": "2026-12-16T03:20:24Z",
+   "pushed_at": "2026-12-16T11:19:21Z",
    "created_at": "2024-09-09T01:35:50Z",
    "description": "Agentic AI Framework for Java Developers",
    "topics": [
@@ -3198,7 +3239,7 @@
    ],
    "category": "Agent Frameworks",
    "momentum": 73,
-   "rank": 92
+   "rank": 93
   },
   {
    "name": "BrowserSkill",
@@ -3207,12 +3248,12 @@
    "url": "https://github.com/Tencent/BrowserSkill",
    "owner": "Tencent",
    "owner_avatar": "https://avatars.githubusercontent.com/u/18461506?v=4",
-   "stars": 11101,
-   "forks": 828,
-   "open_issues": 130,
+   "stars": 11120,
+   "forks": 829,
+   "open_issues": 129,
    "language": "TypeScript",
    "license": "MIT",
-   "pushed_at": "2026-12-15T08:48:53Z",
+   "pushed_at": "2026-12-16T12:10:12Z",
    "created_at": "2026-06-22T07:24:40Z",
    "description": "Let AI agents use your real, logged-in browser without interrupting your work. CLI + extension for browser automation across any shell-capable AI agent.",
    "topics": [
@@ -3222,7 +3263,7 @@
    ],
    "category": "Agent Frameworks",
    "momentum": 73,
-   "rank": 93
+   "rank": 94
   },
   {
    "name": "mcp-use",
@@ -3231,12 +3272,12 @@
    "url": "https://github.com/mcp-use/mcp-use",
    "owner": "mcp-use",
    "owner_avatar": "https://avatars.githubusercontent.com/u/207005519?v=4",
-   "stars": 11077,
-   "forks": 1588,
+   "stars": 11079,
+   "forks": 1585,
    "open_issues": 151,
    "language": "TypeScript",
    "license": "MIT",
-   "pushed_at": "2026-12-15T18:26:35Z",
+   "pushed_at": "2026-12-16T18:36:14Z",
    "created_at": "2025-03-28T10:06:31Z",
    "description": "The fullstack MCP framework to develop MCP Apps for ChatGPT / Claude & MCP Servers for AI Agents.",
    "topics": [
@@ -3263,46 +3304,37 @@
    ],
    "category": "Agent Frameworks",
    "momentum": 73,
-   "rank": 94
+   "rank": 95
   },
   {
-   "name": "nanoMuse",
-   "full_name": "nano-muse/nanoMuse",
-   "slug": "nano-muse-nanomuse",
-   "url": "https://github.com/nano-muse/nanoMuse",
-   "owner": "nano-muse",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/332792686?v=4",
-   "stars": 4565,
-   "forks": 577,
-   "open_issues": 213,
-   "language": "Kotlin",
-   "license": "GPL-3.0",
-   "pushed_at": "2026-12-15T08:34:04Z",
-   "created_at": "2026-09-23T06:13:06Z",
-   "description": "nanoMuse: an open-source personal agent for every device you own. One agent with a name and a look of its own that does things, keeps working while the app is closed, remembers you, and asks before anything you cannot undo. On Android, iPhone and iPad, Windows / macOS / Linux and in the browser; your phone's screen and your computer as its hands.",
+   "name": "ART",
+   "full_name": "OpenPipe/ART",
+   "slug": "openpipe-art",
+   "url": "https://github.com/OpenPipe/ART",
+   "owner": "OpenPipe",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/139012218?v=4",
+   "stars": 10945,
+   "forks": 1022,
+   "open_issues": 183,
+   "language": "Python",
+   "license": "Apache-2.0",
+   "pushed_at": "2026-12-16T06:17:17Z",
+   "created_at": "2025-03-10T18:25:47Z",
+   "description": "Agent Reinforcement Trainer: train multi-step agents for real-world tasks using GRPO. Give your agents on-the-job training. Reinforcement learning for Qwen3.6, GPT-OSS, Llama, and more!",
    "topics": [
-    "agent-skills",
-    "ai-agent",
-    "android",
-    "computer-use",
-    "cross-device",
-    "desktop-app",
-    "gui-agent",
-    "ios",
-    "linux",
-    "llm",
-    "mcp",
-    "meta-muse",
-    "mobile-agent",
-    "muse",
-    "nanomuse",
-    "openminis",
-    "openmuse",
-    "personal-agent"
+    "agent",
+    "agentic-ai",
+    "grpo",
+    "llms",
+    "lora",
+    "qwen",
+    "qwen3",
+    "reinforcement-learning",
+    "rl"
    ],
    "category": "Agent Frameworks",
    "momentum": 73,
-   "rank": 95
+   "rank": 96
   },
   {
    "name": "nanobrowser",
@@ -3311,9 +3343,9 @@
    "url": "https://github.com/nanobrowser/nanobrowser",
    "owner": "nanobrowser",
    "owner_avatar": "https://avatars.githubusercontent.com/u/180927616?v=4",
-   "stars": 14577,
-   "forks": 1584,
-   "open_issues": 78,
+   "stars": 14584,
+   "forks": 1585,
+   "open_issues": 79,
    "language": "TypeScript",
    "license": "Apache-2.0",
    "pushed_at": "2026-12-04T13:37:49Z",
@@ -3343,7 +3375,7 @@
    ],
    "category": "Tools & Browser",
    "momentum": 72,
-   "rank": 96
+   "rank": 97
   },
   {
    "name": "nasiko",
@@ -3352,7 +3384,7 @@
    "url": "https://github.com/Nasiko-Labs/nasiko",
    "owner": "Nasiko-Labs",
    "owner_avatar": "https://avatars.githubusercontent.com/u/259143031?v=4",
-   "stars": 11868,
+   "stars": 11863,
    "forks": 3213,
    "open_issues": 117,
    "language": "Rust",
@@ -3375,7 +3407,7 @@
    ],
    "category": "Agent Frameworks",
    "momentum": 72,
-   "rank": 97
+   "rank": 98
   },
   {
    "name": "hive",
@@ -3384,9 +3416,9 @@
    "url": "https://github.com/aden-hive/hive",
    "owner": "aden-hive",
    "owner_avatar": "https://avatars.githubusercontent.com/u/262650699?v=4",
-   "stars": 11218,
-   "forks": 5628,
-   "open_issues": 1138,
+   "stars": 11219,
+   "forks": 5624,
+   "open_issues": 1139,
    "language": "Python",
    "license": "Apache-2.0",
    "pushed_at": "2026-12-11T20:06:10Z",
@@ -3410,36 +3442,6 @@
    ],
    "category": "Multi-Agent",
    "momentum": 72,
-   "rank": 98
-  },
-  {
-   "name": "ART",
-   "full_name": "OpenPipe/ART",
-   "slug": "openpipe-art",
-   "url": "https://github.com/OpenPipe/ART",
-   "owner": "OpenPipe",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/139012218?v=4",
-   "stars": 10944,
-   "forks": 1021,
-   "open_issues": 185,
-   "language": "Python",
-   "license": "Apache-2.0",
-   "pushed_at": "2026-12-15T10:20:48Z",
-   "created_at": "2025-03-10T18:25:47Z",
-   "description": "Agent Reinforcement Trainer: train multi-step agents for real-world tasks using GRPO. Give your agents on-the-job training. Reinforcement learning for Qwen3.6, GPT-OSS, Llama, and more!",
-   "topics": [
-    "agent",
-    "agentic-ai",
-    "grpo",
-    "llms",
-    "lora",
-    "qwen",
-    "qwen3",
-    "reinforcement-learning",
-    "rl"
-   ],
-   "category": "Agent Frameworks",
-   "momentum": 72,
    "rank": 99
   },
   {
@@ -3449,9 +3451,9 @@
    "url": "https://github.com/alvinunreal/oh-my-opencode-slim",
    "owner": "alvinunreal",
    "owner_avatar": "https://avatars.githubusercontent.com/u/204474669?v=4",
-   "stars": 10556,
-   "forks": 635,
-   "open_issues": 35,
+   "stars": 10568,
+   "forks": 636,
+   "open_issues": 38,
    "language": "TypeScript",
    "license": "MIT",
    "pushed_at": "2026-12-15T08:35:15Z",
@@ -3471,12 +3473,12 @@
    "url": "https://github.com/MervinPraison/PraisonAI",
    "owner": "MervinPraison",
    "owner_avatar": "https://avatars.githubusercontent.com/u/454862?v=4",
-   "stars": 10502,
-   "forks": 1891,
-   "open_issues": 206,
+   "stars": 10518,
+   "forks": 1897,
+   "open_issues": 216,
    "language": "Python",
    "license": "MIT",
-   "pushed_at": "2026-12-15T20:13:38Z",
+   "pushed_at": "2026-12-16T19:53:11Z",
    "created_at": "2024-03-19T16:45:25Z",
    "description": "Open-source Python framework for AI agent teams. Run them in Telegram, Discord, Slack or WhatsApp, on a schedule with spend caps, or fully offline on your own computer.",
    "topics": [
@@ -3511,12 +3513,12 @@
    "url": "https://github.com/droidrun/mobilerun",
    "owner": "droidrun",
    "owner_avatar": "https://avatars.githubusercontent.com/u/207381488?v=4",
-   "stars": 10313,
-   "forks": 1130,
-   "open_issues": 38,
+   "stars": 10344,
+   "forks": 1135,
+   "open_issues": 41,
    "language": "Python",
    "license": "MIT",
-   "pushed_at": "2026-12-15T17:57:27Z",
+   "pushed_at": "2026-12-16T16:16:13Z",
    "created_at": "2025-04-12T22:03:47Z",
    "description": "Open-source mobile automation framework for Android and iOS. Use Python, the CLI, or MCP to control local devices and emulators or automate workflows across cloud phone fleets. Run mobile tests and phone benchmarks, and let AI agents control phones. 🤖",
    "topics": [
@@ -3546,18 +3548,58 @@
    "rank": 102
   },
   {
+   "name": "pyod",
+   "full_name": "yzhao062/pyod",
+   "slug": "yzhao062-pyod",
+   "url": "https://github.com/yzhao062/pyod",
+   "owner": "yzhao062",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/15079146?v=4",
+   "stars": 10127,
+   "forks": 1529,
+   "open_issues": 219,
+   "language": "Python",
+   "license": "BSD-2-Clause",
+   "pushed_at": "2026-12-16T07:34:11Z",
+   "created_at": "2017-10-03T20:29:04Z",
+   "description": "A Python library for anomaly detection across tabular, time series, graph, text, image, and audio data. 60+ detectors, benchmark-backed ADEngine orchestration, and an agentic workflow for AI agents.",
+   "topics": [
+    "agentic-ai",
+    "anomaly-detection",
+    "data-mining",
+    "data-science",
+    "deep-learning",
+    "foundation-models",
+    "fraud-detection",
+    "graph-anomaly-detection",
+    "image-anomaly-detection",
+    "machine-learning",
+    "multimodal",
+    "nlp-anomaly-detection",
+    "novelty-detection",
+    "out-of-distribution-detection",
+    "outlier-detection",
+    "outlier-ensembles",
+    "time-series",
+    "time-series-anomaly-detection",
+    "unsupervised-learning"
+   ],
+   "category": "Orchestration",
+   "momentum": 72,
+   "rank": 103
+  },
+  {
    "name": "harness-sdk",
    "full_name": "strands-agents/harness-sdk",
    "slug": "strands-agents-harness-sdk",
    "url": "https://github.com/strands-agents/harness-sdk",
    "owner": "strands-agents",
    "owner_avatar": "https://avatars.githubusercontent.com/u/209155962?v=4",
-   "stars": 9492,
-   "forks": 1658,
-   "open_issues": 1151,
+   "stars": 9500,
+   "forks": 1665,
+   "open_issues": 1170,
    "language": "TypeScript",
    "license": "Apache-2.0",
-   "pushed_at": "2026-12-16T03:58:48Z",
+   "pushed_at": "2026-12-16T19:48:40Z",
    "created_at": "2025-05-14T19:59:51Z",
    "description": "Build an agent harness and control it end-to-end. Open-source SDK for production AI agents in Python & TypeScript - any model, any cloud.",
    "topics": [
@@ -3584,46 +3626,6 @@
    ],
    "category": "Agent SDKs",
    "momentum": 72,
-   "rank": 103
-  },
-  {
-   "name": "flutter_server_box",
-   "full_name": "lollipopkit/flutter_server_box",
-   "slug": "lollipopkit-flutter-server-box",
-   "url": "https://github.com/lollipopkit/flutter_server_box",
-   "owner": "lollipopkit",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/10864310?v=4",
-   "stars": 9207,
-   "forks": 609,
-   "open_issues": 9,
-   "language": "Dart",
-   "license": "AGPL-3.0",
-   "pushed_at": "2026-12-15T14:58:46Z",
-   "created_at": "2021-09-13T06:23:19Z",
-   "description": "ServerBox — Cross-platform server management app & self-hosted Monitor (browser desktop, metrics, SSH/Mosh, Docker, PVE/BMC & AI Agent) in Flutter & Rust.",
-   "topics": [
-    "ai-agents",
-    "android",
-    "dart",
-    "docker",
-    "flutter",
-    "homelab",
-    "ios",
-    "linux",
-    "mosh",
-    "podman",
-    "pve",
-    "rust",
-    "self-hosted",
-    "server",
-    "sftp",
-    "ssh",
-    "status",
-    "virtualization",
-    "vps"
-   ],
-   "category": "Agent Frameworks",
-   "momentum": 72,
    "rank": 104
   },
   {
@@ -3633,12 +3635,12 @@
    "url": "https://github.com/iflytek/astron-agent",
    "owner": "iflytek",
    "owner_avatar": "https://avatars.githubusercontent.com/u/26786495?v=4",
-   "stars": 8954,
+   "stars": 8957,
    "forks": 920,
-   "open_issues": 84,
+   "open_issues": 85,
    "language": "Python",
    "license": "Apache-2.0",
-   "pushed_at": "2026-12-15T09:10:49Z",
+   "pushed_at": "2026-12-16T09:40:18Z",
    "created_at": "2025-09-19T08:46:01Z",
    "description": "Enterprise-grade, commercial-friendly agentic workflow platform for building next-generation SuperAgents.",
    "topics": [
@@ -3667,13 +3669,109 @@
    "rank": 105
   },
   {
+   "name": "autoharness",
+   "full_name": "tigerless-labs/autoharness",
+   "slug": "tigerless-labs-autoharness",
+   "url": "https://github.com/tigerless-labs/autoharness",
+   "owner": "tigerless-labs",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/285825190?v=4",
+   "stars": 8794,
+   "forks": 626,
+   "open_issues": 13,
+   "language": "Python",
+   "license": "MIT",
+   "pushed_at": "2026-12-16T13:56:38Z",
+   "created_at": "2026-06-09T21:05:42Z",
+   "description": "Building the self-learning layer next-gen agents will ship with, learning skills from real work.",
+   "topics": [
+    "agent-skills",
+    "claude-code",
+    "claude-code-plugin",
+    "llm-agents",
+    "python"
+   ],
+   "category": "Agent Frameworks",
+   "momentum": 72,
+   "rank": 106
+  },
+  {
+   "name": "honcho",
+   "full_name": "plastic-labs/honcho",
+   "slug": "plastic-labs-honcho",
+   "url": "https://github.com/plastic-labs/honcho",
+   "owner": "plastic-labs",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/123981229?v=4",
+   "stars": 8517,
+   "forks": 1029,
+   "open_issues": 196,
+   "language": "Python",
+   "license": "AGPL-3.0",
+   "pushed_at": "2026-12-16T19:54:48Z",
+   "created_at": "2023-09-10T21:29:54Z",
+   "description": "Memory library for building stateful agents",
+   "topics": [
+    "agent-memory",
+    "agentic-rag",
+    "ai",
+    "ai-agents",
+    "ai-memory",
+    "context-engineering",
+    "continual-learning",
+    "dsh-plugin",
+    "llm",
+    "memory"
+   ],
+   "category": "Memory & State",
+   "momentum": 72,
+   "rank": 107
+  },
+  {
+   "name": "nanoMuse",
+   "full_name": "nano-muse/nanoMuse",
+   "slug": "nano-muse-nanomuse",
+   "url": "https://github.com/nano-muse/nanoMuse",
+   "owner": "nano-muse",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/332792686?v=4",
+   "stars": 4593,
+   "forks": 582,
+   "open_issues": 218,
+   "language": "Kotlin",
+   "license": "GPL-3.0",
+   "pushed_at": "2026-12-15T08:34:04Z",
+   "created_at": "2026-09-23T06:13:06Z",
+   "description": "nanoMuse: an open-source personal agent for every device you own. One agent with a name and a look of its own that does things, keeps working while the app is closed, remembers you, and asks before anything you cannot undo. On Android, iPhone and iPad, Windows / macOS / Linux and in the browser; your phone's screen and your computer as its hands.",
+   "topics": [
+    "agent-skills",
+    "ai-agent",
+    "android",
+    "computer-use",
+    "cross-device",
+    "desktop-app",
+    "gui-agent",
+    "ios",
+    "linux",
+    "llm",
+    "mcp",
+    "meta-muse",
+    "mobile-agent",
+    "muse",
+    "nanomuse",
+    "openminis",
+    "openmuse",
+    "personal-agent"
+   ],
+   "category": "Agent Frameworks",
+   "momentum": 72,
+   "rank": 108
+  },
+  {
    "name": "GPT_API_free",
    "full_name": "chatanywhere/GPT_API_free",
    "slug": "chatanywhere-gpt-api-free",
    "url": "https://github.com/chatanywhere/GPT_API_free",
    "owner": "chatanywhere",
    "owner_avatar": "https://avatars.githubusercontent.com/u/111742565?v=4",
-   "stars": 47705,
+   "stars": 47751,
    "forks": 2784,
    "open_issues": 11,
    "language": "",
@@ -3693,27 +3791,7 @@
    ],
    "category": "Agent Frameworks",
    "momentum": 71,
-   "rank": 106
-  },
-  {
-   "name": "ChatDev",
-   "full_name": "OpenBMB/ChatDev",
-   "slug": "openbmb-chatdev",
-   "url": "https://github.com/OpenBMB/ChatDev",
-   "owner": "OpenBMB",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/89920203?v=4",
-   "stars": 34974,
-   "forks": 4370,
-   "open_issues": 153,
-   "language": "Python",
-   "license": "Apache-2.0",
-   "pushed_at": "2026-11-06T07:37:13Z",
-   "created_at": "2023-08-28T02:18:13Z",
-   "description": "ChatDev 2.0: Dev All through LLM-powered Multi-Agent Collaboration",
-   "topics": [],
-   "category": "Multi-Agent",
-   "momentum": 71,
-   "rank": 107
+   "rank": 109
   },
   {
    "name": "parlant",
@@ -3723,7 +3801,7 @@
    "owner": "emcie-co",
    "owner_avatar": "https://avatars.githubusercontent.com/u/160175171?v=4",
    "stars": 18420,
-   "forks": 1566,
+   "forks": 1565,
    "open_issues": 26,
    "language": "Python",
    "license": "Apache-2.0",
@@ -3741,7 +3819,7 @@
    ],
    "category": "Agent Frameworks",
    "momentum": 71,
-   "rank": 108
+   "rank": 110
   },
   {
    "name": "camofox-browser",
@@ -3750,9 +3828,9 @@
    "url": "https://github.com/jo-inc/camofox-browser",
    "owner": "jo-inc",
    "owner_avatar": "https://avatars.githubusercontent.com/u/226147249?v=4",
-   "stars": 12723,
+   "stars": 12726,
    "forks": 1303,
-   "open_issues": 217,
+   "open_issues": 221,
    "language": "JavaScript",
    "license": "MIT",
    "pushed_at": "2026-12-03T01:47:25Z",
@@ -3777,7 +3855,7 @@
    ],
    "category": "Agent Frameworks",
    "momentum": 71,
-   "rank": 109
+   "rank": 111
   },
   {
    "name": "wechat-bot",
@@ -3786,7 +3864,7 @@
    "url": "https://github.com/wangrongding/wechat-bot",
    "owner": "wangrongding",
    "owner_avatar": "https://avatars.githubusercontent.com/u/42437658?v=4",
-   "stars": 11597,
+   "stars": 11598,
    "forks": 1306,
    "open_issues": 121,
    "language": "JavaScript",
@@ -3803,7 +3881,7 @@
    ],
    "category": "Agent Frameworks",
    "momentum": 71,
-   "rank": 110
+   "rank": 112
   },
   {
    "name": "voltagent",
@@ -3812,9 +3890,9 @@
    "url": "https://github.com/VoltAgent/voltagent",
    "owner": "VoltAgent",
    "owner_avatar": "https://avatars.githubusercontent.com/u/201282378?v=4",
-   "stars": 11165,
-   "forks": 1246,
-   "open_issues": 223,
+   "stars": 11166,
+   "forks": 1249,
+   "open_issues": 222,
    "language": "TypeScript",
    "license": "MIT",
    "pushed_at": "2026-12-07T18:32:17Z",
@@ -3844,7 +3922,7 @@
    ],
    "category": "Agent Frameworks",
    "momentum": 71,
-   "rank": 111
+   "rank": 113
   },
   {
    "name": "magentic-ui",
@@ -3876,7 +3954,7 @@
    ],
    "category": "Agent Frameworks",
    "momentum": 71,
-   "rank": 112
+   "rank": 114
   },
   {
    "name": "evolver",
@@ -3885,9 +3963,9 @@
    "url": "https://github.com/EvoMap/evolver",
    "owner": "EvoMap",
    "owner_avatar": "https://avatars.githubusercontent.com/u/263044117?v=4",
-   "stars": 8720,
+   "stars": 8721,
    "forks": 850,
-   "open_issues": 40,
+   "open_issues": 41,
    "language": "JavaScript",
    "license": "GPL-3.0",
    "pushed_at": "2026-12-15T02:07:07Z",
@@ -3917,38 +3995,7 @@
    ],
    "category": "Agent Frameworks",
    "momentum": 71,
-   "rank": 113
-  },
-  {
-   "name": "honcho",
-   "full_name": "plastic-labs/honcho",
-   "slug": "plastic-labs-honcho",
-   "url": "https://github.com/plastic-labs/honcho",
-   "owner": "plastic-labs",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/123981229?v=4",
-   "stars": 8510,
-   "forks": 1029,
-   "open_issues": 197,
-   "language": "Python",
-   "license": "AGPL-3.0",
-   "pushed_at": "2026-12-15T21:19:39Z",
-   "created_at": "2023-09-10T21:29:54Z",
-   "description": "Memory library for building stateful agents",
-   "topics": [
-    "agent-memory",
-    "agentic-rag",
-    "ai",
-    "ai-agents",
-    "ai-memory",
-    "context-engineering",
-    "continual-learning",
-    "dsh-plugin",
-    "llm",
-    "memory"
-   ],
-   "category": "Memory & State",
-   "momentum": 71,
-   "rank": 114
+   "rank": 115
   },
   {
    "name": "Agents",
@@ -3957,12 +4004,12 @@
    "url": "https://github.com/GetStream/Agents",
    "owner": "GetStream",
    "owner_avatar": "https://avatars.githubusercontent.com/u/8597527?v=4",
-   "stars": 8244,
+   "stars": 8246,
    "forks": 712,
    "open_issues": 102,
    "language": "Go",
    "license": "Apache-2.0",
-   "pushed_at": "2026-12-16T01:56:38Z",
+   "pushed_at": "2026-12-16T19:52:36Z",
    "created_at": "2025-08-11T18:02:04Z",
    "description": "Quickly build text, voice and video agents. Fast, Go based Agent backend with SDKs for every language. Sensible defaults for search, knowledge, skills, telephony, sandboxes, memory and persistence. Sovereign AI. Take control of your AI.",
    "topics": [
@@ -3981,7 +4028,7 @@
    ],
    "category": "Memory & State",
    "momentum": 71,
-   "rank": 115
+   "rank": 116
   },
   {
    "name": "steel-browser",
@@ -3990,12 +4037,12 @@
    "url": "https://github.com/steel-dev/steel-browser",
    "owner": "steel-dev",
    "owner_avatar": "https://avatars.githubusercontent.com/u/183960033?v=4",
-   "stars": 8107,
+   "stars": 8110,
    "forks": 1035,
-   "open_issues": 102,
+   "open_issues": 103,
    "language": "TypeScript",
    "license": "Apache-2.0",
-   "pushed_at": "2026-12-15T21:01:33Z",
+   "pushed_at": "2026-12-16T19:42:10Z",
    "created_at": "2024-11-01T18:15:29Z",
    "description": "🔥 Open Source Browser API for AI Agents & Apps. Steel Browser is a batteries-included browser sandbox that lets you automate the web without worrying about infrastructure.",
    "topics": [
@@ -4013,7 +4060,7 @@
    ],
    "category": "Agent Frameworks",
    "momentum": 71,
-   "rank": 116
+   "rank": 117
   },
   {
    "name": "agent-native",
@@ -4022,12 +4069,12 @@
    "url": "https://github.com/BuilderIO/agent-native",
    "owner": "BuilderIO",
    "owner_avatar": "https://avatars.githubusercontent.com/u/35700027?v=4",
-   "stars": 7879,
-   "forks": 744,
-   "open_issues": 281,
+   "stars": 7880,
+   "forks": 745,
+   "open_issues": 285,
    "language": "TypeScript",
    "license": "MIT",
-   "pushed_at": "2026-12-16T04:26:46Z",
+   "pushed_at": "2026-12-16T19:55:34Z",
    "created_at": "2026-03-12T14:57:10Z",
    "description": "A framework for building agentic apps",
    "topics": [
@@ -4046,7 +4093,7 @@
    ],
    "category": "Agent Frameworks",
    "momentum": 71,
-   "rank": 117
+   "rank": 118
   },
   {
    "name": "gepa",
@@ -4055,9 +4102,9 @@
    "url": "https://github.com/gepa-ai/gepa",
    "owner": "gepa-ai",
    "owner_avatar": "https://avatars.githubusercontent.com/u/224673167?v=4",
-   "stars": 7857,
-   "forks": 663,
-   "open_issues": 202,
+   "stars": 7863,
+   "forks": 664,
+   "open_issues": 203,
    "language": "Jupyter Notebook",
    "license": "MIT",
    "pushed_at": "2026-12-14T12:45:03Z",
@@ -4085,7 +4132,7 @@
    ],
    "category": "Agent Frameworks",
    "momentum": 71,
-   "rank": 118
+   "rank": 119
   },
   {
    "name": "Yuxi",
@@ -4094,12 +4141,12 @@
    "url": "https://github.com/xerrors/Yuxi",
    "owner": "xerrors",
    "owner_avatar": "https://avatars.githubusercontent.com/u/35524243?v=4",
-   "stars": 7844,
-   "forks": 1313,
-   "open_issues": 60,
+   "stars": 7847,
+   "forks": 1314,
+   "open_issues": 62,
    "language": "Python",
    "license": "MIT",
-   "pushed_at": "2026-12-15T12:22:51Z",
+   "pushed_at": "2026-12-16T14:32:53Z",
    "created_at": "2024-07-05T10:57:35Z",
    "description": "可私有部署的多租户企业智能体基座：统一 RAG、知识图谱、多智能体、MCP/Skills、沙盒与权限管理。Yuxi = Cloud Agents + Knowledge RAG, Self-hosted knowledge agent platform for RAG, knowledge graphs and multi-agent workflows.",
    "topics": [
@@ -4126,7 +4173,48 @@
    ],
    "category": "Multi-Agent",
    "momentum": 71,
-   "rank": 119
+   "rank": 120
+  },
+  {
+   "name": "agent-squad",
+   "full_name": "2FastLabs/agent-squad",
+   "slug": "2fastlabs-agent-squad",
+   "url": "https://github.com/2FastLabs/agent-squad",
+   "owner": "2FastLabs",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/215317808?v=4",
+   "stars": 7813,
+   "forks": 751,
+   "open_issues": 137,
+   "language": "Python",
+   "license": "Apache-2.0",
+   "pushed_at": "2026-12-16T19:46:10Z",
+   "created_at": "2024-07-23T12:48:30Z",
+   "description": "Flexible and powerful framework for managing multiple AI agents and handling complex conversations",
+   "topics": [
+    "agentic-ai",
+    "agents",
+    "ai-agents",
+    "ai-agents-framework",
+    "anthropic",
+    "anthropic-claude",
+    "aws",
+    "aws-bedrock",
+    "aws-cdk",
+    "aws-lambda",
+    "chatbot",
+    "framework",
+    "generative-ai",
+    "machine-learning",
+    "openai",
+    "openaiapi",
+    "orchestrator",
+    "python",
+    "serverless",
+    "typescript"
+   ],
+   "category": "Agent Frameworks",
+   "momentum": 71,
+   "rank": 121
   },
   {
    "name": "flyte",
@@ -4137,10 +4225,10 @@
    "owner_avatar": "https://avatars.githubusercontent.com/u/35380635?v=4",
    "stars": 7812,
    "forks": 927,
-   "open_issues": 172,
+   "open_issues": 180,
    "language": "Go",
    "license": "Apache-2.0",
-   "pushed_at": "2026-12-15T23:51:36Z",
+   "pushed_at": "2026-12-16T11:37:58Z",
    "created_at": "2019-10-21T17:40:04Z",
    "description": "Type-safe, distributed orchestration of agents, ML pipelines, and real-time inference on your k8s — in pure Python with async/await, also other languages (rust, go and ts)",
    "topics": [
@@ -4162,7 +4250,7 @@
    ],
    "category": "Orchestration",
    "momentum": 71,
-   "rank": 120
+   "rank": 122
   },
   {
    "name": "ClawX",
@@ -4191,7 +4279,7 @@
    ],
    "category": "Orchestration",
    "momentum": 71,
-   "rank": 121
+   "rank": 123
   },
   {
    "name": "swarms",
@@ -4200,12 +4288,12 @@
    "url": "https://github.com/kyegomez/swarms",
    "owner": "kyegomez",
    "owner_avatar": "https://avatars.githubusercontent.com/u/98760976?v=4",
-   "stars": 7453,
-   "forks": 1105,
-   "open_issues": 764,
+   "stars": 7458,
+   "forks": 1107,
+   "open_issues": 756,
    "language": "Python",
    "license": "Apache-2.0",
-   "pushed_at": "2026-12-16T03:48:24Z",
+   "pushed_at": "2026-12-16T19:54:56Z",
    "created_at": "2023-05-11T01:09:00Z",
    "description": "The Enterprise-Grade Multi-Agent Orchestration Framework. Website: https://swarms.ai",
    "topics": [
@@ -4230,7 +4318,7 @@
    ],
    "category": "Multi-Agent",
    "momentum": 71,
-   "rank": 122
+   "rank": 124
   },
   {
    "name": "suparagent",
@@ -4239,12 +4327,12 @@
    "url": "https://github.com/Anil-matcha/suparagent",
    "owner": "Anil-matcha",
    "owner_avatar": "https://avatars.githubusercontent.com/u/4326215?v=4",
-   "stars": 7333,
-   "forks": 969,
-   "open_issues": 16,
+   "stars": 7342,
+   "forks": 970,
+   "open_issues": 17,
    "language": "Python",
    "license": "Apache-2.0",
-   "pushed_at": "2026-12-14T15:40:38Z",
+   "pushed_at": "2026-12-16T08:56:32Z",
    "created_at": "2023-05-25T14:21:12Z",
    "description": "Open-source, self-hosted alternative to Grok Bot, Claude Duet, OpenAI Dots, Meta Muse, Instinct, Manus Cue: AI coworkers (named agents) with instructions, memory, routines, their own isolated computer, and your approval before they act.",
    "topics": [
@@ -4271,7 +4359,7 @@
    ],
    "category": "Memory & State",
    "momentum": 71,
-   "rank": 123
+   "rank": 125
   },
   {
    "name": "MaiBot",
@@ -4280,12 +4368,12 @@
    "url": "https://github.com/Mai-with-u/MaiBot",
    "owner": "Mai-with-u",
    "owner_avatar": "https://avatars.githubusercontent.com/u/241250930?v=4",
-   "stars": 7239,
-   "forks": 804,
-   "open_issues": 124,
+   "stars": 7244,
+   "forks": 803,
+   "open_issues": 120,
    "language": "Python",
    "license": "GPL-3.0",
-   "pushed_at": "2026-12-15T16:36:15Z",
+   "pushed_at": "2026-12-16T17:59:52Z",
    "created_at": "2025-02-25T16:05:07Z",
    "description": "MaiSaka, an LLM-based intelligent agent, is a digital lifeform devoted to understanding you and interacting in the style of a real human. She does not pursue perfection, nor does she seek efficiency; instead, she values warmth, authenticity, and genuine connection.",
    "topics": [
@@ -4301,7 +4389,7 @@
    ],
    "category": "Agent Frameworks",
    "momentum": 71,
-   "rank": 124
+   "rank": 126
   },
   {
    "name": "open-multi-agent",
@@ -4310,12 +4398,12 @@
    "url": "https://github.com/open-multi-agent/open-multi-agent",
    "owner": "open-multi-agent",
    "owner_avatar": "https://avatars.githubusercontent.com/u/279300633?v=4",
-   "stars": 7110,
-   "forks": 2447,
-   "open_issues": 7,
+   "stars": 7109,
+   "forks": 2446,
+   "open_issues": 8,
    "language": "TypeScript",
    "license": "MIT",
-   "pushed_at": "2026-12-15T05:06:20Z",
+   "pushed_at": "2026-12-16T10:34:30Z",
    "created_at": "2026-03-31T19:07:34Z",
    "description": "Self-hosted TypeScript agent runtime with durable approvals and verifiable run records. Own it, approve it, audit it.",
    "topics": [
@@ -4341,7 +4429,48 @@
    ],
    "category": "Multi-Agent",
    "momentum": 71,
-   "rank": 125
+   "rank": 127
+  },
+  {
+   "name": "macro",
+   "full_name": "macro-inc/macro",
+   "slug": "macro-inc-macro",
+   "url": "https://github.com/macro-inc/macro",
+   "owner": "macro-inc",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/65687018?v=4",
+   "stars": 7046,
+   "forks": 676,
+   "open_issues": 195,
+   "language": "Rust",
+   "license": "AGPL-3.0",
+   "pushed_at": "2026-12-16T15:40:59Z",
+   "created_at": "2025-11-08T15:18:27Z",
+   "description": "Macro is a unified workspace for teams: email, chat, docs, tasks, agents, calls, and CRM — @-linked together with shared AI memory.",
+   "topics": [
+    "agent",
+    "ai",
+    "ai-agents",
+    "all-in-one",
+    "crm",
+    "crm-system",
+    "email",
+    "linear",
+    "mcp",
+    "messaging",
+    "notes",
+    "notion",
+    "office",
+    "rust",
+    "slack",
+    "slack-alternative",
+    "startup",
+    "startup-tools",
+    "typescript",
+    "workspace"
+   ],
+   "category": "Memory & State",
+   "momentum": 71,
+   "rank": 128
   },
   {
    "name": "artex-global",
@@ -4350,8 +4479,8 @@
    "url": "https://github.com/jiwoochris/artex-global",
    "owner": "jiwoochris",
    "owner_avatar": "https://avatars.githubusercontent.com/u/83687471?v=4",
-   "stars": 6534,
-   "forks": 4677,
+   "stars": 6564,
+   "forks": 4688,
    "open_issues": 21,
    "language": "Go",
    "license": "AGPL-3.0",
@@ -4376,7 +4505,27 @@
    ],
    "category": "Multi-Agent",
    "momentum": 71,
-   "rank": 126
+   "rank": 129
+  },
+  {
+   "name": "ChatDev",
+   "full_name": "OpenBMB/ChatDev",
+   "slug": "openbmb-chatdev",
+   "url": "https://github.com/OpenBMB/ChatDev",
+   "owner": "OpenBMB",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/89920203?v=4",
+   "stars": 34980,
+   "forks": 4370,
+   "open_issues": 132,
+   "language": "Python",
+   "license": "Apache-2.0",
+   "pushed_at": "2026-11-06T07:37:13Z",
+   "created_at": "2023-08-28T02:18:13Z",
+   "description": "ChatDev 2.0: Dev All through LLM-powered Multi-Agent Collaboration",
+   "topics": [],
+   "category": "Multi-Agent",
+   "momentum": 70,
+   "rank": 130
   },
   {
    "name": "brigade",
@@ -4385,7 +4534,7 @@
    "url": "https://github.com/spinabot/brigade",
    "owner": "spinabot",
    "owner_avatar": "https://avatars.githubusercontent.com/u/293232482?v=4",
-   "stars": 11385,
+   "stars": 11386,
    "forks": 88,
    "open_issues": 49,
    "language": "TypeScript",
@@ -4417,7 +4566,7 @@
    ],
    "category": "Agent Frameworks",
    "momentum": 70,
-   "rank": 127
+   "rank": 131
   },
   {
    "name": "Bindu",
@@ -4426,7 +4575,7 @@
    "url": "https://github.com/GetBindu/Bindu",
    "owner": "GetBindu",
    "owner_avatar": "https://avatars.githubusercontent.com/u/234059020?v=4",
-   "stars": 9911,
+   "stars": 9910,
    "forks": 656,
    "open_issues": 152,
    "language": "Python",
@@ -4445,7 +4594,7 @@
    ],
    "category": "Agent Frameworks",
    "momentum": 70,
-   "rank": 128
+   "rank": 132
   },
   {
    "name": "lamda",
@@ -4454,7 +4603,7 @@
    "url": "https://github.com/firerpa/lamda",
    "owner": "firerpa",
    "owner_avatar": "https://avatars.githubusercontent.com/u/176481157?v=4",
-   "stars": 8827,
+   "stars": 8829,
    "forks": 1198,
    "open_issues": 52,
    "language": "Python",
@@ -4485,7 +4634,7 @@
    ],
    "category": "Agent Frameworks",
    "momentum": 70,
-   "rank": 129
+   "rank": 133
   },
   {
    "name": "xiaobei",
@@ -4494,7 +4643,7 @@
    "url": "https://github.com/TeamWiseFlow/xiaobei",
    "owner": "TeamWiseFlow",
    "owner_avatar": "https://avatars.githubusercontent.com/u/167423252?v=4",
-   "stars": 8824,
+   "stars": 8825,
    "forks": 1494,
    "open_issues": 3,
    "language": "Python",
@@ -4513,33 +4662,7 @@
    ],
    "category": "Agent Frameworks",
    "momentum": 70,
-   "rank": 130
-  },
-  {
-   "name": "autoharness",
-   "full_name": "tigerless-labs/autoharness",
-   "slug": "tigerless-labs-autoharness",
-   "url": "https://github.com/tigerless-labs/autoharness",
-   "owner": "tigerless-labs",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/285825190?v=4",
-   "stars": 8792,
-   "forks": 626,
-   "open_issues": 14,
-   "language": "Python",
-   "license": "MIT",
-   "pushed_at": "2026-12-08T17:24:54Z",
-   "created_at": "2026-06-09T21:05:42Z",
-   "description": "Building the self-learning layer next-gen agents will ship with, learning skills from real work.",
-   "topics": [
-    "agent-skills",
-    "claude-code",
-    "claude-code-plugin",
-    "llm-agents",
-    "python"
-   ],
-   "category": "Agent Frameworks",
-   "momentum": 70,
-   "rank": 131
+   "rank": 134
   },
   {
    "name": "yao",
@@ -4548,7 +4671,7 @@
    "url": "https://github.com/YaoApp/yao",
    "owner": "YaoApp",
    "owner_avatar": "https://avatars.githubusercontent.com/u/61642237?v=4",
-   "stars": 8392,
+   "stars": 8393,
    "forks": 743,
    "open_issues": 22,
    "language": "Go",
@@ -4577,7 +4700,7 @@
    ],
    "category": "Agent Frameworks",
    "momentum": 70,
-   "rank": 132
+   "rank": 135
   },
   {
    "name": "paper-orchestra",
@@ -4586,8 +4709,8 @@
    "url": "https://github.com/google-research/paper-orchestra",
    "owner": "google-research",
    "owner_avatar": "https://avatars.githubusercontent.com/u/43830688?v=4",
-   "stars": 7724,
-   "forks": 933,
+   "stars": 7742,
+   "forks": 932,
    "open_issues": 73,
    "language": "Python",
    "license": "Apache-2.0",
@@ -4600,48 +4723,7 @@
    ],
    "category": "Multi-Agent",
    "momentum": 70,
-   "rank": 133
-  },
-  {
-   "name": "macro",
-   "full_name": "macro-inc/macro",
-   "slug": "macro-inc-macro",
-   "url": "https://github.com/macro-inc/macro",
-   "owner": "macro-inc",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/65687018?v=4",
-   "stars": 7037,
-   "forks": 675,
-   "open_issues": 191,
-   "language": "Rust",
-   "license": "AGPL-3.0",
-   "pushed_at": "2026-12-14T23:39:52Z",
-   "created_at": "2025-11-08T15:18:27Z",
-   "description": "Macro is a unified workspace for teams: email, chat, docs, tasks, agents, calls, and CRM — @-linked together with shared AI memory.",
-   "topics": [
-    "agent",
-    "ai",
-    "ai-agents",
-    "all-in-one",
-    "crm",
-    "crm-system",
-    "email",
-    "linear",
-    "mcp",
-    "messaging",
-    "notes",
-    "notion",
-    "office",
-    "rust",
-    "slack",
-    "slack-alternative",
-    "startup",
-    "startup-tools",
-    "typescript",
-    "workspace"
-   ],
-   "category": "Memory & State",
-   "momentum": 70,
-   "rank": 134
+   "rank": 136
   },
   {
    "name": "stagewise",
@@ -4651,8 +4733,8 @@
    "owner": "stagewise-io",
    "owner_avatar": "https://avatars.githubusercontent.com/u/209243254?v=4",
    "stars": 6838,
-   "forks": 511,
-   "open_issues": 47,
+   "forks": 512,
+   "open_issues": 48,
    "language": "TypeScript",
    "license": "AGPL-3.0",
    "pushed_at": "2026-12-11T17:30:34Z",
@@ -4665,7 +4747,7 @@
    ],
    "category": "Orchestration",
    "momentum": 70,
-   "rank": 135
+   "rank": 137
   },
   {
    "name": "LobsterAI",
@@ -4674,12 +4756,12 @@
    "url": "https://github.com/netease-youdao/LobsterAI",
    "owner": "netease-youdao",
    "owner_avatar": "https://avatars.githubusercontent.com/u/3909232?v=4",
-   "stars": 6745,
-   "forks": 1070,
-   "open_issues": 200,
+   "stars": 6761,
+   "forks": 1072,
+   "open_issues": 201,
    "language": "TypeScript",
    "license": "MIT",
-   "pushed_at": "2026-12-16T04:27:12Z",
+   "pushed_at": "2026-12-16T15:46:31Z",
    "created_at": "2026-02-12T09:56:20Z",
    "description": "Open-source, local-first desktop AI agent powered by DeepSeek Harness (DSH) — native Office editing, browser & computer use, multi-agent, MCP, plugins & scheduled tasks, controllable via WeChat, WeCom, Feishu, DingTalk, QQ, Telegram & Discord.",
    "topics": [
@@ -4700,7 +4782,7 @@
    ],
    "category": "Tools & Browser",
    "momentum": 70,
-   "rank": 136
+   "rank": 138
   },
   {
    "name": "genkit",
@@ -4709,12 +4791,12 @@
    "url": "https://github.com/genkit-ai/genkit",
    "owner": "genkit-ai",
    "owner_avatar": "https://avatars.githubusercontent.com/u/166032008?v=4",
-   "stars": 6721,
+   "stars": 6722,
    "forks": 914,
-   "open_issues": 429,
+   "open_issues": 440,
    "language": "TypeScript",
    "license": "Apache-2.0",
-   "pushed_at": "2026-12-16T00:22:51Z",
+   "pushed_at": "2026-12-16T19:56:32Z",
    "created_at": "2024-04-29T22:04:42Z",
    "description": "Open-source framework for building agentic apps in JavaScript, Go, Dart, and Python, built and used in production by Google",
    "topics": [
@@ -4729,7 +4811,37 @@
    ],
    "category": "Agent Frameworks",
    "momentum": 70,
-   "rank": 137
+   "rank": 139
+  },
+  {
+   "name": "agentscope-java",
+   "full_name": "agentscope-ai/agentscope-java",
+   "slug": "agentscope-ai-agentscope-java",
+   "url": "https://github.com/agentscope-ai/agentscope-java",
+   "owner": "agentscope-ai",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/211762292?v=4",
+   "stars": 6674,
+   "forks": 1727,
+   "open_issues": 1272,
+   "language": "Java",
+   "license": "Apache-2.0",
+   "pushed_at": "2026-12-16T14:29:30Z",
+   "created_at": "2025-09-23T04:37:43Z",
+   "description": "Build distributed, production-grade, long-running agents.",
+   "topics": [
+    "adk",
+    "agent",
+    "agent-framework",
+    "agentic",
+    "agentic-ai",
+    "agentscope",
+    "ai",
+    "harness",
+    "llm"
+   ],
+   "category": "Agent Frameworks",
+   "momentum": 70,
+   "rank": 140
   },
   {
    "name": "ClawRouter",
@@ -4739,11 +4851,11 @@
    "owner": "BlockRunAI",
    "owner_avatar": "https://avatars.githubusercontent.com/u/250889376?v=4",
    "stars": 6674,
-   "forks": 650,
-   "open_issues": 13,
+   "forks": 649,
+   "open_issues": 12,
    "language": "TypeScript",
    "license": "MIT",
-   "pushed_at": "2026-12-15T01:32:20Z",
+   "pushed_at": "2026-12-16T16:32:52Z",
    "created_at": "2026-02-03T17:32:00Z",
    "description": "The agent-native LLM router for autonomous agents. Every frontier model behind one wallet, <1ms local routing, USDC payments on Base & Solana via x402.",
    "topics": [
@@ -4766,37 +4878,7 @@
    ],
    "category": "Autonomous Agents",
    "momentum": 70,
-   "rank": 138
-  },
-  {
-   "name": "agentscope-java",
-   "full_name": "agentscope-ai/agentscope-java",
-   "slug": "agentscope-ai-agentscope-java",
-   "url": "https://github.com/agentscope-ai/agentscope-java",
-   "owner": "agentscope-ai",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/211762292?v=4",
-   "stars": 6667,
-   "forks": 1726,
-   "open_issues": 1262,
-   "language": "Java",
-   "license": "Apache-2.0",
-   "pushed_at": "2026-12-15T09:52:16Z",
-   "created_at": "2025-09-23T04:37:43Z",
-   "description": "Build distributed, production-grade, long-running agents.",
-   "topics": [
-    "adk",
-    "agent",
-    "agent-framework",
-    "agentic",
-    "agentic-ai",
-    "agentscope",
-    "ai",
-    "harness",
-    "llm"
-   ],
-   "category": "Agent Frameworks",
-   "momentum": 70,
-   "rank": 139
+   "rank": 141
   },
   {
    "name": "agent-governance-toolkit",
@@ -4805,12 +4887,12 @@
    "url": "https://github.com/microsoft/agent-governance-toolkit",
    "owner": "microsoft",
    "owner_avatar": "https://avatars.githubusercontent.com/u/6154722?v=4",
-   "stars": 6662,
-   "forks": 1101,
+   "stars": 6664,
+   "forks": 1103,
    "open_issues": 201,
    "language": "Python",
    "license": "MIT",
-   "pushed_at": "2026-12-15T16:29:21Z",
+   "pushed_at": "2026-12-16T16:06:21Z",
    "created_at": "2026-03-02T22:11:47Z",
    "description": "AI Agent Governance Toolkit — Policy enforcement, zero-trust identity, execution sandboxing, and reliability engineering for autonomous AI agents. Covers 10/10 OWASP Agentic Top 10.",
    "topics": [
@@ -4829,7 +4911,7 @@
    ],
    "category": "Autonomous Agents",
    "momentum": 70,
-   "rank": 140
+   "rank": 142
   },
   {
    "name": "chinese-llm-benchmark",
@@ -4854,7 +4936,7 @@
    ],
    "category": "Agent Frameworks",
    "momentum": 70,
-   "rank": 141
+   "rank": 143
   },
   {
    "name": "intentkit",
@@ -4863,7 +4945,7 @@
    "url": "https://github.com/crestalnetwork/intentkit",
    "owner": "crestalnetwork",
    "owner_avatar": "https://avatars.githubusercontent.com/u/156485526?v=4",
-   "stars": 6510,
+   "stars": 6509,
    "forks": 721,
    "open_issues": 102,
    "language": "Go",
@@ -4884,7 +4966,7 @@
    ],
    "category": "Multi-Agent",
    "momentum": 70,
-   "rank": 142
+   "rank": 144
   },
   {
    "name": "nexent",
@@ -4893,12 +4975,12 @@
    "url": "https://github.com/ModelEngine-Group/nexent",
    "owner": "ModelEngine-Group",
    "owner_avatar": "https://avatars.githubusercontent.com/u/200162819?v=4",
-   "stars": 6407,
+   "stars": 6410,
    "forks": 814,
-   "open_issues": 336,
+   "open_issues": 335,
    "language": "Python",
    "license": "MIT",
-   "pushed_at": "2026-12-16T04:37:37Z",
+   "pushed_at": "2026-12-16T12:51:27Z",
    "created_at": "2025-04-28T10:44:33Z",
    "description": "Nexent is a zero-code platform for auto-generating production-grade AI agents using Harness Engineering principles — unified tools, skills, memory, and orchestration with built-in constraints, feedback loops, and control planes.",
    "topics": [
@@ -4917,7 +4999,7 @@
    ],
    "category": "Memory & State",
    "momentum": 70,
-   "rank": 143
+   "rank": 145
   },
   {
    "name": "agents",
@@ -4926,12 +5008,12 @@
    "url": "https://github.com/cloudflare/agents",
    "owner": "cloudflare",
    "owner_avatar": "https://avatars.githubusercontent.com/u/314135?v=4",
-   "stars": 6273,
-   "forks": 915,
-   "open_issues": 215,
+   "stars": 6276,
+   "forks": 918,
+   "open_issues": 219,
    "language": "TypeScript",
    "license": "MIT",
-   "pushed_at": "2026-12-15T21:09:32Z",
+   "pushed_at": "2026-12-16T17:02:30Z",
    "created_at": "2025-01-29T23:14:04Z",
    "description": "Build and deploy AI Agents on Cloudflare",
    "topics": [
@@ -4943,7 +5025,7 @@
    ],
    "category": "Agent Frameworks",
    "momentum": 70,
-   "rank": 144
+   "rank": 146
   },
   {
    "name": "AReaL",
@@ -4952,12 +5034,12 @@
    "url": "https://github.com/areal-project/AReaL",
    "owner": "areal-project",
    "owner_avatar": "https://avatars.githubusercontent.com/u/283073558?v=4",
-   "stars": 5969,
-   "forks": 697,
-   "open_issues": 249,
+   "stars": 5973,
+   "forks": 698,
+   "open_issues": 252,
    "language": "Python",
    "license": "Apache-2.0",
-   "pushed_at": "2026-12-16T04:44:34Z",
+   "pushed_at": "2026-12-16T16:00:19Z",
    "created_at": "2025-02-24T07:23:43Z",
    "description": "The RL Bridge for LLM-based Agent Applications. Made Simple & Flexible.",
    "topics": [
@@ -4972,7 +5054,7 @@
    ],
    "category": "Agent Frameworks",
    "momentum": 70,
-   "rank": 145
+   "rank": 147
   },
   {
    "name": "rllm",
@@ -4981,7 +5063,7 @@
    "url": "https://github.com/rllm-org/rllm",
    "owner": "rllm-org",
    "owner_avatar": "https://avatars.githubusercontent.com/u/221438497?v=4",
-   "stars": 5949,
+   "stars": 5951,
    "forks": 653,
    "open_issues": 239,
    "language": "Python",
@@ -5007,7 +5089,7 @@
    ],
    "category": "Agent Frameworks",
    "momentum": 70,
-   "rank": 146
+   "rank": 148
   },
   {
    "name": "skillhub",
@@ -5016,12 +5098,12 @@
    "url": "https://github.com/iflytek/skillhub",
    "owner": "iflytek",
    "owner_avatar": "https://avatars.githubusercontent.com/u/26786495?v=4",
-   "stars": 5570,
+   "stars": 5575,
    "forks": 792,
-   "open_issues": 23,
+   "open_issues": 26,
    "language": "Java",
    "license": "Apache-2.0",
-   "pushed_at": "2026-12-16T04:31:25Z",
+   "pushed_at": "2026-12-16T12:58:40Z",
    "created_at": "2026-03-11T12:17:05Z",
    "description": "Self-hosted, open-source agent skill registry for enterprises. Publish & version skill packages, govern with RBAC and audit logs, deploy   on-premise with Docker or Kubernetes.",
    "topics": [
@@ -5047,7 +5129,7 @@
    ],
    "category": "Agent Frameworks",
    "momentum": 70,
-   "rank": 147
+   "rank": 149
   },
   {
    "name": "gastown",
@@ -5056,7 +5138,7 @@
    "url": "https://github.com/gastownhall/gastown",
    "owner": "gastownhall",
    "owner_avatar": "https://avatars.githubusercontent.com/u/255961667?v=4",
-   "stars": 19121,
+   "stars": 19123,
    "forks": 1716,
    "open_issues": 551,
    "language": "Go",
@@ -5067,7 +5149,7 @@
    "topics": [],
    "category": "Multi-Agent",
    "momentum": 69,
-   "rank": 148
+   "rank": 150
   },
   {
    "name": "MiroThinker",
@@ -5098,7 +5180,7 @@
    ],
    "category": "Agent Frameworks",
    "momentum": 69,
-   "rank": 149
+   "rank": 151
   },
   {
    "name": "openhanako",
@@ -5107,9 +5189,9 @@
    "url": "https://github.com/liliMozi/openhanako",
    "owner": "liliMozi",
    "owner_avatar": "https://avatars.githubusercontent.com/u/266472116?v=4",
-   "stars": 6920,
+   "stars": 6921,
    "forks": 587,
-   "open_issues": 176,
+   "open_issues": 153,
    "language": "TypeScript",
    "license": "Apache-2.0",
    "pushed_at": "2026-12-08T21:13:17Z",
@@ -5118,38 +5200,7 @@
    "topics": [],
    "category": "Memory & State",
    "momentum": 69,
-   "rank": 150
-  },
-  {
-   "name": "hermes-workspace",
-   "full_name": "outsourc-e/hermes-workspace",
-   "slug": "outsourc-e-hermes-workspace",
-   "url": "https://github.com/outsourc-e/hermes-workspace",
-   "owner": "outsourc-e",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/201563152?v=4",
-   "stars": 6890,
-   "forks": 1054,
-   "open_issues": 211,
-   "language": "JavaScript",
-   "license": "MIT",
-   "pushed_at": "2026-12-04T22:03:49Z",
-   "created_at": "2026-03-16T03:53:28Z",
-   "description": "Native web workspace for Hermes Agent — chat, terminal, memory, skills, inspector. Free and MIT. From the maker of Aurora: https://getaurora.app",
-   "topics": [
-    "agent-ui",
-    "ai-agents",
-    "ai-workspace",
-    "aurora",
-    "hackathon",
-    "hermes-agent",
-    "multi-agent",
-    "nous-research",
-    "react",
-    "typescript"
-   ],
-   "category": "Memory & State",
-   "momentum": 69,
-   "rank": 151
+   "rank": 152
   },
   {
    "name": "oasis",
@@ -5158,7 +5209,7 @@
    "url": "https://github.com/camel-ai/oasis",
    "owner": "camel-ai",
    "owner_avatar": "https://avatars.githubusercontent.com/u/134388954?v=4",
-   "stars": 5533,
+   "stars": 5535,
    "forks": 676,
    "open_issues": 58,
    "language": "Python",
@@ -5179,7 +5230,7 @@
    ],
    "category": "Agent Frameworks",
    "momentum": 69,
-   "rank": 152
+   "rank": 153
   },
   {
    "name": "ag2",
@@ -5188,12 +5239,12 @@
    "url": "https://github.com/ag2ai/ag2",
    "owner": "ag2ai",
    "owner_avatar": "https://avatars.githubusercontent.com/u/188122941?v=4",
-   "stars": 5131,
-   "forks": 838,
-   "open_issues": 139,
+   "stars": 5132,
+   "forks": 839,
+   "open_issues": 147,
    "language": "Python",
    "license": "Apache-2.0",
-   "pushed_at": "2026-12-15T20:50:35Z",
+   "pushed_at": "2026-12-16T19:24:58Z",
    "created_at": "2024-11-11T20:43:34Z",
    "description": "AG2 (formerly AutoGen): The Open-Source AgentOS.Join us at: https://discord.gg/sNGSwQME3x",
    "topics": [
@@ -5216,7 +5267,7 @@
    ],
    "category": "Multi-Agent",
    "momentum": 69,
-   "rank": 153
+   "rank": 154
   },
   {
    "name": "cli-printing-press",
@@ -5225,12 +5276,12 @@
    "url": "https://github.com/mvanhorn/cli-printing-press",
    "owner": "mvanhorn",
    "owner_avatar": "https://avatars.githubusercontent.com/u/455140?v=4",
-   "stars": 5119,
-   "forks": 550,
+   "stars": 5121,
+   "forks": 551,
    "open_issues": 53,
    "language": "Go",
    "license": "MIT",
-   "pushed_at": "2026-12-13T17:33:47Z",
+   "pushed_at": "2026-12-16T18:16:43Z",
    "created_at": "2026-03-23T16:02:09Z",
    "description": "Every API has a secret identity. This finds it, absorbs every feature from every competing tool, then builds the GOAT CLI — designed for AI agents first, with SQLite sync, offline search, and compound insight commands.",
    "topics": [
@@ -5253,7 +5304,7 @@
    ],
    "category": "Agent Frameworks",
    "momentum": 69,
-   "rank": 154
+   "rank": 155
   },
   {
    "name": "SkillEvaluator",
@@ -5262,12 +5313,12 @@
    "url": "https://github.com/NVIDIA/SkillEvaluator",
    "owner": "NVIDIA",
    "owner_avatar": "https://avatars.githubusercontent.com/u/1728152?v=4",
-   "stars": 5010,
-   "forks": 475,
-   "open_issues": 32,
+   "stars": 5024,
+   "forks": 476,
+   "open_issues": 40,
    "language": "Python",
    "license": "Apache-2.0",
-   "pushed_at": "2026-12-16T03:46:44Z",
+   "pushed_at": "2026-12-16T19:38:00Z",
    "created_at": "2026-06-24T02:32:26Z",
    "description": "Multi-tier framework for evaluating AI agent skills and plugins with quality gates, security scanning, harness compatibility checks, semantic overlap detection, synthetic evaluation dataset generation, and live agent evaluation that measures how skills affect agent behavior. Ships reusable CI templates that bring every check to any repository.",
    "topics": [
@@ -5294,7 +5345,7 @@
    ],
    "category": "Agent Frameworks",
    "momentum": 69,
-   "rank": 155
+   "rank": 156
   },
   {
    "name": "mcp-context-forge",
@@ -5303,12 +5354,12 @@
    "url": "https://github.com/IBM/mcp-context-forge",
    "owner": "IBM",
    "owner_avatar": "https://avatars.githubusercontent.com/u/1459110?v=4",
-   "stars": 5009,
-   "forks": 1047,
-   "open_issues": 1106,
+   "stars": 5016,
+   "forks": 1050,
+   "open_issues": 1112,
    "language": "Python",
    "license": "Apache-2.0",
-   "pushed_at": "2026-12-15T18:39:43Z",
+   "pushed_at": "2026-12-16T10:56:06Z",
    "created_at": "2025-05-08T08:16:59Z",
    "description": "An AI Gateway, registry, and proxy that sits in front of any MCP, A2A, or REST/gRPC APIs, exposing a unified endpoint with centralized discovery, guardrails and management. Optimizes Agent & Tool calling, and supports plugins.",
    "topics": [
@@ -5335,7 +5386,7 @@
    ],
    "category": "Agent Frameworks",
    "momentum": 69,
-   "rank": 156
+   "rank": 157
   },
   {
    "name": "agenta",
@@ -5344,12 +5395,12 @@
    "url": "https://github.com/Agenta-AI/agenta",
    "owner": "Agenta-AI",
    "owner_avatar": "https://avatars.githubusercontent.com/u/127993667?v=4",
-   "stars": 4991,
-   "forks": 741,
-   "open_issues": 332,
+   "stars": 4996,
+   "forks": 740,
+   "open_issues": 330,
    "language": "TypeScript",
    "license": "NOASSERTION",
-   "pushed_at": "2026-12-15T21:11:54Z",
+   "pushed_at": "2026-12-16T17:24:38Z",
    "created_at": "2023-04-26T09:54:28Z",
    "description": "Agenta is a workspace where you and your team build agents and automations.",
    "topics": [
@@ -5376,7 +5427,7 @@
    ],
    "category": "Agent Frameworks",
    "momentum": 69,
-   "rank": 157
+   "rank": 158
   },
   {
    "name": "solace-agent-mesh",
@@ -5413,7 +5464,7 @@
    ],
    "category": "Agent Frameworks",
    "momentum": 69,
-   "rank": 158
+   "rank": 159
   },
   {
    "name": "OpenBitFun",
@@ -5422,12 +5473,12 @@
    "url": "https://github.com/openBitFun/OpenBitFun",
    "owner": "openBitFun",
    "owner_avatar": "https://avatars.githubusercontent.com/u/272396808?v=4",
-   "stars": 4807,
+   "stars": 4810,
    "forks": 334,
    "open_issues": 141,
    "language": "Rust",
    "license": "MIT",
-   "pushed_at": "2026-12-16T04:07:30Z",
+   "pushed_at": "2026-12-16T18:07:22Z",
    "created_at": "2026-02-02T09:52:10Z",
    "description": "OpenBitFun combines a high-performance agent runtime written in Rust with a polished desktop application. It pairs the depth of a Code Agent with open, general-purpose capabilities for work beyond software development.",
    "topics": [
@@ -5447,7 +5498,7 @@
    ],
    "category": "Agent Frameworks",
    "momentum": 69,
-   "rank": 159
+   "rank": 160
   },
   {
    "name": "koog",
@@ -5461,7 +5512,7 @@
    "open_issues": 268,
    "language": "Kotlin",
    "license": "Apache-2.0",
-   "pushed_at": "2026-12-15T00:13:26Z",
+   "pushed_at": "2026-12-16T11:03:10Z",
    "created_at": "2025-05-01T13:38:01Z",
    "description": "Koog is a JVM (Java and Kotlin) framework for building predictable, fault-tolerant and enterprise-ready AI agents across all platforms – from backend services to Android and iOS, JVM, and even in-browser environments. Koog is based on our AI products expertise and provides proven solutions for complex LLM and AI problems",
    "topics": [
@@ -5488,7 +5539,7 @@
    ],
    "category": "Agent Frameworks",
    "momentum": 69,
-   "rank": 160
+   "rank": 161
   },
   {
    "name": "agency-swarm",
@@ -5497,7 +5548,7 @@
    "url": "https://github.com/VRSEN/agency-swarm",
    "owner": "VRSEN",
    "owner_avatar": "https://avatars.githubusercontent.com/u/71930995?v=4",
-   "stars": 4655,
+   "stars": 4656,
    "forks": 1061,
    "open_issues": 6,
    "language": "Python",
@@ -5508,7 +5559,7 @@
    "topics": [],
    "category": "Multi-Agent",
    "momentum": 69,
-   "rank": 161
+   "rank": 162
   },
   {
    "name": "ruby_llm",
@@ -5518,8 +5569,8 @@
    "owner": "crmne",
    "owner_avatar": "https://avatars.githubusercontent.com/u/106617?v=4",
    "stars": 4540,
-   "forks": 557,
-   "open_issues": 5,
+   "forks": 559,
+   "open_issues": 6,
    "language": "Ruby",
    "license": "MIT",
    "pushed_at": "2026-12-16T02:05:16Z",
@@ -5549,7 +5600,7 @@
    ],
    "category": "Agent Frameworks",
    "momentum": 69,
-   "rank": 162
+   "rank": 163
   },
   {
    "name": "gptme",
@@ -5558,12 +5609,12 @@
    "url": "https://github.com/gptme/gptme",
    "owner": "gptme",
    "owner_avatar": "https://avatars.githubusercontent.com/u/157223935?v=4",
-   "stars": 4509,
-   "forks": 514,
-   "open_issues": 200,
+   "stars": 4510,
+   "forks": 515,
+   "open_issues": 188,
    "language": "Python",
    "license": "MIT",
-   "pushed_at": "2026-12-16T04:42:00Z",
+   "pushed_at": "2026-12-16T19:53:12Z",
    "created_at": "2023-03-24T16:25:01Z",
    "description": "Your agent in your terminal, equipped with local tools: writes code, uses the terminal, browses the web. Make your own persistent autonomous agent on top!",
    "topics": [
@@ -5590,7 +5641,7 @@
    ],
    "category": "Autonomous Agents",
    "momentum": 69,
-   "rank": 163
+   "rank": 164
   },
   {
    "name": "jarvis-registry",
@@ -5599,12 +5650,12 @@
    "url": "https://github.com/ascending-llc/jarvis-registry",
    "owner": "ascending-llc",
    "owner_avatar": "https://avatars.githubusercontent.com/u/53379549?v=4",
-   "stars": 4389,
-   "forks": 672,
-   "open_issues": 3,
+   "stars": 4400,
+   "forks": 673,
+   "open_issues": 4,
    "language": "Python",
    "license": "Apache-2.0",
-   "pushed_at": "2026-12-16T02:20:36Z",
+   "pushed_at": "2026-12-16T19:13:48Z",
    "created_at": "2025-10-04T01:52:24Z",
    "description": "Connect any AI copilot or autonomous agent to your enterprise tools — through a single, secure MCP/Agent gateway with built-in identity, access control, and full observability.",
    "topics": [
@@ -5617,47 +5668,38 @@
    ],
    "category": "Autonomous Agents",
    "momentum": 69,
-   "rank": 164
+   "rank": 165
   },
   {
-   "name": "pyod",
-   "full_name": "yzhao062/pyod",
-   "slug": "yzhao062-pyod",
-   "url": "https://github.com/yzhao062/pyod",
-   "owner": "yzhao062",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/15079146?v=4",
-   "stars": 10126,
-   "forks": 1528,
-   "open_issues": 219,
-   "language": "Python",
-   "license": "BSD-2-Clause",
-   "pushed_at": "2026-11-22T02:33:05Z",
-   "created_at": "2017-10-03T20:29:04Z",
-   "description": "A Python library for anomaly detection across tabular, time series, graph, text, image, and audio data. 60+ detectors, benchmark-backed ADEngine orchestration, and an agentic workflow for AI agents.",
+   "name": "hermes-workspace",
+   "full_name": "outsourc-e/hermes-workspace",
+   "slug": "outsourc-e-hermes-workspace",
+   "url": "https://github.com/outsourc-e/hermes-workspace",
+   "owner": "outsourc-e",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/201563152?v=4",
+   "stars": 6892,
+   "forks": 1054,
+   "open_issues": 213,
+   "language": "JavaScript",
+   "license": "MIT",
+   "pushed_at": "2026-12-04T22:03:49Z",
+   "created_at": "2026-03-16T03:53:28Z",
+   "description": "Native web workspace for Hermes Agent — chat, terminal, memory, skills, inspector. Free and MIT. From the maker of Aurora: https://getaurora.app",
    "topics": [
-    "agentic-ai",
-    "anomaly-detection",
-    "data-mining",
-    "data-science",
-    "deep-learning",
-    "foundation-models",
-    "fraud-detection",
-    "graph-anomaly-detection",
-    "image-anomaly-detection",
-    "machine-learning",
-    "multimodal",
-    "nlp-anomaly-detection",
-    "novelty-detection",
-    "out-of-distribution-detection",
-    "outlier-detection",
-    "outlier-ensembles",
-    "time-series",
-    "time-series-anomaly-detection",
-    "unsupervised-learning"
+    "agent-ui",
+    "ai-agents",
+    "ai-workspace",
+    "aurora",
+    "hackathon",
+    "hermes-agent",
+    "multi-agent",
+    "nous-research",
+    "react",
+    "typescript"
    ],
-   "category": "Orchestration",
+   "category": "Memory & State",
    "momentum": 68,
-   "rank": 165
+   "rank": 166
   },
   {
    "name": "youtu-agent",
@@ -5666,8 +5708,8 @@
    "url": "https://github.com/TencentCloudADP/youtu-agent",
    "owner": "TencentCloudADP",
    "owner_avatar": "https://avatars.githubusercontent.com/u/226510916?v=4",
-   "stars": 4637,
-   "forks": 494,
+   "stars": 4638,
+   "forks": 495,
    "open_issues": 100,
    "language": "Python",
    "license": "NOASSERTION",
@@ -5682,7 +5724,7 @@
    ],
    "category": "Agent Frameworks",
    "momentum": 68,
-   "rank": 166
+   "rank": 167
   },
   {
    "name": "holmesgpt",
@@ -5691,12 +5733,12 @@
    "url": "https://github.com/HolmesGPT/holmesgpt",
    "owner": "HolmesGPT",
    "owner_avatar": "https://avatars.githubusercontent.com/u/244508353?v=4",
-   "stars": 4146,
-   "forks": 642,
-   "open_issues": 525,
+   "stars": 4151,
+   "forks": 644,
+   "open_issues": 530,
    "language": "Python",
    "license": "Apache-2.0",
-   "pushed_at": "2026-12-15T10:48:14Z",
+   "pushed_at": "2026-12-16T18:06:16Z",
    "created_at": "2024-05-30T13:27:10Z",
    "description": "SRE Agent - CNCF Sandbox Project",
    "topics": [
@@ -5723,7 +5765,7 @@
    ],
    "category": "Agent Frameworks",
    "momentum": 68,
-   "rank": 167
+   "rank": 168
   },
   {
    "name": "OpenOutreach",
@@ -5732,7 +5774,7 @@
    "url": "https://github.com/eracle/OpenOutreach",
    "owner": "eracle",
    "owner_avatar": "https://avatars.githubusercontent.com/u/3613943?v=4",
-   "stars": 4051,
+   "stars": 4056,
    "forks": 714,
    "open_issues": 1,
    "language": "Python",
@@ -5764,7 +5806,7 @@
    ],
    "category": "Agent Frameworks",
    "momentum": 68,
-   "rank": 168
+   "rank": 169
   },
   {
    "name": "mirage",
@@ -5773,12 +5815,12 @@
    "url": "https://github.com/strukto-ai/mirage",
    "owner": "strukto-ai",
    "owner_avatar": "https://avatars.githubusercontent.com/u/248286111?v=4",
-   "stars": 4048,
+   "stars": 4049,
    "forks": 296,
-   "open_issues": 22,
+   "open_issues": 24,
    "language": "TypeScript",
    "license": "Apache-2.0",
-   "pushed_at": "2026-12-16T03:28:55Z",
+   "pushed_at": "2026-12-16T19:35:01Z",
    "created_at": "2026-05-06T17:00:48Z",
    "description": "A virtual terminal and virtual filesystem for AI agents. Mount S3, Google Drive, Slack, Gmail, GitHub and databases as files and run bash over them, in Python or TypeScript.",
    "topics": [
@@ -5805,7 +5847,7 @@
    ],
    "category": "Agent Frameworks",
    "momentum": 68,
-   "rank": 169
+   "rank": 170
   },
   {
    "name": "fast-agent",
@@ -5814,12 +5856,12 @@
    "url": "https://github.com/evalstate/fast-agent",
    "owner": "evalstate",
    "owner_avatar": "https://avatars.githubusercontent.com/u/1936278?v=4",
-   "stars": 4000,
-   "forks": 488,
-   "open_issues": 51,
+   "stars": 4002,
+   "forks": 490,
+   "open_issues": 53,
    "language": "Python",
    "license": "Apache-2.0",
-   "pushed_at": "2026-12-16T00:08:26Z",
+   "pushed_at": "2026-12-16T18:51:36Z",
    "created_at": "2025-01-18T20:39:51Z",
    "description": "Code, Build and Evaluate agents - excellent Model and Skills/MCP/ACP/A2A Support",
    "topics": [
@@ -5838,7 +5880,7 @@
    ],
    "category": "Agent Frameworks",
    "momentum": 68,
-   "rank": 170
+   "rank": 171
   },
   {
    "name": "Paper2Slides",
@@ -5847,8 +5889,8 @@
    "url": "https://github.com/HKUDS/Paper2Slides",
    "owner": "HKUDS",
    "owner_avatar": "https://avatars.githubusercontent.com/u/118165258?v=4",
-   "stars": 3880,
-   "forks": 479,
+   "stars": 3881,
+   "forks": 478,
    "open_issues": 21,
    "language": "Python",
    "license": "MIT",
@@ -5863,7 +5905,7 @@
    ],
    "category": "Agent Frameworks",
    "momentum": 68,
-   "rank": 171
+   "rank": 172
   },
   {
    "name": "llm-for-zotero",
@@ -5872,12 +5914,12 @@
    "url": "https://github.com/yilewang/llm-for-zotero",
    "owner": "yilewang",
    "owner_avatar": "https://avatars.githubusercontent.com/u/37648360?v=4",
-   "stars": 3764,
+   "stars": 3766,
    "forks": 229,
-   "open_issues": 239,
+   "open_issues": 238,
    "language": "TypeScript",
    "license": "AGPL-3.0",
-   "pushed_at": "2026-12-15T22:32:03Z",
+   "pushed_at": "2026-12-16T19:33:42Z",
    "created_at": "2026-01-29T00:13:12Z",
    "description": "An open-source research agent system for your Zotero library.",
    "topics": [
@@ -5893,7 +5935,7 @@
    ],
    "category": "Agent Frameworks",
    "momentum": 68,
-   "rank": 172
+   "rank": 173
   },
   {
    "name": "langroid",
@@ -5904,7 +5946,7 @@
    "owner_avatar": "https://avatars.githubusercontent.com/u/130325191?v=4",
    "stars": 4157,
    "forks": 444,
-   "open_issues": 52,
+   "open_issues": 53,
    "language": "Python",
    "license": "MIT",
    "pushed_at": "2026-12-07T14:37:12Z",
@@ -5932,7 +5974,42 @@
    ],
    "category": "Multi-Agent",
    "momentum": 67,
-   "rank": 173
+   "rank": 174
+  },
+  {
+   "name": "DecryptPrompt",
+   "full_name": "DSXiangLi/DecryptPrompt",
+   "slug": "dsxiangli-decryptprompt",
+   "url": "https://github.com/DSXiangLi/DecryptPrompt",
+   "owner": "DSXiangLi",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/37739462?v=4",
+   "stars": 3451,
+   "forks": 329,
+   "open_issues": 4,
+   "language": "",
+   "license": "",
+   "pushed_at": "2026-12-16T08:01:20Z",
+   "created_at": "2023-02-10T14:10:38Z",
+   "description": "总结Prompt&LLM论文，开源数据&模型，AIGC应用",
+   "topics": [
+    "aigc",
+    "chain-of-thought",
+    "chatgpt",
+    "demonstration",
+    "few-shot-learning",
+    "in-context-learning",
+    "instruction-tuning",
+    "llm",
+    "llm-agent",
+    "papers",
+    "prompt",
+    "prompt-engineering",
+    "prompt-tuning",
+    "zero-shot-learning"
+   ],
+   "category": "Agent Frameworks",
+   "momentum": 67,
+   "rank": 175
   },
   {
    "name": "itsaplan",
@@ -5941,12 +6018,12 @@
    "url": "https://github.com/croffasia/itsaplan",
    "owner": "croffasia",
    "owner_avatar": "https://avatars.githubusercontent.com/u/696180?v=4",
-   "stars": 3386,
-   "forks": 448,
-   "open_issues": 82,
+   "stars": 3389,
+   "forks": 449,
+   "open_issues": 83,
    "language": "TypeScript",
    "license": "AGPL-3.0",
-   "pushed_at": "2026-12-15T23:27:03Z",
+   "pushed_at": "2026-12-16T17:48:59Z",
    "created_at": "2026-07-14T22:24:55Z",
    "description": "⭐️⭐️⭐️ Open-source, self-hosted alternative to Linear and Plane. Project management and issue tracking where teams and AI agents work side by side to plan and ship products.",
    "topics": [
@@ -5973,7 +6050,7 @@
    ],
    "category": "Agent Frameworks",
    "momentum": 67,
-   "rank": 174
+   "rank": 176
   },
   {
    "name": "argent",
@@ -5982,12 +6059,12 @@
    "url": "https://github.com/software-mansion/argent",
    "owner": "software-mansion",
    "owner_avatar": "https://avatars.githubusercontent.com/u/56880679?v=4",
-   "stars": 3375,
+   "stars": 3378,
    "forks": 173,
-   "open_issues": 82,
+   "open_issues": 74,
    "language": "TypeScript",
    "license": "Apache-2.0",
-   "pushed_at": "2026-12-15T23:34:06Z",
+   "pushed_at": "2026-12-16T18:58:28Z",
    "created_at": "2026-02-23T15:38:39Z",
    "description": "AI agent toolkit for developing and testing iOS, Android, web, macOS, and TV apps. Drive UI, run E2E tests, and profile apps on simulators, emulators, and real devices—fast and token-efficient, via MCP or CLI.",
    "topics": [
@@ -6014,7 +6091,7 @@
    ],
    "category": "Agent Frameworks",
    "momentum": 67,
-   "rank": 175
+   "rank": 177
   },
   {
    "name": "boxlite",
@@ -6023,12 +6100,12 @@
    "url": "https://github.com/boxlite-ai/boxlite",
    "owner": "boxlite-ai",
    "owner_avatar": "https://avatars.githubusercontent.com/u/244449675?v=4",
-   "stars": 2766,
+   "stars": 2768,
    "forks": 262,
-   "open_issues": 605,
+   "open_issues": 585,
    "language": "TypeScript",
    "license": "Apache-2.0",
-   "pushed_at": "2026-12-16T04:44:18Z",
+   "pushed_at": "2026-12-16T17:18:16Z",
    "created_at": "2025-12-07T22:49:32Z",
    "description": "The micro-VM for AI agents — light enough to embed on your laptop, elastic enough to power an agentic cloud.",
    "topics": [
@@ -6044,7 +6121,7 @@
    ],
    "category": "Agent Frameworks",
    "momentum": 67,
-   "rank": 176
+   "rank": 178
   },
   {
    "name": "letta",
@@ -6053,7 +6130,7 @@
    "url": "https://github.com/letta-ai/letta",
    "owner": "letta-ai",
    "owner_avatar": "https://avatars.githubusercontent.com/u/177780362?v=4",
-   "stars": 25744,
+   "stars": 25748,
    "forks": 2707,
    "open_issues": 0,
    "language": "",
@@ -6069,7 +6146,7 @@
    ],
    "category": "Memory & State",
    "momentum": 66,
-   "rank": 177
+   "rank": 179
   },
   {
    "name": "qiushi-skill",
@@ -6078,7 +6155,7 @@
    "url": "https://github.com/HughYau/qiushi-skill",
    "owner": "HughYau",
    "owner_avatar": "https://avatars.githubusercontent.com/u/42570255?v=4",
-   "stars": 3999,
+   "stars": 4000,
    "forks": 299,
    "open_issues": 21,
    "language": "JavaScript",
@@ -6094,7 +6171,7 @@
    ],
    "category": "Agent Frameworks",
    "momentum": 66,
-   "rank": 178
+   "rank": 180
   },
   {
    "name": "chat-ollama",
@@ -6126,42 +6203,7 @@
    ],
    "category": "Agent Frameworks",
    "momentum": 66,
-   "rank": 179
-  },
-  {
-   "name": "DecryptPrompt",
-   "full_name": "DSXiangLi/DecryptPrompt",
-   "slug": "dsxiangli-decryptprompt",
-   "url": "https://github.com/DSXiangLi/DecryptPrompt",
-   "owner": "DSXiangLi",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/37739462?v=4",
-   "stars": 3450,
-   "forks": 326,
-   "open_issues": 2,
-   "language": "",
-   "license": "",
-   "pushed_at": "2026-12-09T23:56:56Z",
-   "created_at": "2023-02-10T14:10:38Z",
-   "description": "总结Prompt&LLM论文，开源数据&模型，AIGC应用",
-   "topics": [
-    "aigc",
-    "chain-of-thought",
-    "chatgpt",
-    "demonstration",
-    "few-shot-learning",
-    "in-context-learning",
-    "instruction-tuning",
-    "llm",
-    "llm-agent",
-    "papers",
-    "prompt",
-    "prompt-engineering",
-    "prompt-tuning",
-    "zero-shot-learning"
-   ],
-   "category": "Agent Frameworks",
-   "momentum": 66,
-   "rank": 180
+   "rank": 181
   },
   {
    "name": "Autonomous-Company",
@@ -6171,7 +6213,7 @@
    "owner": "MaxMiksa",
    "owner_avatar": "https://avatars.githubusercontent.com/u/195391698?v=4",
    "stars": 3236,
-   "forks": 506,
+   "forks": 507,
    "open_issues": 3,
    "language": "Python",
    "license": "MIT",
@@ -6192,7 +6234,7 @@
    ],
    "category": "Autonomous Agents",
    "momentum": 66,
-   "rank": 181
+   "rank": 182
   },
   {
    "name": "magic-context",
@@ -6201,12 +6243,12 @@
    "url": "https://github.com/cortexkit/magic-context",
    "owner": "cortexkit",
    "owner_avatar": "https://avatars.githubusercontent.com/u/271195168?v=4",
-   "stars": 2650,
-   "forks": 160,
-   "open_issues": 61,
+   "stars": 2657,
+   "forks": 161,
+   "open_issues": 65,
    "language": "TypeScript",
    "license": "MIT",
-   "pushed_at": "2026-12-15T11:40:01Z",
+   "pushed_at": "2026-12-16T19:56:15Z",
    "created_at": "2026-03-26T12:27:01Z",
    "description": "Unbounded context. Memory that manages itself. One session, for life. The hippocampus for coding agents, part of CortexKit.",
    "topics": [
@@ -6226,7 +6268,7 @@
    ],
    "category": "Memory & State",
    "momentum": 66,
-   "rank": 182
+   "rank": 183
   },
   {
    "name": "AssetOpsBench",
@@ -6235,9 +6277,9 @@
    "url": "https://github.com/ibm-opensource/AssetOpsBench",
    "owner": "ibm-opensource",
    "owner_avatar": "https://avatars.githubusercontent.com/u/357569261?v=4",
-   "stars": 2593,
-   "forks": 398,
-   "open_issues": 183,
+   "stars": 2594,
+   "forks": 400,
+   "open_issues": 184,
    "language": "Python",
    "license": "Apache-2.0",
    "pushed_at": "2026-12-15T13:20:55Z",
@@ -6255,7 +6297,7 @@
    ],
    "category": "Multi-Agent",
    "momentum": 66,
-   "rank": 183
+   "rank": 184
   },
   {
    "name": "VCPToolBox",
@@ -6293,7 +6335,7 @@
    ],
    "category": "Agent Frameworks",
    "momentum": 66,
-   "rank": 184
+   "rank": 185
   },
   {
    "name": "waku-agent",
@@ -6302,12 +6344,12 @@
    "url": "https://github.com/ShenSeanChen/waku-agent",
    "owner": "ShenSeanChen",
    "owner_avatar": "https://avatars.githubusercontent.com/u/33162434?v=4",
-   "stars": 2446,
-   "forks": 489,
-   "open_issues": 51,
+   "stars": 2449,
+   "forks": 490,
+   "open_issues": 49,
    "language": "Python",
    "license": "MIT",
-   "pushed_at": "2026-12-16T01:04:01Z",
+   "pushed_at": "2026-12-16T19:26:54Z",
    "created_at": "2026-07-10T12:20:50Z",
    "description": "Waku Agent is an open-source AI agent harness you own: loop, memory, evals, and an always-on layer (event inbox, timers, approvals, outbox), in code that stays readable.",
    "topics": [
@@ -6329,7 +6371,7 @@
    ],
    "category": "Memory & State",
    "momentum": 66,
-   "rank": 185
+   "rank": 186
   },
   {
    "name": "tinyfish-cookbook",
@@ -6338,12 +6380,12 @@
    "url": "https://github.com/tinyfish-io/tinyfish-cookbook",
    "owner": "tinyfish-io",
    "owner_avatar": "https://avatars.githubusercontent.com/u/119996419?v=4",
-   "stars": 2365,
+   "stars": 2368,
    "forks": 371,
    "open_issues": 85,
    "language": "TypeScript",
    "license": "MIT",
-   "pushed_at": "2026-12-15T23:16:03Z",
+   "pushed_at": "2026-12-16T19:10:57Z",
    "created_at": "2026-01-22T19:41:14Z",
    "description": "A collection of sample apps and recipes built with the TinyFish web agent. Open-source examples for you to learn & build!",
    "topics": [
@@ -6359,7 +6401,7 @@
    ],
    "category": "Agent Frameworks",
    "momentum": 66,
-   "rank": 186
+   "rank": 187
   },
   {
    "name": "forge",
@@ -6368,12 +6410,12 @@
    "url": "https://github.com/antoinezambelli/forge",
    "owner": "antoinezambelli",
    "owner_avatar": "https://avatars.githubusercontent.com/u/2261593?v=4",
-   "stars": 2274,
+   "stars": 2281,
    "forks": 170,
-   "open_issues": 4,
+   "open_issues": 5,
    "language": "Python",
    "license": "MIT",
-   "pushed_at": "2026-12-15T15:18:53Z",
+   "pushed_at": "2026-12-16T14:26:06Z",
    "created_at": "2026-02-16T16:59:06Z",
    "description": "A Python framework for self-hosted LLM tool-calling and multi-step agentic workflows",
    "topics": [
@@ -6391,7 +6433,7 @@
    ],
    "category": "Orchestration",
    "momentum": 66,
-   "rank": 187
+   "rank": 188
   },
   {
    "name": "VideoAgent",
@@ -6400,12 +6442,12 @@
    "url": "https://github.com/HKUDS/VideoAgent",
    "owner": "HKUDS",
    "owner_avatar": "https://avatars.githubusercontent.com/u/118165258?v=4",
-   "stars": 2237,
-   "forks": 274,
-   "open_issues": 15,
+   "stars": 2239,
+   "forks": 275,
+   "open_issues": 19,
    "language": "Python",
    "license": "MIT",
-   "pushed_at": "2026-12-15T12:02:11Z",
+   "pushed_at": "2026-12-16T05:24:59Z",
    "created_at": "2025-07-16T11:35:25Z",
    "description": "[EMNLP2026] \"VideoAgent: All-in-One Agentic Framework for Video Understanding and Editing, and Remaking\"",
    "topics": [
@@ -6420,7 +6462,7 @@
    ],
    "category": "Agent Frameworks",
    "momentum": 66,
-   "rank": 188
+   "rank": 189
   },
   {
    "name": "neuron-ai",
@@ -6429,12 +6471,12 @@
    "url": "https://github.com/neuron-core/neuron-ai",
    "owner": "neuron-core",
    "owner_avatar": "https://avatars.githubusercontent.com/u/230101083?v=4",
-   "stars": 2205,
+   "stars": 2207,
    "forks": 263,
-   "open_issues": 7,
+   "open_issues": 6,
    "language": "PHP",
    "license": "MIT",
-   "pushed_at": "2026-12-15T17:44:01Z",
+   "pushed_at": "2026-12-16T19:01:10Z",
    "created_at": "2025-03-02T15:35:21Z",
    "description": "The Agentic Framework of the PHP ecosystem to build production-ready AI driven applications. Connect components (LLMs, Tools, vector DBs, memory) to agents that interact with your data and UI.",
    "topics": [
@@ -6451,7 +6493,7 @@
    ],
    "category": "Memory & State",
    "momentum": 66,
-   "rank": 189
+   "rank": 190
   },
   {
    "name": "InferenceX",
@@ -6460,12 +6502,12 @@
    "url": "https://github.com/SemiAnalysisAI/InferenceX",
    "owner": "SemiAnalysisAI",
    "owner_avatar": "https://avatars.githubusercontent.com/u/220526329?v=4",
-   "stars": 2195,
-   "forks": 411,
-   "open_issues": 145,
+   "stars": 2200,
+   "forks": 412,
+   "open_issues": 156,
    "language": "Python",
    "license": "Apache-2.0",
-   "pushed_at": "2026-12-16T04:37:39Z",
+   "pushed_at": "2026-12-16T19:51:55Z",
    "created_at": "2025-07-12T20:07:46Z",
    "description": "Open Source AI Accelerator Research Platform Standard / 开源推理研究平台",
    "topics": [
@@ -6490,47 +6532,6 @@
    ],
    "category": "Agent Frameworks",
    "momentum": 66,
-   "rank": 190
-  },
-  {
-   "name": "agent-squad",
-   "full_name": "2FastLabs/agent-squad",
-   "slug": "2fastlabs-agent-squad",
-   "url": "https://github.com/2FastLabs/agent-squad",
-   "owner": "2FastLabs",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/215317808?v=4",
-   "stars": 7811,
-   "forks": 751,
-   "open_issues": 141,
-   "language": "Python",
-   "license": "Apache-2.0",
-   "pushed_at": "2026-11-11T10:44:50Z",
-   "created_at": "2024-07-23T12:48:30Z",
-   "description": "Flexible and powerful framework for managing multiple AI agents and handling complex conversations",
-   "topics": [
-    "agentic-ai",
-    "agents",
-    "ai-agents",
-    "ai-agents-framework",
-    "anthropic",
-    "anthropic-claude",
-    "aws",
-    "aws-bedrock",
-    "aws-cdk",
-    "aws-lambda",
-    "chatbot",
-    "framework",
-    "generative-ai",
-    "machine-learning",
-    "openai",
-    "openaiapi",
-    "orchestrator",
-    "python",
-    "serverless",
-    "typescript"
-   ],
-   "category": "Agent Frameworks",
-   "momentum": 65,
    "rank": 191
   },
   {
@@ -6621,8 +6622,8 @@
    "url": "https://github.com/Owl-Listener/designer-skills",
    "owner": "Owl-Listener",
    "owner_avatar": "https://avatars.githubusercontent.com/u/200631076?v=4",
-   "stars": 3716,
-   "forks": 474,
+   "stars": 3726,
+   "forks": 475,
    "open_issues": 11,
    "language": "Markdown",
    "license": "MIT",
@@ -6646,43 +6647,14 @@
    "rank": 195
   },
   {
-   "name": "ai",
-   "full_name": "stripe/ai",
-   "slug": "stripe-ai",
-   "url": "https://github.com/stripe/ai",
-   "owner": "stripe",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/856813?v=4",
-   "stars": 2136,
-   "forks": 408,
-   "open_issues": 40,
-   "language": "JavaScript",
-   "license": "MIT",
-   "pushed_at": "2026-12-15T16:17:47Z",
-   "created_at": "2024-11-11T17:13:41Z",
-   "description": "One-stop shop for building AI-powered products and businesses with Stripe.",
-   "topics": [
-    "ai",
-    "gemini-cli-extension",
-    "llm",
-    "llm-agents",
-    "mcp",
-    "python",
-    "typescript",
-    "workflows"
-   ],
-   "category": "Agent Frameworks",
-   "momentum": 65,
-   "rank": 196
-  },
-  {
    "name": "easy-stock",
    "full_name": "jundizhou/easy-stock",
    "slug": "jundizhou-easy-stock",
    "url": "https://github.com/jundizhou/easy-stock",
    "owner": "jundizhou",
    "owner_avatar": "https://avatars.githubusercontent.com/u/92794317?v=4",
-   "stars": 2134,
-   "forks": 257,
+   "stars": 2142,
+   "forks": 258,
    "open_issues": 11,
    "language": "Go",
    "license": "NOASSERTION",
@@ -6713,6 +6685,35 @@
    ],
    "category": "Agent Frameworks",
    "momentum": 65,
+   "rank": 196
+  },
+  {
+   "name": "ai",
+   "full_name": "stripe/ai",
+   "slug": "stripe-ai",
+   "url": "https://github.com/stripe/ai",
+   "owner": "stripe",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/856813?v=4",
+   "stars": 2137,
+   "forks": 409,
+   "open_issues": 43,
+   "language": "JavaScript",
+   "license": "MIT",
+   "pushed_at": "2026-12-16T16:42:29Z",
+   "created_at": "2024-11-11T17:13:41Z",
+   "description": "One-stop shop for building AI-powered products and businesses with Stripe.",
+   "topics": [
+    "ai",
+    "gemini-cli-extension",
+    "llm",
+    "llm-agents",
+    "mcp",
+    "python",
+    "typescript",
+    "workflows"
+   ],
+   "category": "Agent Frameworks",
+   "momentum": 65,
    "rank": 197
   },
   {
@@ -6727,7 +6728,7 @@
    "open_issues": 44,
    "language": "Python",
    "license": "Apache-2.0",
-   "pushed_at": "2026-12-15T10:09:45Z",
+   "pushed_at": "2026-12-16T09:03:25Z",
    "created_at": "2026-05-29T17:25:11Z",
    "description": "AI-native agent harness for coding workflows by python: multi-model LLM orchestration, stateful sessions, tool governance,   traceable delivery, and provider routing for GPT, Claude, DeepSeek, Qwen, Kimi, GLM, and MiniMax.",
    "topics": [
@@ -6763,12 +6764,12 @@
    "url": "https://github.com/msoedov/agentic_security",
    "owner": "msoedov",
    "owner_avatar": "https://avatars.githubusercontent.com/u/1958116?v=4",
-   "stars": 2072,
-   "forks": 345,
+   "stars": 2074,
+   "forks": 346,
    "open_issues": 42,
    "language": "Python",
    "license": "Apache-2.0",
-   "pushed_at": "2026-12-14T16:09:55Z",
+   "pushed_at": "2026-12-16T10:42:48Z",
    "created_at": "2024-04-11T17:18:54Z",
    "description": "Agentic LLM Vulnerability Scanner / AI red teaming kit 🧪",
    "topics": [
@@ -6798,9 +6799,9 @@
    "url": "https://github.com/0sec-labs/0security",
    "owner": "0sec-labs",
    "owner_avatar": "https://avatars.githubusercontent.com/u/274613126?v=4",
-   "stars": 1940,
-   "forks": 291,
-   "open_issues": 58,
+   "stars": 1954,
+   "forks": 295,
+   "open_issues": 60,
    "language": "TypeScript",
    "license": "Apache-2.0",
    "pushed_at": "2026-12-16T02:28:16Z",
@@ -6876,12 +6877,12 @@
    "url": "https://github.com/HaD0Yun/CozyClay",
    "owner": "HaD0Yun",
    "owner_avatar": "https://avatars.githubusercontent.com/u/102889891?v=4",
-   "stars": 1889,
-   "forks": 226,
+   "stars": 1905,
+   "forks": 228,
    "open_issues": 9,
    "language": "JavaScript",
    "license": "AGPL-3.0",
-   "pushed_at": "2026-12-16T00:00:58Z",
+   "pushed_at": "2026-12-16T17:36:37Z",
    "created_at": "2026-07-28T19:57:47Z",
    "description": "Open source previs software in the browser: block a scene, pose characters, author camera moves and cuts, then take the same shots to an AI video model.",
    "topics": [
@@ -6978,8 +6979,8 @@
    "url": "https://github.com/google-antigravity/antigravity-sdk-python",
    "owner": "google-antigravity",
    "owner_avatar": "https://avatars.githubusercontent.com/u/242056456?v=4",
-   "stars": 4604,
-   "forks": 1776,
+   "stars": 4612,
+   "forks": 1778,
    "open_issues": 39,
    "language": "Python",
    "license": "Apache-2.0",
@@ -7002,43 +7003,15 @@
    "rank": 205
   },
   {
-   "name": "AutoSci",
-   "full_name": "PKU-DAIR/AutoSci",
-   "slug": "pku-dair-autosci",
-   "url": "https://github.com/PKU-DAIR/AutoSci",
-   "owner": "PKU-DAIR",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/84067482?v=4",
-   "stars": 1753,
-   "forks": 221,
-   "open_issues": 1,
-   "language": "Python",
-   "license": "MIT",
-   "pushed_at": "2026-12-14T09:03:29Z",
-   "created_at": "2026-04-09T14:10:46Z",
-   "description": "AutoSci: Your Personal Research Agent — an AI partner that remembers all of your research. (https://autosci.pkudair.site | arXiv:2605.31468)",
-   "topics": [
-    "ai-for-science",
-    "latex",
-    "llm-agent",
-    "paper-writing",
-    "pku-dair",
-    "research-agent",
-    "scientific-research"
-   ],
-   "category": "Agent Frameworks",
-   "momentum": 64,
-   "rank": 206
-  },
-  {
    "name": "best-of-Agent-Harnesses",
    "full_name": "RyanAlberts/best-of-Agent-Harnesses",
    "slug": "ryanalberts-best-of-agent-harnesses",
    "url": "https://github.com/RyanAlberts/best-of-Agent-Harnesses",
    "owner": "RyanAlberts",
    "owner_avatar": "https://avatars.githubusercontent.com/u/25306145?v=4",
-   "stars": 1752,
+   "stars": 1760,
    "forks": 121,
-   "open_issues": 57,
+   "open_issues": 60,
    "language": "Python",
    "license": "CC-BY-SA-4.0",
    "pushed_at": "2026-12-14T04:51:43Z",
@@ -7068,6 +7041,34 @@
    ],
    "category": "Collections",
    "momentum": 64,
+   "rank": 206
+  },
+  {
+   "name": "AutoSci",
+   "full_name": "PKU-DAIR/AutoSci",
+   "slug": "pku-dair-autosci",
+   "url": "https://github.com/PKU-DAIR/AutoSci",
+   "owner": "PKU-DAIR",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/84067482?v=4",
+   "stars": 1753,
+   "forks": 221,
+   "open_issues": 1,
+   "language": "Python",
+   "license": "MIT",
+   "pushed_at": "2026-12-14T09:03:29Z",
+   "created_at": "2026-04-09T14:10:46Z",
+   "description": "AutoSci: Your Personal Research Agent — an AI partner that remembers all of your research. (https://autosci.pkudair.site | arXiv:2605.31468)",
+   "topics": [
+    "ai-for-science",
+    "latex",
+    "llm-agent",
+    "paper-writing",
+    "pku-dair",
+    "research-agent",
+    "scientific-research"
+   ],
+   "category": "Agent Frameworks",
+   "momentum": 64,
    "rank": 207
   },
   {
@@ -7078,7 +7079,7 @@
    "owner": "AgentEra",
    "owner_avatar": "https://avatars.githubusercontent.com/u/166619290?v=4",
    "stars": 1680,
-   "forks": 188,
+   "forks": 189,
    "open_issues": 20,
    "language": "Python",
    "license": "Apache-2.0",
@@ -7118,11 +7119,11 @@
    "owner": "Mirascope",
    "owner_avatar": "https://avatars.githubusercontent.com/u/153858533?v=4",
    "stars": 1541,
-   "forks": 177,
-   "open_issues": 43,
+   "forks": 178,
+   "open_issues": 45,
    "language": "Python",
    "license": "MIT",
-   "pushed_at": "2026-12-16T00:22:36Z",
+   "pushed_at": "2026-12-16T08:17:28Z",
    "created_at": "2023-12-05T01:22:34Z",
    "description": "The LLM Anti-Framework",
    "topics": [
@@ -7145,8 +7146,8 @@
    "url": "https://github.com/browser-act/skills",
    "owner": "browser-act",
    "owner_avatar": "https://avatars.githubusercontent.com/u/255086931?v=4",
-   "stars": 6455,
-   "forks": 359,
+   "stars": 6456,
+   "forks": 360,
    "open_issues": 12,
    "language": "Python",
    "license": "MIT",
@@ -7186,8 +7187,8 @@
    "url": "https://github.com/didilili/ai-agents-from-zero",
    "owner": "didilili",
    "owner_avatar": "https://avatars.githubusercontent.com/u/49889928?v=4",
-   "stars": 6407,
-   "forks": 893,
+   "stars": 6419,
+   "forks": 895,
    "open_issues": 18,
    "language": "Python",
    "license": "MIT",
@@ -7224,7 +7225,7 @@
    "url": "https://github.com/stanford-iris-lab/meta-harness",
    "owner": "stanford-iris-lab",
    "owner_avatar": "https://avatars.githubusercontent.com/u/63766302?v=4",
-   "stars": 1889,
+   "stars": 1894,
    "forks": 185,
    "open_issues": 13,
    "language": "Python",
@@ -7241,15 +7242,56 @@
    "rank": 212
   },
   {
+   "name": "ongrid",
+   "full_name": "ongridio/ongrid",
+   "slug": "ongridio-ongrid",
+   "url": "https://github.com/ongridio/ongrid",
+   "owner": "ongridio",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/132994540?v=4",
+   "stars": 1342,
+   "forks": 297,
+   "open_issues": 105,
+   "language": "Go",
+   "license": "AGPL-3.0",
+   "pushed_at": "2026-12-16T03:17:47Z",
+   "created_at": "2026-05-23T16:16:44Z",
+   "description": "An ops AI Agent that understands your infrastructure, finds the root cause, and fixes it — right from Slack, Telegram, Lark or DingTalk.",
+   "topics": [
+    "ai-agents",
+    "aiops",
+    "alerting",
+    "chatops",
+    "devops",
+    "golang",
+    "grafana",
+    "incident-response",
+    "kubernetes",
+    "llm",
+    "llm-agent",
+    "mcp",
+    "monitoring",
+    "observability",
+    "opentelemetry",
+    "prometheus",
+    "rag",
+    "root-cause-analysis",
+    "self-hosted",
+    "sre"
+   ],
+   "category": "Agent Frameworks",
+   "momentum": 63,
+   "rank": 213
+  },
+  {
    "name": "Memori",
    "full_name": "MemoriLabs/Memori",
    "slug": "memorilabs-memori",
    "url": "https://github.com/MemoriLabs/Memori",
    "owner": "MemoriLabs",
    "owner_avatar": "https://avatars.githubusercontent.com/u/239418677?v=4",
-   "stars": 18605,
-   "forks": 4571,
-   "open_issues": 67,
+   "stars": 18631,
+   "forks": 4592,
+   "open_issues": 68,
    "language": "Python",
    "license": "NOASSERTION",
    "pushed_at": "2026-10-03T01:33:14Z",
@@ -7277,7 +7319,126 @@
    ],
    "category": "Memory & State",
    "momentum": 62,
-   "rank": 213
+   "rank": 214
+  },
+  {
+   "name": "dynamiq",
+   "full_name": "dynamiq-ai/dynamiq",
+   "slug": "dynamiq-ai-dynamiq",
+   "url": "https://github.com/dynamiq-ai/dynamiq",
+   "owner": "dynamiq-ai",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/151867818?v=4",
+   "stars": 1073,
+   "forks": 166,
+   "open_issues": 29,
+   "language": "Python",
+   "license": "Apache-2.0",
+   "pushed_at": "2026-12-15T10:59:25Z",
+   "created_at": "2024-09-26T10:20:26Z",
+   "description": "Dynamiq is an orchestration framework for agentic AI and LLM applications",
+   "topics": [
+    "agents",
+    "ai",
+    "generative-ai",
+    "gpt",
+    "llm",
+    "llmops",
+    "rag"
+   ],
+   "category": "Orchestration",
+   "momentum": 62,
+   "rank": 215
+  },
+  {
+   "name": "CUAWright",
+   "full_name": "microsoft/CUAWright",
+   "slug": "microsoft-cuawright",
+   "url": "https://github.com/microsoft/CUAWright",
+   "owner": "microsoft",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/6154722?v=4",
+   "stars": 6123,
+   "forks": 396,
+   "open_issues": 55,
+   "language": "Python",
+   "license": "MIT",
+   "pushed_at": "2026-10-27T03:03:47Z",
+   "created_at": "2026-04-08T01:48:09Z",
+   "description": "A simple SWE-style browser+desktop agent framework that achieves SOTA results on long-horizon CUA tasks",
+   "topics": [],
+   "category": "Agent Frameworks",
+   "momentum": 61,
+   "rank": 216
+  },
+  {
+   "name": "DeepAnalyze",
+   "full_name": "ruc-datalab/DeepAnalyze",
+   "slug": "ruc-datalab-deepanalyze",
+   "url": "https://github.com/ruc-datalab/DeepAnalyze",
+   "owner": "ruc-datalab",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/76154266?v=4",
+   "stars": 4880,
+   "forks": 756,
+   "open_issues": 27,
+   "language": "Python",
+   "license": "MIT",
+   "pushed_at": "2026-11-02T13:47:42Z",
+   "created_at": "2025-10-11T11:19:21Z",
+   "description": "DeepAnalyze is the first agentic LLM for autonomous data science. 🎈你的AI数据分析师，自动分析大量数据，一键生成专业分析报告！",
+   "topics": [
+    "agent",
+    "agentic",
+    "agentic-ai",
+    "ai",
+    "ai-scientist",
+    "chatbot",
+    "data",
+    "data-analysis",
+    "data-engineering",
+    "data-science",
+    "data-visualization",
+    "database",
+    "deep-research",
+    "jupyter",
+    "llm",
+    "open-source",
+    "python",
+    "python-programming",
+    "qwen",
+    "science"
+   ],
+   "category": "Autonomous Agents",
+   "momentum": 61,
+   "rank": 217
+  },
+  {
+   "name": "liteflow",
+   "full_name": "dromara/liteflow",
+   "slug": "dromara-liteflow",
+   "url": "https://github.com/dromara/liteflow",
+   "owner": "dromara",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/41095225?v=4",
+   "stars": 3928,
+   "forks": 528,
+   "open_issues": 69,
+   "language": "Java",
+   "license": "Apache-2.0",
+   "pushed_at": "2026-11-07T17:22:44Z",
+   "created_at": "2020-03-25T16:49:22Z",
+   "description": "Lightweight, fast, stable, programmable component-based rule engine — where AI Agents orchestrate just like ordinary components. Uniquely designed DSL: component reuse, sync/async & dynamic orchestration, multi-language scripting, nested rules, hot deployment and smooth refresh. If you can orchestrate LiteFlow, you can orchestrate AI.",
+   "topics": [
+    "ai-agent",
+    "ai-agents",
+    "component",
+    "dsl",
+    "flow-engine",
+    "hot-reload",
+    "java-rule",
+    "java-rule-engine",
+    "rule-engine"
+   ],
+   "category": "Orchestration",
+   "momentum": 61,
+   "rank": 218
   },
   {
    "name": "Vibe-Skills",
@@ -7317,159 +7478,6 @@
     "workflow-automation"
    ],
    "category": "Orchestration",
-   "momentum": 62,
-   "rank": 214
-  },
-  {
-   "name": "dynamiq",
-   "full_name": "dynamiq-ai/dynamiq",
-   "slug": "dynamiq-ai-dynamiq",
-   "url": "https://github.com/dynamiq-ai/dynamiq",
-   "owner": "dynamiq-ai",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/151867818?v=4",
-   "stars": 1073,
-   "forks": 164,
-   "open_issues": 27,
-   "language": "Python",
-   "license": "Apache-2.0",
-   "pushed_at": "2026-12-15T10:59:25Z",
-   "created_at": "2024-09-26T10:20:26Z",
-   "description": "Dynamiq is an orchestration framework for agentic AI and LLM applications",
-   "topics": [
-    "agents",
-    "ai",
-    "generative-ai",
-    "gpt",
-    "llm",
-    "llmops",
-    "rag"
-   ],
-   "category": "Orchestration",
-   "momentum": 62,
-   "rank": 215
-  },
-  {
-   "name": "edict",
-   "full_name": "cft0808/edict",
-   "slug": "cft0808-edict",
-   "url": "https://github.com/cft0808/edict",
-   "owner": "cft0808",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/41196455?v=4",
-   "stars": 17169,
-   "forks": 1780,
-   "open_issues": 18,
-   "language": "Python",
-   "license": "MIT",
-   "pushed_at": "2026-09-28T02:33:22Z",
-   "created_at": "2026-02-23T14:35:04Z",
-   "description": "🏛️ 三省六部制 · OpenClaw Multi-Agent Orchestration System — 9 specialized AI agents with real-time dashboard, model config, and full audit trails",
-   "topics": [
-    "ai-agents",
-    "ai-orchestration",
-    "autonomous-agents",
-    "claude",
-    "dashboard",
-    "kanban",
-    "llm",
-    "multi-agent",
-    "openai",
-    "openclaw",
-    "orchestration",
-    "python",
-    "workflow-automation"
-   ],
-   "category": "Multi-Agent",
-   "momentum": 61,
-   "rank": 216
-  },
-  {
-   "name": "CUAWright",
-   "full_name": "microsoft/CUAWright",
-   "slug": "microsoft-cuawright",
-   "url": "https://github.com/microsoft/CUAWright",
-   "owner": "microsoft",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/6154722?v=4",
-   "stars": 6124,
-   "forks": 396,
-   "open_issues": 55,
-   "language": "Python",
-   "license": "MIT",
-   "pushed_at": "2026-10-27T03:03:47Z",
-   "created_at": "2026-04-08T01:48:09Z",
-   "description": "A simple SWE-style browser+desktop agent framework that achieves SOTA results on long-horizon CUA tasks",
-   "topics": [],
-   "category": "Agent Frameworks",
-   "momentum": 61,
-   "rank": 217
-  },
-  {
-   "name": "DeepAnalyze",
-   "full_name": "ruc-datalab/DeepAnalyze",
-   "slug": "ruc-datalab-deepanalyze",
-   "url": "https://github.com/ruc-datalab/DeepAnalyze",
-   "owner": "ruc-datalab",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/76154266?v=4",
-   "stars": 4878,
-   "forks": 757,
-   "open_issues": 27,
-   "language": "Python",
-   "license": "MIT",
-   "pushed_at": "2026-11-02T13:47:42Z",
-   "created_at": "2025-10-11T11:19:21Z",
-   "description": "DeepAnalyze is the first agentic LLM for autonomous data science. 🎈你的AI数据分析师，自动分析大量数据，一键生成专业分析报告！",
-   "topics": [
-    "agent",
-    "agentic",
-    "agentic-ai",
-    "ai",
-    "ai-scientist",
-    "chatbot",
-    "data",
-    "data-analysis",
-    "data-engineering",
-    "data-science",
-    "data-visualization",
-    "database",
-    "deep-research",
-    "jupyter",
-    "llm",
-    "open-source",
-    "python",
-    "python-programming",
-    "qwen",
-    "science"
-   ],
-   "category": "Autonomous Agents",
-   "momentum": 61,
-   "rank": 218
-  },
-  {
-   "name": "liteflow",
-   "full_name": "dromara/liteflow",
-   "slug": "dromara-liteflow",
-   "url": "https://github.com/dromara/liteflow",
-   "owner": "dromara",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/41095225?v=4",
-   "stars": 3928,
-   "forks": 528,
-   "open_issues": 69,
-   "language": "Java",
-   "license": "Apache-2.0",
-   "pushed_at": "2026-11-07T17:22:44Z",
-   "created_at": "2020-03-25T16:49:22Z",
-   "description": "Lightweight, fast, stable, programmable component-based rule engine — where AI Agents orchestrate just like ordinary components. Uniquely designed DSL: component reuse, sync/async & dynamic orchestration, multi-language scripting, nested rules, hot deployment and smooth refresh. If you can orchestrate LiteFlow, you can orchestrate AI.",
-   "topics": [
-    "ai-agent",
-    "ai-agents",
-    "component",
-    "dsl",
-    "flow-engine",
-    "hot-reload",
-    "java-rule",
-    "java-rule-engine",
-    "rule-engine"
-   ],
-   "category": "Orchestration",
    "momentum": 61,
    "rank": 219
   },
@@ -7480,7 +7488,7 @@
    "url": "https://github.com/Zyrexnn/Cybermes",
    "owner": "Zyrexnn",
    "owner_avatar": "https://avatars.githubusercontent.com/u/177414770?v=4",
-   "stars": 1112,
+   "stars": 1113,
    "forks": 190,
    "open_issues": 19,
    "language": "Python",
@@ -7515,6 +7523,40 @@
    "rank": 220
   },
   {
+   "name": "edict",
+   "full_name": "cft0808/edict",
+   "slug": "cft0808-edict",
+   "url": "https://github.com/cft0808/edict",
+   "owner": "cft0808",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/41196455?v=4",
+   "stars": 17172,
+   "forks": 1781,
+   "open_issues": 18,
+   "language": "Python",
+   "license": "MIT",
+   "pushed_at": "2026-09-28T02:33:22Z",
+   "created_at": "2026-02-23T14:35:04Z",
+   "description": "🏛️ 三省六部制 · OpenClaw Multi-Agent Orchestration System — 9 specialized AI agents with real-time dashboard, model config, and full audit trails",
+   "topics": [
+    "ai-agents",
+    "ai-orchestration",
+    "autonomous-agents",
+    "claude",
+    "dashboard",
+    "kanban",
+    "llm",
+    "multi-agent",
+    "openai",
+    "openclaw",
+    "orchestration",
+    "python",
+    "workflow-automation"
+   ],
+   "category": "Multi-Agent",
+   "momentum": 60,
+   "rank": 221
+  },
+  {
    "name": "magentic",
    "full_name": "jackmpcollins/magentic",
    "slug": "jackmpcollins-magentic",
@@ -7522,8 +7564,8 @@
    "owner": "jackmpcollins",
    "owner_avatar": "https://avatars.githubusercontent.com/u/6640905?v=4",
    "stars": 2429,
-   "forks": 134,
-   "open_issues": 87,
+   "forks": 136,
+   "open_issues": 88,
    "language": "Python",
    "license": "MIT",
    "pushed_at": "2026-11-13T10:13:53Z",
@@ -7547,7 +7589,7 @@
    ],
    "category": "Agent Frameworks",
    "momentum": 60,
-   "rank": 221
+   "rank": 222
   },
   {
    "name": "dsh-anchored-standard",
@@ -7572,7 +7614,7 @@
    ],
    "category": "Agent Frameworks",
    "momentum": 58,
-   "rank": 222
+   "rank": 223
   },
   {
    "name": "RAGEN",
@@ -7599,7 +7641,7 @@
    ],
    "category": "Agent Frameworks",
    "momentum": 58,
-   "rank": 223
+   "rank": 224
   },
   {
    "name": "FAROS",
@@ -7640,7 +7682,7 @@
    ],
    "category": "Orchestration",
    "momentum": 57,
-   "rank": 224
+   "rank": 225
   },
   {
    "name": "agentUniverse",
@@ -7670,7 +7712,7 @@
    ],
    "category": "Multi-Agent",
    "momentum": 57,
-   "rank": 225
+   "rank": 226
   },
   {
    "name": "agi",
@@ -7680,7 +7722,7 @@
    "owner": "hyperspaceai",
    "owner_avatar": "https://avatars.githubusercontent.com/u/12701374?v=4",
    "stars": 2103,
-   "forks": 247,
+   "forks": 246,
    "open_issues": 24,
    "language": "JavaScript",
    "license": "MIT",
@@ -7703,7 +7745,7 @@
    ],
    "category": "Multi-Agent",
    "momentum": 55,
-   "rank": 226
+   "rank": 227
   },
   {
    "name": "AutoResearchClaw",
@@ -7712,9 +7754,9 @@
    "url": "https://github.com/aiming-lab/AutoResearchClaw",
    "owner": "aiming-lab",
    "owner_avatar": "https://avatars.githubusercontent.com/u/186755503?v=4",
-   "stars": 15092,
-   "forks": 1737,
-   "open_issues": 28,
+   "stars": 15093,
+   "forks": 1738,
+   "open_issues": 29,
    "language": "Python",
    "license": "MIT",
    "pushed_at": "2026-08-19T03:35:13Z",
@@ -7733,7 +7775,7 @@
    ],
    "category": "Autonomous Agents",
    "momentum": 53,
-   "rank": 227
+   "rank": 228
   },
   {
    "name": "T3MP3ST",
@@ -7742,8 +7784,8 @@
    "url": "https://github.com/elder-plinius/T3MP3ST",
    "owner": "elder-plinius",
    "owner_avatar": "https://avatars.githubusercontent.com/u/133052465?v=4",
-   "stars": 7266,
-   "forks": 1526,
+   "stars": 7279,
+   "forks": 1530,
    "open_issues": 18,
    "language": "TypeScript",
    "license": "AGPL-3.0",
@@ -7759,40 +7801,6 @@
    ],
    "category": "Multi-Agent",
    "momentum": 53,
-   "rank": 228
-  },
-  {
-   "name": "ComfyUI-Copilot",
-   "full_name": "ATH-MaaS/ComfyUI-Copilot",
-   "slug": "ath-maas-comfyui-copilot",
-   "url": "https://github.com/ATH-MaaS/ComfyUI-Copilot",
-   "owner": "ATH-MaaS",
-   "owner_avatar": "https://avatars.githubusercontent.com/u/172576026?v=4",
-   "stars": 5615,
-   "forks": 374,
-   "open_issues": 54,
-   "language": "TypeScript",
-   "license": "MIT",
-   "pushed_at": "2026-09-11T02:19:06Z",
-   "created_at": "2025-02-14T09:02:28Z",
-   "description": "An AI-powered custom node for ComfyUI designed to enhance workflow automation and provide intelligent assistance",
-   "topics": [
-    "agent",
-    "ai",
-    "comfy-ui",
-    "comfyui",
-    "comfyui-nodes",
-    "copilot",
-    "deepseek",
-    "deepseek-v3",
-    "flux",
-    "gpt-4",
-    "llm-agent",
-    "rag",
-    "stable-diffusion"
-   ],
-   "category": "Orchestration",
-   "momentum": 53,
    "rank": 229
   },
   {
@@ -7802,8 +7810,8 @@
    "url": "https://github.com/YGYOOO/WorldX",
    "owner": "YGYOOO",
    "owner_avatar": "https://avatars.githubusercontent.com/u/15754991?v=4",
-   "stars": 1665,
-   "forks": 279,
+   "stars": 1666,
+   "forks": 278,
    "open_issues": 5,
    "language": "TypeScript",
    "license": "MIT",
@@ -7834,6 +7842,40 @@
    "rank": 230
   },
   {
+   "name": "ComfyUI-Copilot",
+   "full_name": "ATH-MaaS/ComfyUI-Copilot",
+   "slug": "ath-maas-comfyui-copilot",
+   "url": "https://github.com/ATH-MaaS/ComfyUI-Copilot",
+   "owner": "ATH-MaaS",
+   "owner_avatar": "https://avatars.githubusercontent.com/u/172576026?v=4",
+   "stars": 5618,
+   "forks": 374,
+   "open_issues": 54,
+   "language": "TypeScript",
+   "license": "MIT",
+   "pushed_at": "2026-09-11T02:19:06Z",
+   "created_at": "2025-02-14T09:02:28Z",
+   "description": "An AI-powered custom node for ComfyUI designed to enhance workflow automation and provide intelligent assistance",
+   "topics": [
+    "agent",
+    "ai",
+    "comfy-ui",
+    "comfyui",
+    "comfyui-nodes",
+    "copilot",
+    "deepseek",
+    "deepseek-v3",
+    "flux",
+    "gpt-4",
+    "llm-agent",
+    "rag",
+    "stable-diffusion"
+   ],
+   "category": "Orchestration",
+   "momentum": 52,
+   "rank": 231
+  },
+  {
    "name": "spacebot",
    "full_name": "spacedriveapp/spacebot",
    "slug": "spacedriveapp-spacebot",
@@ -7841,7 +7883,7 @@
    "owner": "spacedriveapp",
    "owner_avatar": "https://avatars.githubusercontent.com/u/101227423?v=4",
    "stars": 2450,
-   "forks": 366,
+   "forks": 367,
    "open_issues": 188,
    "language": "Rust",
    "license": "NOASSERTION",
@@ -7858,8 +7900,8 @@
     "messaging"
    ],
    "category": "Agent Frameworks",
-   "momentum": 52,
-   "rank": 231
+   "momentum": 51,
+   "rank": 232
   },
   {
    "name": "MetaGPT",
@@ -7868,9 +7910,9 @@
    "url": "https://github.com/FoundationAgents/MetaGPT",
    "owner": "FoundationAgents",
    "owner_avatar": "https://avatars.githubusercontent.com/u/198047230?v=4",
-   "stars": 71765,
-   "forks": 9159,
-   "open_issues": 183,
+   "stars": 71774,
+   "forks": 9164,
+   "open_issues": 181,
    "language": "Python",
    "license": "MIT",
    "pushed_at": "2026-01-21T10:12:33Z",
@@ -7885,7 +7927,7 @@
    ],
    "category": "Multi-Agent",
    "momentum": 49,
-   "rank": 232
+   "rank": 233
   },
   {
    "name": "PentestGPT",
@@ -7894,7 +7936,7 @@
    "url": "https://github.com/GreyDGL/PentestGPT",
    "owner": "GreyDGL",
    "owner_avatar": "https://avatars.githubusercontent.com/u/78410652?v=4",
-   "stars": 16916,
+   "stars": 16934,
    "forks": 3022,
    "open_issues": 113,
    "language": "Python",
@@ -7910,7 +7952,7 @@
    ],
    "category": "Agent Frameworks",
    "momentum": 47,
-   "rank": 233
+   "rank": 234
   },
   {
    "name": "PocketFlow",
@@ -7919,7 +7961,7 @@
    "url": "https://github.com/The-Pocket/PocketFlow",
    "owner": "The-Pocket",
    "owner_avatar": "https://avatars.githubusercontent.com/u/193350244?v=4",
-   "stars": 11415,
+   "stars": 11423,
    "forks": 1240,
    "open_issues": 91,
    "language": "Python",
@@ -7951,7 +7993,7 @@
    ],
    "category": "Agent Frameworks",
    "momentum": 47,
-   "rank": 234
+   "rank": 235
   },
   {
    "name": "XAgent",
@@ -7960,7 +8002,7 @@
    "url": "https://github.com/OpenBMB/XAgent",
    "owner": "OpenBMB",
    "owner_avatar": "https://avatars.githubusercontent.com/u/89920203?v=4",
-   "stars": 8543,
+   "stars": 8542,
    "forks": 898,
    "open_issues": 77,
    "language": "Python",
@@ -7971,7 +8013,7 @@
    "topics": [],
    "category": "Autonomous Agents",
    "momentum": 47,
-   "rank": 235
+   "rank": 236
   },
   {
    "name": "ChatTTS",
@@ -7980,8 +8022,8 @@
    "url": "https://github.com/2noise/ChatTTS",
    "owner": "2noise",
    "owner_avatar": "https://avatars.githubusercontent.com/u/164844019?v=4",
-   "stars": 40063,
-   "forks": 4239,
+   "stars": 40066,
+   "forks": 4240,
    "open_issues": 62,
    "language": "Python",
    "license": "AGPL-3.0",
@@ -8009,7 +8051,7 @@
    ],
    "category": "Agent Frameworks",
    "momentum": 46,
-   "rank": 236
+   "rank": 237
   },
   {
    "name": "AgentGPT",
@@ -8018,8 +8060,8 @@
    "url": "https://github.com/reworkd/AgentGPT",
    "owner": "reworkd",
    "owner_avatar": "https://avatars.githubusercontent.com/u/120154269?v=4",
-   "stars": 36263,
-   "forks": 9135,
+   "stars": 36266,
+   "forks": 9132,
    "open_issues": 219,
    "language": "TypeScript",
    "license": "GPL-3.0",
@@ -8045,7 +8087,7 @@
    ],
    "category": "Autonomous Agents",
    "momentum": 46,
-   "rank": 237
+   "rank": 238
   },
   {
    "name": "openfang",
@@ -8054,9 +8096,9 @@
    "url": "https://github.com/RightNow-AI/openfang",
    "owner": "RightNow-AI",
    "owner_avatar": "https://avatars.githubusercontent.com/u/226207176?v=4",
-   "stars": 18304,
-   "forks": 2278,
-   "open_issues": 142,
+   "stars": 18305,
+   "forks": 2276,
+   "open_issues": 141,
    "language": "Rust",
    "license": "Apache-2.0",
    "pushed_at": "2026-07-02T08:13:12Z",
@@ -8074,7 +8116,7 @@
    ],
    "category": "Agent Frameworks",
    "momentum": 45,
-   "rank": 238
+   "rank": 239
   },
   {
    "name": "openclaw-mission-control",
@@ -8083,8 +8125,8 @@
    "url": "https://github.com/abhi1693/openclaw-mission-control",
    "owner": "abhi1693",
    "owner_avatar": "https://avatars.githubusercontent.com/u/5083532?v=4",
-   "stars": 4100,
-   "forks": 800,
+   "stars": 4101,
+   "forks": 799,
    "open_issues": 85,
    "language": "TypeScript",
    "license": "MIT",
@@ -8099,7 +8141,7 @@
    ],
    "category": "Multi-Agent",
    "momentum": 45,
-   "rank": 239
+   "rank": 240
   },
   {
    "name": "ralph",
@@ -8108,7 +8150,7 @@
    "url": "https://github.com/snarktank/ralph",
    "owner": "snarktank",
    "owner_avatar": "https://avatars.githubusercontent.com/u/152063952?v=4",
-   "stars": 22478,
+   "stars": 22485,
    "forks": 2124,
    "open_issues": 76,
    "language": "TypeScript",
@@ -8119,7 +8161,7 @@
    "topics": [],
    "category": "Autonomous Agents",
    "momentum": 44,
-   "rank": 240
+   "rank": 241
   },
   {
    "name": "swarm",
@@ -8128,7 +8170,7 @@
    "url": "https://github.com/openai/swarm",
    "owner": "openai",
    "owner_avatar": "https://avatars.githubusercontent.com/u/14957082?v=4",
-   "stars": 22321,
+   "stars": 22324,
    "forks": 2373,
    "open_issues": 42,
    "language": "Python",
@@ -8139,7 +8181,7 @@
    "topics": [],
    "category": "Multi-Agent",
    "momentum": 44,
-   "rank": 241
+   "rank": 242
   },
   {
    "name": "cultivation-world-simulator",
@@ -8148,7 +8190,7 @@
    "url": "https://github.com/4thfever/cultivation-world-simulator",
    "owner": "4thfever",
    "owner_avatar": "https://avatars.githubusercontent.com/u/19970391?v=4",
-   "stars": 2175,
+   "stars": 2178,
    "forks": 245,
    "open_issues": 1,
    "language": "Python",
@@ -8178,7 +8220,7 @@
    ],
    "category": "Orchestration",
    "momentum": 44,
-   "rank": 242
+   "rank": 243
   },
   {
    "name": "SuperAGI",
@@ -8187,7 +8229,7 @@
    "url": "https://github.com/TransformerOptimus/SuperAGI",
    "owner": "TransformerOptimus",
    "owner_avatar": "https://avatars.githubusercontent.com/u/133493246?v=4",
-   "stars": 17761,
+   "stars": 17762,
    "forks": 2228,
    "open_issues": 269,
    "language": "Python",
@@ -8214,7 +8256,7 @@
    ],
    "category": "Autonomous Agents",
    "momentum": 43,
-   "rank": 243
+   "rank": 244
   },
   {
    "name": "Qwen-Agent",
@@ -8223,7 +8265,7 @@
    "url": "https://github.com/QwenLM/Qwen-Agent",
    "owner": "QwenLM",
    "owner_avatar": "https://avatars.githubusercontent.com/u/141221163?v=4",
-   "stars": 17336,
+   "stars": 17337,
    "forks": 1804,
    "open_issues": 734,
    "language": "Python",
@@ -8234,7 +8276,7 @@
    "topics": [],
    "category": "Agent Frameworks",
    "momentum": 43,
-   "rank": 244
+   "rank": 245
   },
   {
    "name": "RagaAI-Catalyst",
@@ -8243,7 +8285,7 @@
    "url": "https://github.com/raga-ai-hub/RagaAI-Catalyst",
    "owner": "raga-ai-hub",
    "owner_avatar": "https://avatars.githubusercontent.com/u/161833182?v=4",
-   "stars": 16195,
+   "stars": 16196,
    "forks": 3570,
    "open_issues": 50,
    "language": "Python",
@@ -8267,7 +8309,7 @@
    ],
    "category": "Multi-Agent",
    "momentum": 42,
-   "rank": 245
+   "rank": 246
   },
   {
    "name": "valuecell",
@@ -8277,8 +8319,8 @@
    "owner": "ValueCell-ai",
    "owner_avatar": "https://avatars.githubusercontent.com/u/234340495?v=4",
    "stars": 11077,
-   "forks": 1804,
-   "open_issues": 78,
+   "forks": 1803,
+   "open_issues": 76,
    "language": "Python",
    "license": "Apache-2.0",
    "pushed_at": "2026-03-09T08:30:21Z",
@@ -8300,7 +8342,7 @@
    ],
    "category": "Multi-Agent",
    "momentum": 41,
-   "rank": 246
+   "rank": 247
   },
   {
    "name": "comfyui_LLM_party",
@@ -8309,7 +8351,7 @@
    "url": "https://github.com/heshengtao/comfyui_LLM_party",
    "owner": "heshengtao",
    "owner_avatar": "https://avatars.githubusercontent.com/u/20573295?v=4",
-   "stars": 2393,
+   "stars": 2394,
    "forks": 212,
    "open_issues": 90,
    "language": "Python",
@@ -8340,7 +8382,7 @@
    ],
    "category": "Agent Frameworks",
    "momentum": 41,
-   "rank": 247
+   "rank": 248
   },
   {
    "name": "AutoAgent",
@@ -8363,7 +8405,7 @@
    ],
    "category": "Agent Frameworks",
    "momentum": 40,
-   "rank": 248
+   "rank": 249
   },
   {
    "name": "openbrowser",
@@ -8372,8 +8414,8 @@
    "url": "https://github.com/ntegrals/openbrowser",
    "owner": "ntegrals",
    "owner_avatar": "https://avatars.githubusercontent.com/u/26648900?v=4",
-   "stars": 9609,
-   "forks": 863,
+   "stars": 9610,
+   "forks": 864,
    "open_issues": 20,
    "language": "TypeScript",
    "license": "MIT",
@@ -8390,7 +8432,7 @@
    ],
    "category": "Autonomous Agents",
    "momentum": 40,
-   "rank": 249
+   "rank": 250
   },
   {
    "name": "ShortGPT",
@@ -8399,8 +8441,8 @@
    "url": "https://github.com/RayVentura/ShortGPT",
    "owner": "RayVentura",
    "owner_avatar": "https://avatars.githubusercontent.com/u/121462835?v=4",
-   "stars": 8265,
-   "forks": 1203,
+   "stars": 8269,
+   "forks": 1202,
    "open_issues": 86,
    "language": "Python",
    "license": "MIT",
@@ -8421,7 +8463,7 @@
    ],
    "category": "Agent Frameworks",
    "momentum": 39,
-   "rank": 250
+   "rank": 251
   },
   {
    "name": "Upsonic",
@@ -8457,7 +8499,7 @@
    ],
    "category": "Autonomous Agents",
    "momentum": 39,
-   "rank": 251
+   "rank": 252
   },
   {
    "name": "Star-Office-UI",
@@ -8466,7 +8508,7 @@
    "url": "https://github.com/ringhyacinth/Star-Office-UI",
    "owner": "ringhyacinth",
    "owner_avatar": "https://avatars.githubusercontent.com/u/63448697?v=4",
-   "stars": 7614,
+   "stars": 7616,
    "forks": 799,
    "open_issues": 21,
    "language": "HTML",
@@ -8488,7 +8530,7 @@
    ],
    "category": "Agent Frameworks",
    "momentum": 39,
-   "rank": 252
+   "rank": 253
   },
   {
    "name": "MindSearch",
@@ -8497,7 +8539,7 @@
    "url": "https://github.com/InternLM/MindSearch",
    "owner": "InternLM",
    "owner_avatar": "https://avatars.githubusercontent.com/u/135356492?v=4",
-   "stars": 6942,
+   "stars": 6943,
    "forks": 685,
    "open_issues": 57,
    "language": "JavaScript",
@@ -8519,7 +8561,7 @@
    ],
    "category": "Multi-Agent",
    "momentum": 39,
-   "rank": 253
+   "rank": 254
   },
   {
    "name": "AppAgent",
@@ -8546,7 +8588,7 @@
    ],
    "category": "Agent Frameworks",
    "momentum": 39,
-   "rank": 254
+   "rank": 255
   },
   {
    "name": "agentops",
@@ -8584,7 +8626,7 @@
    ],
    "category": "Multi-Agent",
    "momentum": 39,
-   "rank": 255
+   "rank": 256
   },
   {
    "name": "agents",
@@ -8608,7 +8650,7 @@
    ],
    "category": "Autonomous Agents",
    "momentum": 38,
-   "rank": 256
+   "rank": 257
   },
   {
    "name": "byterover-cli",
@@ -8642,7 +8684,7 @@
    ],
    "category": "Memory & State",
    "momentum": 38,
-   "rank": 257
+   "rank": 258
   },
   {
    "name": "Integuru",
@@ -8652,7 +8694,7 @@
    "owner": "Integuru-AI",
    "owner_avatar": "https://avatars.githubusercontent.com/u/183036973?v=4",
    "stars": 4808,
-   "forks": 372,
+   "forks": 373,
    "open_issues": 25,
    "language": "Python",
    "license": "AGPL-3.0",
@@ -8679,7 +8721,7 @@
    ],
    "category": "Agent Frameworks",
    "momentum": 38,
-   "rank": 258
+   "rank": 259
   },
   {
    "name": "opengap",
@@ -8710,7 +8752,7 @@
    ],
    "category": "Agent Frameworks",
    "momentum": 38,
-   "rank": 259
+   "rank": 260
   },
   {
    "name": "MiroFlow",
@@ -8742,7 +8784,7 @@
    ],
    "category": "Agent Frameworks",
    "momentum": 38,
-   "rank": 260
+   "rank": 261
   },
   {
    "name": "eko",
@@ -8751,7 +8793,7 @@
    "url": "https://github.com/FellouAI/eko",
    "owner": "FellouAI",
    "owner_avatar": "https://avatars.githubusercontent.com/u/186783626?v=4",
-   "stars": 4964,
+   "stars": 4963,
    "forks": 447,
    "open_issues": 15,
    "language": "TypeScript",
@@ -8783,7 +8825,7 @@
    ],
    "category": "Orchestration",
    "momentum": 37,
-   "rank": 261
+   "rank": 262
   },
   {
    "name": "ragapp",
@@ -8810,7 +8852,7 @@
    ],
    "category": "Agent Frameworks",
    "momentum": 37,
-   "rank": 262
+   "rank": 263
   },
   {
    "name": "AgentBench",
@@ -8819,7 +8861,7 @@
    "url": "https://github.com/THUDM/AgentBench",
    "owner": "THUDM",
    "owner_avatar": "https://avatars.githubusercontent.com/u/48590610?v=4",
-   "stars": 3858,
+   "stars": 3860,
    "forks": 297,
    "open_issues": 82,
    "language": "Python",
@@ -8835,7 +8877,7 @@
    ],
    "category": "Agent Frameworks",
    "momentum": 36,
-   "rank": 263
+   "rank": 264
   },
   {
    "name": "codeinterpreter-api",
@@ -8862,7 +8904,7 @@
    ],
    "category": "Agent Frameworks",
    "momentum": 36,
-   "rank": 264
+   "rank": 265
   },
   {
    "name": "agent",
@@ -8893,7 +8935,7 @@
    ],
    "category": "Agent Frameworks",
    "momentum": 36,
-   "rank": 265
+   "rank": 266
   },
   {
    "name": "danghuangshang",
@@ -8934,7 +8976,7 @@
    ],
    "category": "Multi-Agent",
    "momentum": 35,
-   "rank": 266
+   "rank": 267
   },
   {
    "name": "verl-agent",
@@ -8943,7 +8985,7 @@
    "url": "https://github.com/langfengQ/verl-agent",
    "owner": "langfengQ",
    "owner_avatar": "https://avatars.githubusercontent.com/u/94028949?v=4",
-   "stars": 2476,
+   "stars": 2477,
    "forks": 247,
    "open_issues": 71,
    "language": "Python",
@@ -8963,7 +9005,7 @@
    ],
    "category": "Agent Frameworks",
    "momentum": 34,
-   "rank": 267
+   "rank": 268
   },
   {
    "name": "codel",
@@ -8993,7 +9035,7 @@
    ],
    "category": "Autonomous Agents",
    "momentum": 34,
-   "rank": 268
+   "rank": 269
   },
   {
    "name": "LLM-Agents-Papers",
@@ -9018,7 +9060,7 @@
    ],
    "category": "Agent Frameworks",
    "momentum": 34,
-   "rank": 269
+   "rank": 270
   },
   {
    "name": "harmonist",
@@ -9049,7 +9091,7 @@
    ],
    "category": "Orchestration",
    "momentum": 33,
-   "rank": 270
+   "rank": 271
   },
   {
    "name": "awesome_ai_agents",
@@ -9059,8 +9101,8 @@
    "owner": "jim-schwoebel",
    "owner_avatar": "https://avatars.githubusercontent.com/u/30424731?v=4",
    "stars": 2035,
-   "forks": 791,
-   "open_issues": 351,
+   "forks": 793,
+   "open_issues": 353,
    "language": "",
    "license": "Apache-2.0",
    "pushed_at": "2026-03-28T08:28:51Z",
@@ -9090,7 +9132,7 @@
    ],
    "category": "Collections",
    "momentum": 33,
-   "rank": 271
+   "rank": 272
   },
   {
    "name": "LLMCompiler",
@@ -9125,7 +9167,7 @@
    ],
    "category": "Agent Frameworks",
    "momentum": 33,
-   "rank": 272
+   "rank": 273
   },
   {
    "name": "code-act",
@@ -9150,7 +9192,7 @@
    ],
    "category": "Agent Frameworks",
    "momentum": 33,
-   "rank": 273
+   "rank": 274
   },
   {
    "name": "AIlice",
@@ -9160,7 +9202,7 @@
    "owner": "myshell-ai",
    "owner_avatar": "https://avatars.githubusercontent.com/u/127754094?v=4",
    "stars": 1425,
-   "forks": 210,
+   "forks": 209,
    "open_issues": 9,
    "language": "Python",
    "license": "MIT",
@@ -9175,7 +9217,7 @@
    ],
    "category": "Autonomous Agents",
    "momentum": 32,
-   "rank": 274
+   "rank": 275
   }
  ]
 }
