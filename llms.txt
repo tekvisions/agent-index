@@ -2,8 +2,8 @@
 
 > The Agent Index: a source-backed catalog published by Kymata Labs.
 
-Snapshot collected: 2026-12-16T19:57:38.836511+00:00
-Current catalog records: 275
+Snapshot collected: 2026-12-17T16:41:48.891811+00:00
+Current catalog records: 276
 
 ## Sources and interpretation
 
@@ -50,6 +50,7 @@ Momentum blends log-scaled GitHub stars (55%), push recency decaying over 180 da
 
 ## Current catalog sample
 
+- [walidboulanouar/freefall](https://agents.kymatalabs.com/p/walidboulanouar-freefall/) — Agent Frameworks
 - [deepseek-ai/deepseek-harness](https://agents.kymatalabs.com/p/deepseek-ai-deepseek-harness/) — Agent Frameworks
 - [ccch1mneyyy/dsh-Go](https://agents.kymatalabs.com/p/ccch1mneyyy-dsh-go/) — Agent Frameworks
 - [Ebony-Vinyl/dsh-our-free-model](https://agents.kymatalabs.com/p/ebony-vinyl-dsh-our-free-model/) — Agent Frameworks
@@ -89,7 +90,6 @@ Momentum blends log-scaled GitHub stars (55%), push recency decaying over 180 da
 - [Infisical/infisical](https://agents.kymatalabs.com/p/infisical-infisical/) — Agent Frameworks
 - [topoteretes/cognee](https://agents.kymatalabs.com/p/topoteretes-cognee/) — Memory & State
 - [Fei-Craft/DS-Bot](https://agents.kymatalabs.com/p/fei-craft-ds-bot/) — Multi-Agent
-- [666ghj/BettaFish](https://agents.kymatalabs.com/p/666ghj-bettafish/) — Agent Frameworks
 
 <!-- Kymata discovery capabilities -->
 ## Mission and scope
