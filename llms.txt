@@ -2,7 +2,7 @@
 
 > The Agent Index: a source-backed catalog published by Kymata Labs.
 
-Snapshot collected: 2026-12-17T16:41:48.891811+00:00
+Snapshot collected: 2026-12-18T16:22:15.606105+00:00
 Current catalog records: 276
 
 ## Sources and interpretation
@@ -64,8 +64,8 @@ Momentum blends log-scaled GitHub stars (55%), push recency decaying over 180 da
 - [unclecode/crawl4ai](https://agents.kymatalabs.com/p/unclecode-crawl4ai/) — Agent Frameworks
 - [bytedance/deer-flow](https://agents.kymatalabs.com/p/bytedance-deer-flow/) — Agent Frameworks
 - [hindsightai/hindsight](https://agents.kymatalabs.com/p/hindsightai-hindsight/) — Memory & State
-- [mem0ai/mem0](https://agents.kymatalabs.com/p/mem0ai-mem0/) — Memory & State
 - [HKUDS/DeepTutor](https://agents.kymatalabs.com/p/hkuds-deeptutor/) — Agent Frameworks
+- [mem0ai/mem0](https://agents.kymatalabs.com/p/mem0ai-mem0/) — Memory & State
 - [crewAIInc/crewAI](https://agents.kymatalabs.com/p/crewaiinc-crewai/) — Multi-Agent
 - [alibaba/open-code-review](https://agents.kymatalabs.com/p/alibaba-open-code-review/) — Agent Frameworks
 - [mdiri-ai/SoduWork](https://agents.kymatalabs.com/p/mdiri-ai-soduwork/) — Multi-Agent
@@ -79,17 +79,17 @@ Momentum blends log-scaled GitHub stars (55%), push recency decaying over 180 da
 - [volcengine/OpenViking](https://agents.kymatalabs.com/p/volcengine-openviking/) — Memory & State
 - [agno-agi/agno](https://agents.kymatalabs.com/p/agno-agi-agno/) — Agent Frameworks
 - [google/elephant-goldfish-model](https://agents.kymatalabs.com/p/google-elephant-goldfish-model/) — Agent Frameworks
-- [herdrdev/herdr](https://agents.kymatalabs.com/p/herdrdev-herdr/) — Agent Frameworks
+- [mindsdb/mindshub](https://agents.kymatalabs.com/p/mindsdb-mindshub/) — Agent Frameworks
 - [Tencent/WeKnora](https://agents.kymatalabs.com/p/tencent-weknora/) — Autonomous Agents
 - [CopilotKit/CopilotKit](https://agents.kymatalabs.com/p/copilotkit-copilotkit/) — Agent Frameworks
 - [Dokploy/dokploy](https://agents.kymatalabs.com/p/dokploy-dokploy/) — Agent Frameworks
 - [agentscope-ai/QwenPaw](https://agents.kymatalabs.com/p/agentscope-ai-qwenpaw/) — Agent Frameworks
 - [agentscope-ai/agentscope](https://agents.kymatalabs.com/p/agentscope-ai-agentscope/) — Agent Frameworks
 - [trycua/cua](https://agents.kymatalabs.com/p/trycua-cua/) — Tools & Browser
-- [Twigpine/openclaude](https://agents.kymatalabs.com/p/twigpine-openclaude/) — Agent Frameworks
 - [Infisical/infisical](https://agents.kymatalabs.com/p/infisical-infisical/) — Agent Frameworks
 - [topoteretes/cognee](https://agents.kymatalabs.com/p/topoteretes-cognee/) — Memory & State
 - [Fei-Craft/DS-Bot](https://agents.kymatalabs.com/p/fei-craft-ds-bot/) — Multi-Agent
+- [herdrdev/herdr](https://agents.kymatalabs.com/p/herdrdev-herdr/) — Agent Frameworks
 
 <!-- Kymata discovery capabilities -->
 ## Mission and scope
