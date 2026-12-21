@@ -1239,6 +1239,29 @@
         }
       ],
       "evidence_sha256": "17a711c93b4e7b42276fe3a38e4f2e8790369f284cf51a89e77fa2a7a1aedec5"
+    },
+    {
+      "slug": "evermind-ai-everos",
+      "entity": "EverMind-AI/EverOS",
+      "canonical_url": "https://agents.kymatalabs.com/p/evermind-ai-everos/",
+      "repository": "https://github.com/EverMind-AI/EverOS",
+      "summary": "Publisher description of EverMind-AI/EverOS: One portable memory layer for every AI agent: local-first, Markdown-native, user-owned, and self-evolving across apps, tools, and workflows. The saved 2026-12-20 catalog classified it under Memory & State.",
+      "selection_context": "Use this dated reference to locate the publisher documentation for Memory & State work, then compare it with the current ranked catalog before choosing a tool.",
+      "limitations": "Automated dated publisher-documentation check, not an independent runtime, security or performance test. No current rank or momentum score is assigned. Verify current availability, license and requirements.",
+      "last_catalog_snapshot": "2026-12-20T15:43:23.398378+00:00",
+      "reviewed_on": "2026-12-21",
+      "last_successful_source_commit": "ffe00be9d7eac4c3dcd520d68d8c64fbc7f5ea41",
+      "decision": "Retain the published route as a dated unranked reference when absent from the current discovery snapshot.",
+      "upstream_status": "publisher source reachable (HTTP 200) on the 2026-12-21 automated check",
+      "primary_sources": [
+        {
+          "url": "https://github.com/EverMind-AI/EverOS/blob/main/README.md",
+          "title": "Publisher README",
+          "evidence_sha256": "503be7a66e4dff91c859f811aa87da2b6464216e503159623a16ef7a2fe0eeaa",
+          "blob_sha": "621fa1d7e8cb1cb7fda88b80a0a2a717816b58cc"
+        }
+      ],
+      "evidence_sha256": "503be7a66e4dff91c859f811aa87da2b6464216e503159623a16ef7a2fe0eeaa"
     }
   ],
   "retirements": [],
