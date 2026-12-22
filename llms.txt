@@ -2,8 +2,8 @@
 
 > The Agent Index: a source-backed catalog published by Kymata Labs.
 
-Snapshot collected: 2026-12-21T19:51:41.823417+00:00
-Current catalog records: 274
+Snapshot collected: 2026-12-22T17:36:10.711179+00:00
+Current catalog records: 273
 
 ## Sources and interpretation
 
@@ -51,7 +51,6 @@ Momentum blends log-scaled GitHub stars (55%), push recency decaying over 180 da
 ## Current catalog sample
 
 - [walidboulanouar/freefall](https://agents.kymatalabs.com/p/walidboulanouar-freefall/) — Agent Frameworks
-- [ccch1mneyyy/dsh-Go](https://agents.kymatalabs.com/p/ccch1mneyyy-dsh-go/) — Agent Frameworks
 - [deepseek-ai/deepseek-harness](https://agents.kymatalabs.com/p/deepseek-ai-deepseek-harness/) — Agent Frameworks
 - [Significant-Gravitas/AutoGPT](https://agents.kymatalabs.com/p/significant-gravitas-autogpt/) — Autonomous Agents
 - [DietrichGebert/ponytail](https://agents.kymatalabs.com/p/dietrichgebert-ponytail/) — Agent Frameworks
@@ -60,9 +59,9 @@ Momentum blends log-scaled GitHub stars (55%), push recency decaying over 180 da
 - [Leonxlnx/taste-skill](https://agents.kymatalabs.com/p/leonxlnx-taste-skill/) — Agent Frameworks
 - [browser-use/browser-use](https://agents.kymatalabs.com/p/browser-use-browser-use/) — Tools & Browser
 - [paperclipai/paperclip](https://agents.kymatalabs.com/p/paperclipai-paperclip/) — Agent Frameworks
-- [bytedance/deer-flow](https://agents.kymatalabs.com/p/bytedance-deer-flow/) — Agent Frameworks
-- [mvanhorn/last30days-skill](https://agents.kymatalabs.com/p/mvanhorn-last30days-skill/) — Agent Frameworks
 - [unclecode/crawl4ai](https://agents.kymatalabs.com/p/unclecode-crawl4ai/) — Agent Frameworks
+- [mvanhorn/last30days-skill](https://agents.kymatalabs.com/p/mvanhorn-last30days-skill/) — Agent Frameworks
+- [bytedance/deer-flow](https://agents.kymatalabs.com/p/bytedance-deer-flow/) — Agent Frameworks
 - [hindsightai/hindsight](https://agents.kymatalabs.com/p/hindsightai-hindsight/) — Memory & State
 - [HKUDS/DeepTutor](https://agents.kymatalabs.com/p/hkuds-deeptutor/) — Agent Frameworks
 - [mem0ai/mem0](https://agents.kymatalabs.com/p/mem0ai-mem0/) — Memory & State
@@ -90,6 +89,7 @@ Momentum blends log-scaled GitHub stars (55%), push recency decaying over 180 da
 - [Infisical/infisical](https://agents.kymatalabs.com/p/infisical-infisical/) — Agent Frameworks
 - [topoteretes/cognee](https://agents.kymatalabs.com/p/topoteretes-cognee/) — Memory & State
 - [future-agi/omega](https://agents.kymatalabs.com/p/future-agi-omega/) — Multi-Agent
+- [getzep/graphiti](https://agents.kymatalabs.com/p/getzep-graphiti/) — Memory & State
 
 <!-- Kymata discovery capabilities -->
 ## Mission and scope
