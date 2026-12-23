@@ -2,8 +2,8 @@
 
 > The Agent Index: a source-backed catalog published by Kymata Labs.
 
-Snapshot collected: 2026-12-22T17:36:10.711179+00:00
-Current catalog records: 273
+Snapshot collected: 2026-12-23T17:26:20.447654+00:00
+Current catalog records: 274
 
 ## Sources and interpretation
 
@@ -64,9 +64,9 @@ Momentum blends log-scaled GitHub stars (55%), push recency decaying over 180 da
 - [bytedance/deer-flow](https://agents.kymatalabs.com/p/bytedance-deer-flow/) — Agent Frameworks
 - [hindsightai/hindsight](https://agents.kymatalabs.com/p/hindsightai-hindsight/) — Memory & State
 - [HKUDS/DeepTutor](https://agents.kymatalabs.com/p/hkuds-deeptutor/) — Agent Frameworks
-- [mem0ai/mem0](https://agents.kymatalabs.com/p/mem0ai-mem0/) — Memory & State
 - [crewAIInc/crewAI](https://agents.kymatalabs.com/p/crewaiinc-crewai/) — Multi-Agent
 - [alibaba/open-code-review](https://agents.kymatalabs.com/p/alibaba-open-code-review/) — Agent Frameworks
+- [mem0ai/mem0](https://agents.kymatalabs.com/p/mem0ai-mem0/) — Memory & State
 - [run-llama/llama_index](https://agents.kymatalabs.com/p/run-llama-llama-index/) — Agent Frameworks
 - [HKUDS/nanobot](https://agents.kymatalabs.com/p/hkuds-nanobot/) — Agent SDKs
 - [AstrBotDevs/AstrBot](https://agents.kymatalabs.com/p/astrbotdevs-astrbot/) — Agent Frameworks
@@ -78,7 +78,7 @@ Momentum blends log-scaled GitHub stars (55%), push recency decaying over 180 da
 - [agno-agi/agno](https://agents.kymatalabs.com/p/agno-agi-agno/) — Agent Frameworks
 - [google/elephant-goldfish-model](https://agents.kymatalabs.com/p/google-elephant-goldfish-model/) — Agent Frameworks
 - [mdiri-ai/SoduWork](https://agents.kymatalabs.com/p/mdiri-ai-soduwork/) — Multi-Agent
-- [mindsdb/mindshub](https://agents.kymatalabs.com/p/mindsdb-mindshub/) — Agent Frameworks
+- [codewhale-hq/Codewhale](https://agents.kymatalabs.com/p/codewhale-hq-codewhale/) — Agent Frameworks
 - [Tencent/WeKnora](https://agents.kymatalabs.com/p/tencent-weknora/) — Autonomous Agents
 - [CopilotKit/CopilotKit](https://agents.kymatalabs.com/p/copilotkit-copilotkit/) — Agent Frameworks
 - [Dokploy/dokploy](https://agents.kymatalabs.com/p/dokploy-dokploy/) — Agent Frameworks
@@ -89,7 +89,7 @@ Momentum blends log-scaled GitHub stars (55%), push recency decaying over 180 da
 - [Infisical/infisical](https://agents.kymatalabs.com/p/infisical-infisical/) — Agent Frameworks
 - [topoteretes/cognee](https://agents.kymatalabs.com/p/topoteretes-cognee/) — Memory & State
 - [future-agi/omega](https://agents.kymatalabs.com/p/future-agi-omega/) — Multi-Agent
-- [getzep/graphiti](https://agents.kymatalabs.com/p/getzep-graphiti/) — Memory & State
+- [mindsdb/mindshub](https://agents.kymatalabs.com/p/mindsdb-mindshub/) — Agent Frameworks
 
 <!-- Kymata discovery capabilities -->
 ## Mission and scope

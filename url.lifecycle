@@ -1262,6 +1262,52 @@
         }
       ],
       "evidence_sha256": "503be7a66e4dff91c859f811aa87da2b6464216e503159623a16ef7a2fe0eeaa"
+    },
+    {
+      "slug": "gammalabtechnologies-harmonist",
+      "entity": "GammaLabTechnologies/harmonist",
+      "canonical_url": "https://agents.kymatalabs.com/p/gammalabtechnologies-harmonist/",
+      "repository": "https://github.com/GammaLabTechnologies/harmonist",
+      "summary": "Publisher description of GammaLabTechnologies/harmonist: Portable AI agent orchestration with mechanical protocol enforcement. 186 agents, zero runtime dependencies. The saved 2026-12-22 catalog classified it under Orchestration.",
+      "selection_context": "Use this dated reference to locate the publisher documentation for Orchestration work, then compare it with the current ranked catalog before choosing a tool.",
+      "limitations": "Automated dated publisher-documentation check, not an independent runtime, security or performance test. No current rank or momentum score is assigned. Verify current availability, license and requirements.",
+      "last_catalog_snapshot": "2026-12-22T17:36:10.711179+00:00",
+      "reviewed_on": "2026-12-23",
+      "last_successful_source_commit": "522bf9ddde2d6695c84c033cd1a9afe28f5e79b8",
+      "decision": "Retain the published route as a dated unranked reference when absent from the current discovery snapshot.",
+      "upstream_status": "publisher source reachable (HTTP 200) on the 2026-12-23 automated check",
+      "primary_sources": [
+        {
+          "url": "https://github.com/GammaLabTechnologies/harmonist/blob/main/README.md",
+          "title": "Publisher README",
+          "evidence_sha256": "ac47dbdf65f95f74fe50315b9c3a0207fb51a1898a3cdbfbc7c0db419518ac91",
+          "blob_sha": "b05b2a23a34de6033ebda80e0a5ad6cf2a6bdbd0"
+        }
+      ],
+      "evidence_sha256": "ac47dbdf65f95f74fe50315b9c3a0207fb51a1898a3cdbfbc7c0db419518ac91"
+    },
+    {
+      "slug": "integuru-ai-integuru",
+      "entity": "Integuru-AI/Integuru",
+      "canonical_url": "https://agents.kymatalabs.com/p/integuru-ai-integuru/",
+      "repository": "https://github.com/Integuru-AI/Integuru",
+      "summary": "Publisher description of Integuru-AI/Integuru: The first AI agent that builds permissionless integrations through reverse engineering platforms' internal APIs. The saved 2026-12-22 catalog classified it under Agent Frameworks.",
+      "selection_context": "Use this dated reference to locate the publisher documentation for Agent Frameworks work, then compare it with the current ranked catalog before choosing a tool.",
+      "limitations": "Automated dated publisher-documentation check, not an independent runtime, security or performance test. No current rank or momentum score is assigned. Verify current availability, license and requirements.",
+      "last_catalog_snapshot": "2026-12-22T17:36:10.711179+00:00",
+      "reviewed_on": "2026-12-23",
+      "last_successful_source_commit": "522bf9ddde2d6695c84c033cd1a9afe28f5e79b8",
+      "decision": "Retain the published route as a dated unranked reference when absent from the current discovery snapshot.",
+      "upstream_status": "publisher source reachable (HTTP 200) on the 2026-12-23 automated check",
+      "primary_sources": [
+        {
+          "url": "https://github.com/Integuru-AI/Integuru/blob/main/README.md",
+          "title": "Publisher README",
+          "evidence_sha256": "aecf478e53d12737ca8e90252286f0f7b6ddf9c3adf368a06adb5e04ccd4ee67",
+          "blob_sha": "366ca99b38e55063511f6d01b2ca1c69d34a51ee"
+        }
+      ],
+      "evidence_sha256": "aecf478e53d12737ca8e90252286f0f7b6ddf9c3adf368a06adb5e04ccd4ee67"
     }
   ],
   "retirements": [],
