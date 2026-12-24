@@ -1308,6 +1308,29 @@
         }
       ],
       "evidence_sha256": "aecf478e53d12737ca8e90252286f0f7b6ddf9c3adf368a06adb5e04ccd4ee67"
+    },
+    {
+      "slug": "firerpa-lamda",
+      "entity": "firerpa/lamda",
+      "canonical_url": "https://agents.kymatalabs.com/p/firerpa-lamda/",
+      "repository": "https://github.com/firerpa/lamda",
+      "summary": "Publisher description of firerpa/lamda: Android Full-Stack Device Control Platform: WebRTC/H.264 remote desktop, UI/OCR/image-matching automation, one-click MITM, built-in Frida, proxy/VPN/frp/P2P networking, MCP/Agent, 160+ APIs, designed for multi-device clusters and engineered deployments. The saved 2026-12-23 catalog classified it under Agent Frameworks.",
+      "selection_context": "Use this dated reference to locate the publisher documentation for Agent Frameworks work, then compare it with the current ranked catalog before choosing a tool.",
+      "limitations": "Automated dated publisher-documentation check, not an independent runtime, security or performance test. No current rank or momentum score is assigned. Verify current availability, license and requirements.",
+      "last_catalog_snapshot": "2026-12-23T17:26:20.447654+00:00",
+      "reviewed_on": "2026-12-24",
+      "last_successful_source_commit": "bb6fa30f200a61b69fc4d61285f83ff9a7627869",
+      "decision": "Retain the published route as a dated unranked reference when absent from the current discovery snapshot.",
+      "upstream_status": "publisher source reachable (HTTP 200) on the 2026-12-24 automated check",
+      "primary_sources": [
+        {
+          "url": "https://github.com/firerpa/lamda/blob/10/README.md",
+          "title": "Publisher README",
+          "evidence_sha256": "4a6a3a730c0f4aceb323054432c2c4e29125bf305151318d7191779979deb5d0",
+          "blob_sha": "17632c81a785b576733d773417751129b79f6bd4"
+        }
+      ],
+      "evidence_sha256": "4a6a3a730c0f4aceb323054432c2c4e29125bf305151318d7191779979deb5d0"
     }
   ],
   "retirements": [],
