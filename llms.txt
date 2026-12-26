@@ -2,7 +2,7 @@
 
 > The Agent Index: a source-backed catalog published by Kymata Labs.
 
-Snapshot collected: 2026-12-25T17:16:01.618870+00:00
+Snapshot collected: 2026-12-26T16:29:13.301069+00:00
 Current catalog records: 272
 
 ## Sources and interpretation
@@ -73,10 +73,10 @@ Momentum blends log-scaled GitHub stars (55%), push recency decaying over 180 da
 - [AstrBotDevs/AstrBot](https://agents.kymatalabs.com/p/astrbotdevs-astrbot/) — Agent Frameworks
 - [LibreChat-AI/LibreChat](https://agents.kymatalabs.com/p/librechat-ai-librechat/) — Memory & State
 - [streamlit/streamlit](https://agents.kymatalabs.com/p/streamlit-streamlit/) — Agent Frameworks
-- [volcengine/OpenViking](https://agents.kymatalabs.com/p/volcengine-openviking/) — Memory & State
-- [mdiri-ai/SoduWork](https://agents.kymatalabs.com/p/mdiri-ai-soduwork/) — Multi-Agent
 - [langchain-ai/langgraph](https://agents.kymatalabs.com/p/langchain-ai-langgraph/) — Orchestration
 - [gitroomhq/postiz-app](https://agents.kymatalabs.com/p/gitroomhq-postiz-app/) — Agent Frameworks
+- [volcengine/OpenViking](https://agents.kymatalabs.com/p/volcengine-openviking/) — Memory & State
+- [mdiri-ai/SoduWork](https://agents.kymatalabs.com/p/mdiri-ai-soduwork/) — Multi-Agent
 - [agno-agi/agno](https://agents.kymatalabs.com/p/agno-agi-agno/) — Agent Frameworks
 - [codewhale-hq/Codewhale](https://agents.kymatalabs.com/p/codewhale-hq-codewhale/) — Agent Frameworks
 - [Tencent/WeKnora](https://agents.kymatalabs.com/p/tencent-weknora/) — Autonomous Agents
@@ -85,10 +85,10 @@ Momentum blends log-scaled GitHub stars (55%), push recency decaying over 180 da
 - [agentscope-ai/QwenPaw](https://agents.kymatalabs.com/p/agentscope-ai-qwenpaw/) — Agent Frameworks
 - [agentscope-ai/agentscope](https://agents.kymatalabs.com/p/agentscope-ai-agentscope/) — Agent Frameworks
 - [trycua/cua](https://agents.kymatalabs.com/p/trycua-cua/) — Tools & Browser
-- [Infisical/infisical](https://agents.kymatalabs.com/p/infisical-infisical/) — Agent Frameworks
 - [google/elephant-goldfish-model](https://agents.kymatalabs.com/p/google-elephant-goldfish-model/) — Agent Frameworks
 - [mindsdb/mindshub](https://agents.kymatalabs.com/p/mindsdb-mindshub/) — Agent Frameworks
 - [Twigpine/openclaude](https://agents.kymatalabs.com/p/twigpine-openclaude/) — Agent Frameworks
+- [Infisical/infisical](https://agents.kymatalabs.com/p/infisical-infisical/) — Agent Frameworks
 - [topoteretes/cognee](https://agents.kymatalabs.com/p/topoteretes-cognee/) — Memory & State
 
 <!-- Kymata discovery capabilities -->
