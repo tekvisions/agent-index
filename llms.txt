@@ -2,8 +2,8 @@
 
 > The Agent Index: a source-backed catalog published by Kymata Labs.
 
-Snapshot collected: 2026-12-27T17:00:15.734983+00:00
-Current catalog records: 272
+Snapshot collected: 2026-12-28T20:54:22.903175+00:00
+Current catalog records: 271
 
 ## Sources and interpretation
 
@@ -61,23 +61,23 @@ Momentum blends log-scaled GitHub stars (55%), push recency decaying over 180 da
 - [browser-use/browser-use](https://agents.kymatalabs.com/p/browser-use-browser-use/) — Tools & Browser
 - [mvanhorn/last30days-skill](https://agents.kymatalabs.com/p/mvanhorn-last30days-skill/) — Agent Frameworks
 - [bytedance/deer-flow](https://agents.kymatalabs.com/p/bytedance-deer-flow/) — Agent Frameworks
+- [future-agi/omega](https://agents.kymatalabs.com/p/future-agi-omega/) — Multi-Agent
 - [unclecode/crawl4ai](https://agents.kymatalabs.com/p/unclecode-crawl4ai/) — Agent Frameworks
 - [hindsightai/hindsight](https://agents.kymatalabs.com/p/hindsightai-hindsight/) — Memory & State
-- [future-agi/omega](https://agents.kymatalabs.com/p/future-agi-omega/) — Multi-Agent
 - [HKUDS/DeepTutor](https://agents.kymatalabs.com/p/hkuds-deeptutor/) — Agent Frameworks
 - [crewAIInc/crewAI](https://agents.kymatalabs.com/p/crewaiinc-crewai/) — Multi-Agent
 - [alibaba/open-code-review](https://agents.kymatalabs.com/p/alibaba-open-code-review/) — Agent Frameworks
-- [mem0ai/mem0](https://agents.kymatalabs.com/p/mem0ai-mem0/) — Memory & State
-- [run-llama/llama_index](https://agents.kymatalabs.com/p/run-llama-llama-index/) — Agent Frameworks
 - [HKUDS/nanobot](https://agents.kymatalabs.com/p/hkuds-nanobot/) — Agent SDKs
 - [AstrBotDevs/AstrBot](https://agents.kymatalabs.com/p/astrbotdevs-astrbot/) — Agent Frameworks
 - [LibreChat-AI/LibreChat](https://agents.kymatalabs.com/p/librechat-ai-librechat/) — Memory & State
 - [streamlit/streamlit](https://agents.kymatalabs.com/p/streamlit-streamlit/) — Agent Frameworks
 - [langchain-ai/langgraph](https://agents.kymatalabs.com/p/langchain-ai-langgraph/) — Orchestration
+- [gitroomhq/postiz-app](https://agents.kymatalabs.com/p/gitroomhq-postiz-app/) — Agent Frameworks
 - [volcengine/OpenViking](https://agents.kymatalabs.com/p/volcengine-openviking/) — Memory & State
 - [agno-agi/agno](https://agents.kymatalabs.com/p/agno-agi-agno/) — Agent Frameworks
 - [mdiri-ai/SoduWork](https://agents.kymatalabs.com/p/mdiri-ai-soduwork/) — Multi-Agent
-- [gitroomhq/postiz-app](https://agents.kymatalabs.com/p/gitroomhq-postiz-app/) — Agent Frameworks
+- [mem0ai/mem0](https://agents.kymatalabs.com/p/mem0ai-mem0/) — Memory & State
+- [run-llama/llama_index](https://agents.kymatalabs.com/p/run-llama-llama-index/) — Agent Frameworks
 - [codewhale-hq/Codewhale](https://agents.kymatalabs.com/p/codewhale-hq-codewhale/) — Agent Frameworks
 - [Tencent/WeKnora](https://agents.kymatalabs.com/p/tencent-weknora/) — Autonomous Agents
 - [CopilotKit/CopilotKit](https://agents.kymatalabs.com/p/copilotkit-copilotkit/) — Agent Frameworks
@@ -85,11 +85,11 @@ Momentum blends log-scaled GitHub stars (55%), push recency decaying over 180 da
 - [agentscope-ai/QwenPaw](https://agents.kymatalabs.com/p/agentscope-ai-qwenpaw/) — Agent Frameworks
 - [agentscope-ai/agentscope](https://agents.kymatalabs.com/p/agentscope-ai-agentscope/) — Agent Frameworks
 - [trycua/cua](https://agents.kymatalabs.com/p/trycua-cua/) — Tools & Browser
-- [topoteretes/cognee](https://agents.kymatalabs.com/p/topoteretes-cognee/) — Memory & State
-- [google/elephant-goldfish-model](https://agents.kymatalabs.com/p/google-elephant-goldfish-model/) — Agent Frameworks
-- [mindsdb/mindshub](https://agents.kymatalabs.com/p/mindsdb-mindshub/) — Agent Frameworks
 - [Twigpine/openclaude](https://agents.kymatalabs.com/p/twigpine-openclaude/) — Agent Frameworks
 - [Infisical/infisical](https://agents.kymatalabs.com/p/infisical-infisical/) — Agent Frameworks
+- [topoteretes/cognee](https://agents.kymatalabs.com/p/topoteretes-cognee/) — Memory & State
+- [google/elephant-goldfish-model](https://agents.kymatalabs.com/p/google-elephant-goldfish-model/) — Agent Frameworks
+- [getzep/graphiti](https://agents.kymatalabs.com/p/getzep-graphiti/) — Memory & State
 
 <!-- Kymata discovery capabilities -->
 ## Mission and scope
