@@ -2,8 +2,8 @@
 
 > The Agent Index: a source-backed catalog published by Kymata Labs.
 
-Snapshot collected: 2026-12-28T20:54:22.903175+00:00
-Current catalog records: 271
+Snapshot collected: 2026-12-29T18:08:46.149100+00:00
+Current catalog records: 270
 
 ## Sources and interpretation
 
@@ -87,8 +87,8 @@ Momentum blends log-scaled GitHub stars (55%), push recency decaying over 180 da
 - [trycua/cua](https://agents.kymatalabs.com/p/trycua-cua/) — Tools & Browser
 - [Twigpine/openclaude](https://agents.kymatalabs.com/p/twigpine-openclaude/) — Agent Frameworks
 - [Infisical/infisical](https://agents.kymatalabs.com/p/infisical-infisical/) — Agent Frameworks
-- [topoteretes/cognee](https://agents.kymatalabs.com/p/topoteretes-cognee/) — Memory & State
 - [google/elephant-goldfish-model](https://agents.kymatalabs.com/p/google-elephant-goldfish-model/) — Agent Frameworks
+- [topoteretes/cognee](https://agents.kymatalabs.com/p/topoteretes-cognee/) — Memory & State
 - [getzep/graphiti](https://agents.kymatalabs.com/p/getzep-graphiti/) — Memory & State
 
 <!-- Kymata discovery capabilities -->
