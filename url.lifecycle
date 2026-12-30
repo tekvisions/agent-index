@@ -1400,6 +1400,52 @@
         }
       ],
       "evidence_sha256": "54d9b17e3d17002a442f47f52ad0ae42aa3036b8285214ffc4f11a883efc2962"
+    },
+    {
+      "slug": "ascending-llc-jarvis-registry",
+      "entity": "ascending-llc/jarvis-registry",
+      "canonical_url": "https://agents.kymatalabs.com/p/ascending-llc-jarvis-registry/",
+      "repository": "https://github.com/ascending-llc/jarvis-registry",
+      "summary": "Publisher description of ascending-llc/jarvis-registry: Connect any AI copilot or autonomous agent to your enterprise tools, through a single, secure MCP/Agent gateway with built-in identity, access control, and full observability. The saved 2026-12-29 catalog classified it under Autonomous Agents.",
+      "selection_context": "Use this dated reference to locate the publisher documentation for Autonomous Agents work, then compare it with the current ranked catalog before choosing a tool.",
+      "limitations": "Automated dated publisher-documentation check, not an independent runtime, security or performance test. No current rank or momentum score is assigned. Verify current availability, license and requirements.",
+      "last_catalog_snapshot": "2026-12-29T18:08:46.149100+00:00",
+      "reviewed_on": "2026-12-30",
+      "last_successful_source_commit": "16cf4ac4783ca8a5e91aac141745922579c7217a",
+      "decision": "Retain the published route as a dated unranked reference when absent from the current discovery snapshot.",
+      "upstream_status": "publisher source reachable (HTTP 200) on the 2026-12-30 automated check",
+      "primary_sources": [
+        {
+          "url": "https://github.com/ascending-llc/jarvis-registry/blob/main/README.md",
+          "title": "Publisher README",
+          "evidence_sha256": "73d9ef2fdc3554a17e95cff536eb80894fe936470d95bbd368daa42396268d13",
+          "blob_sha": "4a2ae23d5dfd32d867eff6ed33ab52807e81f67c"
+        }
+      ],
+      "evidence_sha256": "73d9ef2fdc3554a17e95cff536eb80894fe936470d95bbd368daa42396268d13"
+    },
+    {
+      "slug": "mims-harvard-tooluniverse",
+      "entity": "mims-harvard/ToolUniverse",
+      "canonical_url": "https://agents.kymatalabs.com/p/mims-harvard-tooluniverse/",
+      "repository": "https://github.com/mims-harvard/ToolUniverse",
+      "summary": "Publisher description of mims-harvard/ToolUniverse: Democratizing AI scientists with ToolUniverse. The saved 2026-12-29 catalog classified it under Agent Frameworks.",
+      "selection_context": "Use this dated reference to locate the publisher documentation for Agent Frameworks work, then compare it with the current ranked catalog before choosing a tool.",
+      "limitations": "Automated dated publisher-documentation check, not an independent runtime, security or performance test. No current rank or momentum score is assigned. Verify current availability, license and requirements.",
+      "last_catalog_snapshot": "2026-12-29T18:08:46.149100+00:00",
+      "reviewed_on": "2026-12-30",
+      "last_successful_source_commit": "16cf4ac4783ca8a5e91aac141745922579c7217a",
+      "decision": "Retain the published route as a dated unranked reference when absent from the current discovery snapshot.",
+      "upstream_status": "publisher source reachable (HTTP 200) on the 2026-12-30 automated check",
+      "primary_sources": [
+        {
+          "url": "https://github.com/mims-harvard/ToolUniverse/blob/main/README.md",
+          "title": "Publisher README",
+          "evidence_sha256": "350dc8f04a7133a681338ff58336c1c790294b44580003afbaf00f3433dd394e",
+          "blob_sha": "54a43990f320d787617f304a8a9c26c75752cd0b"
+        }
+      ],
+      "evidence_sha256": "350dc8f04a7133a681338ff58336c1c790294b44580003afbaf00f3433dd394e"
     }
   ],
   "retirements": [],
