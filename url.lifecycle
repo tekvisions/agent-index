@@ -1446,6 +1446,52 @@
         }
       ],
       "evidence_sha256": "350dc8f04a7133a681338ff58336c1c790294b44580003afbaf00f3433dd394e"
+    },
+    {
+      "slug": "dromara-liteflow",
+      "entity": "dromara/liteflow",
+      "canonical_url": "https://agents.kymatalabs.com/p/dromara-liteflow/",
+      "repository": "https://github.com/dromara/liteflow",
+      "summary": "Publisher description of dromara/liteflow: Lightweight, fast, stable, programmable component-based rule engine, where AI Agents orchestrate just like ordinary components. Uniquely designed DSL: component reuse, sync/async & dynamic orchestration, multi-language scripting, nested rules, hot deployment and smooth refresh. If you can orchestrate LiteFlow, you can orchestrate AI. The saved 2026-12-30 catalog classified it under Orchestration.",
+      "selection_context": "Use this dated reference to locate the publisher documentation for Orchestration work, then compare it with the current ranked catalog before choosing a tool.",
+      "limitations": "Automated dated publisher-documentation check, not an independent runtime, security or performance test. No current rank or momentum score is assigned. Verify current availability, license and requirements.",
+      "last_catalog_snapshot": "2026-12-30T17:46:17.574483+00:00",
+      "reviewed_on": "2026-12-31",
+      "last_successful_source_commit": "190fcdd386bbb8bd273a3c7cc359be9e496c63f6",
+      "decision": "Retain the published route as a dated unranked reference when absent from the current discovery snapshot.",
+      "upstream_status": "publisher source reachable (HTTP 200) on the 2026-12-31 automated check",
+      "primary_sources": [
+        {
+          "url": "https://github.com/dromara/liteflow/blob/master/README.md",
+          "title": "Publisher README",
+          "evidence_sha256": "5bcdc1c469bf2af42fa87894a1f0c166dab25f8f218a8ee1cc76fbcf88264e2c",
+          "blob_sha": "6c94c6ad8a62985abe13b9ab1c556392a32194c0"
+        }
+      ],
+      "evidence_sha256": "5bcdc1c469bf2af42fa87894a1f0c166dab25f8f218a8ee1cc76fbcf88264e2c"
+    },
+    {
+      "slug": "nevamind-ai-memu",
+      "entity": "NevaMind-AI/memU",
+      "canonical_url": "https://agents.kymatalabs.com/p/nevamind-ai-memu/",
+      "repository": "https://github.com/NevaMind-AI/memU",
+      "summary": "Publisher description of NevaMind-AI/memU: Personal memory across agents. The saved 2026-12-30 catalog classified it under Memory & State.",
+      "selection_context": "Use this dated reference to locate the publisher documentation for Memory & State work, then compare it with the current ranked catalog before choosing a tool.",
+      "limitations": "Automated dated publisher-documentation check, not an independent runtime, security or performance test. No current rank or momentum score is assigned. Verify current availability, license and requirements.",
+      "last_catalog_snapshot": "2026-12-30T17:46:17.574483+00:00",
+      "reviewed_on": "2026-12-31",
+      "last_successful_source_commit": "190fcdd386bbb8bd273a3c7cc359be9e496c63f6",
+      "decision": "Retain the published route as a dated unranked reference when absent from the current discovery snapshot.",
+      "upstream_status": "publisher source reachable (HTTP 200) on the 2026-12-31 automated check",
+      "primary_sources": [
+        {
+          "url": "https://github.com/NevaMind-AI/memU/blob/main/README.md",
+          "title": "Publisher README",
+          "evidence_sha256": "8e4835ccad5bdb2da3c3454af9a8e0dd35df3bbc9568cea0b2a494bbd5105d48",
+          "blob_sha": "10e4842149906617dc316015d87fa41a0e4955bf"
+        }
+      ],
+      "evidence_sha256": "8e4835ccad5bdb2da3c3454af9a8e0dd35df3bbc9568cea0b2a494bbd5105d48"
     }
   ],
   "retirements": [],
